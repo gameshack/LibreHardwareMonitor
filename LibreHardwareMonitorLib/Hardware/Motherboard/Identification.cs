@@ -563,6 +563,8 @@ internal class Identification
                 return Model.B650_GAMING_X_AX;
             case var _ when name.Equals("B650E AORUS ELITE AX ICE", StringComparison.OrdinalIgnoreCase):
                 return Model.B650E_AORUS_ELITE_AX_ICE;
+            case var _ when name.Equals("B650E AORUS MASTER", StringComparison.OrdinalIgnoreCase):
+                return Model.B650E_AORUS_MASTER;
             case var _ when name.Equals("B650M AORUS PRO", StringComparison.OrdinalIgnoreCase):
                 return Model.B650M_AORUS_PRO;
             case var _ when name.Equals("B650M AORUS PRO AX", StringComparison.OrdinalIgnoreCase):
