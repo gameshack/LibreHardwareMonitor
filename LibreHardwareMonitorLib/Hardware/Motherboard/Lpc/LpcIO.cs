@@ -678,6 +678,9 @@ internal class LpcIO
                 gpioVerify = port.ReadWord(BASE_ADDRESS_REGISTER + 2);
             }
 
+            if (port.RegisterPort == 0x4E && chip == Chip.IT8792E && motherboard.Model == Model.B650E_AORUS_MASTER)
+                SelectGigabyteNoiseSensorInput(port);
+
             IGigabyteController gigabyteController = FindGigabyteEC(port, chip, motherboard);
             port.IT87Exit();
 
@@ -713,6 +716,22 @@ internal class LpcIO
         }
 
         return false;
+    }
+
+    /// <summary>
+    /// Switches VIN3 of the second ITE chip from its internal voltage divider to the external voltage sensor
+    /// input that the NOISE header (noise detection cable) is connected to, like Gigabyte Control Center does.
+    /// </summary>
+    private void SelectGigabyteNoiseSensorInput(LpcPort port)
+    {
+        byte value = port.ReadByte(IT879X_MULTI_FUNCTION_PIN_SELECTION_REGISTER);
+        if ((value & IT879X_VIN3_INTERNAL_VOLTAGE_DIVIDER) == 0)
+            return;
+
+        port.WriteByte(IT879X_MULTI_FUNCTION_PIN_SELECTION_REGISTER, (byte)(value & ~IT879X_VIN3_INTERNAL_VOLTAGE_DIVIDER));
+        _report.Append("VIN3 switched to the external noise sensor input, register 0x2C was 0x");
+        _report.AppendLine(value.ToString("X2", CultureInfo.InvariantCulture));
+        _report.AppendLine();
     }
 
     private IGigabyteController FindGigabyteEC(LpcPort port, Chip chip, Motherboard motherboard)
@@ -787,6 +806,8 @@ internal class LpcIO
     private const byte IT87_ENVIRONMENT_CONTROLLER_LDN = 0x04;
     private const byte IT8705_GPIO_LDN = 0x05;
     private const byte IT87XX_GPIO_LDN = 0x07;
+    private const byte IT879X_MULTI_FUNCTION_PIN_SELECTION_REGISTER = 0x2C;
+    private const byte IT879X_VIN3_INTERNAL_VOLTAGE_DIVIDER = 0x01;
     private const byte LOGICAL_DEVICE_ACTIVATE_REGISTER = 0x30;
     private const byte LOGICAL_DEVICE_ACTIVATE_ENABLED = 0x01;
 
