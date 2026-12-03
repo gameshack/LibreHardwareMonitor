@@ -2733,17 +2733,18 @@ internal sealed class SuperIOHardware : Hardware
                         t.Add(new Temperature("CPU", 2));
                         t.Add(new Temperature("PCIe x16", 3));
                         t.Add(new Temperature("VRM MOS", 4));
-                        t.Add(new Temperature("Temperature #6", 5));
-                        f.Add(new Fan("CPU Fan", 0));
-                        f.Add(new Fan("System Fan #1", 1));
-                        f.Add(new Fan("System Fan #2", 2));
-                        f.Add(new Fan("System Fan #3", 3));
-                        f.Add(new Fan("CPU Optional Fan", 4));
-                        c.Add(new Control("CPU Fan", 0));
-                        c.Add(new Control("System Fan #1", 1));
-                        c.Add(new Control("System Fan #2", 2));
-                        c.Add(new Control("System Fan #3", 3));
-                        c.Add(new Control("CPU Optional Fan", 4));
+                        t.Add(new Temperature("External #1", 5)); // EC_TEMP1
+                        f.Add(new Fan("CPU Fan", 0)); // CPU_FAN
+                        f.Add(new Fan("System Fan #1", 1)); // SYS_FAN1
+                        f.Add(new Fan("System Fan #2", 2)); // SYS_FAN2
+                        f.Add(new Fan("System Fan #3", 3)); // SYS_FAN3
+                        f.Add(new Fan("CPU Optional Fan", 4)); // CPU_OPT
+                        c.Add(new Control("CPU Fan", 0)); // CPU_FAN
+                        c.Add(new Control("System Fan #1", 1)); // SYS_FAN1
+                        c.Add(new Control("System Fan #2", 2)); // SYS_FAN2
+                        c.Add(new Control("System Fan #3", 3)); // SYS_FAN3
+                        c.Add(new Control("CPU Optional Fan", 4)); // CPU_OPT
+                        // The sixth fan output is not connected to a header on this board.
 
                         break;
 
@@ -3085,14 +3086,14 @@ internal sealed class SuperIOHardware : Hardware
                         v.Add(new Voltage("+3V Standby", 7, 1, 1));
                         v.Add(new Voltage("CMOS Battery", 8, 1, 1));
                         t.Add(new Temperature("PCIe x4", 0));
-                        t.Add(new Temperature("Temperature #2", 1));
+                        t.Add(new Temperature("External #2", 1)); // EC_TEMP2
                         t.Add(new Temperature("System #2", 2));
-                        f.Add(new Fan("System Fan #5 / Pump", 0));
-                        f.Add(new Fan("System Fan #6 / Pump", 1));
-                        f.Add(new Fan("System Fan #4", 2));
-                        c.Add(new Control("System Fan #5 / Pump", 0));
-                        c.Add(new Control("System Fan #6 / Pump", 1));
-                        c.Add(new Control("System Fan #4", 2));
+                        f.Add(new Fan("System Fan #5 / Pump", 0)); // SYS_FAN5_PUMP
+                        f.Add(new Fan("System Fan #6 / Pump", 1)); // SYS_FAN6_PUMP
+                        f.Add(new Fan("System Fan #4", 2)); // SYS_FAN4
+                        c.Add(new Control("System Fan #5 / Pump", 0)); // SYS_FAN5_PUMP
+                        c.Add(new Control("System Fan #6 / Pump", 1)); // SYS_FAN6_PUMP
+                        c.Add(new Control("System Fan #4", 2)); // SYS_FAN4
                         break;
 
                     case Model.X870_AORUS_ELITE_WIFI7: // ITE IT87952E
