@@ -728,6 +728,8 @@ internal class LpcIO
         if ((value & IT879X_VIN3_INTERNAL_VOLTAGE_DIVIDER) == 0)
             return;
 
+        // The register reads the same in every logical device, but the IT8792E only accepts the write with the GPIO one selected.
+        port.Select(IT87XX_GPIO_LDN);
         port.WriteByte(IT879X_MULTI_FUNCTION_PIN_SELECTION_REGISTER, (byte)(value & ~IT879X_VIN3_INTERNAL_VOLTAGE_DIVIDER));
         _report.Append("VIN3 switched to the external noise sensor input, register 0x2C was 0x");
         _report.AppendLine(value.ToString("X2", CultureInfo.InvariantCulture));
