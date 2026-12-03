@@ -18,6 +18,7 @@ internal sealed class SuperIOHardware : Hardware
     private readonly List<Sensor> _controls = [];
     private readonly List<Sensor> _fans = [];
     private readonly Motherboard _motherboard;
+    private readonly Sensor _noise;
 
     private readonly UpdateDelegate _postUpdate;
     private readonly ReadValueDelegate _readControl;
@@ -53,6 +54,10 @@ internal sealed class SuperIOHardware : Hardware
         CreateVoltageSensors(superIO, settings, v);
         CreateTemperatureSensors(superIO, settings, t);
         CreateFanSensors(superIO, settings, f);
+
+        // NOISE header (noise detection cable), see LpcIO.SelectGigabyteNoiseSensorInput.
+        if (model == Model.B650E_AORUS_MASTER && superIO.Chip == Chip.IT8792E && GigabyteNoiseLevel.VoltageIndex < superIO.Voltages.Length)
+            _noise = new Sensor("Noise Level", 0, SensorType.Noise, this, settings);
         CreateControlSensors(superIO, settings, c);
     }
 
@@ -6375,6 +6380,15 @@ internal sealed class SuperIOHardware : Hardware
         foreach (Sensor sensor in _controls)
         {
             sensor.Value = _readControl(sensor.Index);
+        }
+
+        if (_noise != null)
+        {
+            _noise.Value = GigabyteNoiseLevel.FromVoltage(_superIO.Voltages[GigabyteNoiseLevel.VoltageIndex]);
+            if (_noise.Value.HasValue)
+                ActivateSensor(_noise);
+            else
+                DeactivateSensor(_noise);
         }
 
         _postUpdate();
