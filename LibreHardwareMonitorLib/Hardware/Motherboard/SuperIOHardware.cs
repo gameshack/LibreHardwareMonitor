@@ -2689,6 +2689,7 @@ internal sealed class SuperIOHardware : Hardware
                     case Model.X870E_AORUS_PRO: // ITE IT8696E
                     case Model.X870E_AORUS_PRO_ICE: // ITE IT8696E
                     case Model.X870E_AORUS_XTREME_AI_TOP: // ITE IT8696E
+                    case Model.B850_AI_TOP: // ITE IT8696E
                         v.Add(new Voltage("Vcore", 0, 0, 1));
                         v.Add(new Voltage("+3.3V", 1, 6.49F, 10));
                         v.Add(new Voltage("+12V", 2, 5, 1));
@@ -3024,6 +3025,7 @@ internal sealed class SuperIOHardware : Hardware
                     case Model.X870E_AORUS_PRO:
                     case Model.X870E_AORUS_PRO_ICE: // ITE IT87952E
                     case Model.X870E_AORUS_XTREME_AI_TOP: // ITE IT87952E
+                    case Model.B850_AI_TOP: // ITE IT87952E
                         v.Add(new Voltage("VIN0", 0));
                         v.Add(new Voltage("Voltage #2", 1, true));
                         v.Add(new Voltage("PM_VCC18", 2));
@@ -3033,7 +3035,7 @@ internal sealed class SuperIOHardware : Hardware
                         v.Add(new Voltage("VIN6", 6));
                         v.Add(new Voltage("+3V Standby", 7, 1, 1));
                         v.Add(new Voltage("CMOS Battery", 8, 1, 1));
-                        t.Add(new Temperature("PCIe x4", 0));
+                        t.Add(new Temperature(model == Model.B850_AI_TOP ? "PCIe x8" : "PCIe x4", 0));
                         t.Add(new Temperature("External #2", 1));
                         t.Add(new Temperature("System #2", 2));
                         f.Add(new Fan("System Fan #5 / Pump", 0));
