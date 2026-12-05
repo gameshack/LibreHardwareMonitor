@@ -2429,6 +2429,7 @@ internal sealed class SuperIOHardware : Hardware
 
                     case Model.Z590_AORUS_PRO_AX: // ITE IT8689E
                     case Model.Z590_AORUS_ULTRA: // ITE IT8689E
+                    case Model.Z590_AORUS_MASTER: // ITE IT8689E
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 6.49f, 10));
                         v.Add(new Voltage("+12V", 2, 5f, 1));
@@ -3030,6 +3031,7 @@ internal sealed class SuperIOHardware : Hardware
 
                     case Model.Z590_AORUS_PRO_AX: // ITE IT87952E
                     case Model.Z590_AORUS_ULTRA: // ITE IT87952E
+                    case Model.Z590_AORUS_MASTER: // ITE IT87952E
                         v.Add(new Voltage("Voltage #1", 0, true));
                         v.Add(new Voltage("DIMM A/B VTT", 1));
                         v.Add(new Voltage("PCH Core", 2));
