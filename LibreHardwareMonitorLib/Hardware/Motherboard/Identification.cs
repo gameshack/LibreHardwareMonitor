@@ -485,6 +485,8 @@ internal class Identification
                 return Model.X570_AORUS_PRO;
             case var _ when name.Equals("X570 AORUS ULTRA", StringComparison.OrdinalIgnoreCase):
                 return Model.X570_AORUS_ULTRA;
+            case var _ when name.Equals("X570 AORUS XTREME", StringComparison.OrdinalIgnoreCase):
+                return Model.X570_AORUS_XTREME;
             case var _ when name.Equals("X570 GAMING X", StringComparison.OrdinalIgnoreCase):
                 return Model.X570_GAMING_X;
             case var _ when name.Equals("TUF GAMING X570-PLUS (WI-FI)", StringComparison.OrdinalIgnoreCase):

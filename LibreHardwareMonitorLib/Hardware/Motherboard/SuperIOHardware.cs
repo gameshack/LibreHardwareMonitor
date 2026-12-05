@@ -2157,6 +2157,7 @@ internal sealed class SuperIOHardware : Hardware
 
                     case Model.X570_AORUS_MASTER: // IT8688E
                     case Model.X570_AORUS_ULTRA:
+                    case Model.X570_AORUS_XTREME:
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 29.4f, 45.3f));
                         v.Add(new Voltage("+12V", 2, 10f, 2f));
@@ -2175,12 +2176,12 @@ internal sealed class SuperIOHardware : Hardware
                         f.Add(new Fan("CPU Fan", 0));
                         f.Add(new Fan("System Fan #1", 1));
                         f.Add(new Fan("System Fan #2", 2));
-                        f.Add(new Fan("PCH Fan", 3));
+                        f.Add(new Fan(model == Model.X570_AORUS_XTREME ? "System Fan #3" : "PCH Fan", 3));
                         f.Add(new Fan("CPU Optional Fan", 4));
                         c.Add(new Control("CPU Fan", 0));
                         c.Add(new Control("System Fan #1", 1));
                         c.Add(new Control("System Fan #2", 2));
-                        c.Add(new Control("PCH Fan", 3));
+                        c.Add(new Control(model == Model.X570_AORUS_XTREME ? "System Fan #3" : "PCH Fan", 3));
                         c.Add(new Control("CPU Optional Fan", 4));
 
                         break;
@@ -2930,6 +2931,7 @@ internal sealed class SuperIOHardware : Hardware
                     case Model.X570_AORUS_MASTER: // IT879XE
                     case Model.X570_AORUS_PRO:
                     case Model.X570_AORUS_ULTRA:
+                    case Model.X570_AORUS_XTREME:
                     case Model.B550_AORUS_MASTER:
                     case Model.B550_AORUS_PRO:
                     case Model.B550_AORUS_PRO_AC:
