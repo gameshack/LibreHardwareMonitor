@@ -258,6 +258,8 @@ public enum Model
     B660_DS3H_DDR4,
     B660_DS3H_AC_DDR4,
     B660M_DS3H_AX_DDR4,
+    Z590_AORUS_ELITE_AX,
+    Z590_UD,
     EP45_DS3R,
     EP45_UD3R,
     EX58_UD5,

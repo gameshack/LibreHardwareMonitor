@@ -658,6 +658,10 @@ internal class Identification
                 return Model.B660_DS3H_AC_DDR4;
             case var _ when name.Equals("B660M DS3H AX DDR4", StringComparison.OrdinalIgnoreCase):
                 return Model.B660M_DS3H_AX_DDR4;
+            case var _ when name.Equals("Z590 AORUS ELITE AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z590_AORUS_ELITE_AX;
+            case var _ when name.Equals("Z590 UD", StringComparison.OrdinalIgnoreCase):
+                return Model.Z590_UD;
             case var _ when name.Equals("MEG X570 UNIFY", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("MEG X570 UNIFY (MS-7C35)", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("MEG X570 ACE", StringComparison.OrdinalIgnoreCase):
