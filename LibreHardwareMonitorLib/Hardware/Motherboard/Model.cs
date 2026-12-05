@@ -348,6 +348,7 @@ public enum Model
     X870E_AORUS_XTREME_AI_TOP,
     X870_AORUS_ELITE_WIFI7,
     X870_AORUS_ELITE_WIFI7_ICE,
+    B850_AI_TOP,
     X670_AORUS_ELITE_AX,
 
     // Shuttle
