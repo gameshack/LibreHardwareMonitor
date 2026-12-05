@@ -377,6 +377,8 @@ internal class Identification
                 return Model.Z790_GAMING_X;
             case var _ when name.Equals("Z790 GAMING X AX", StringComparison.OrdinalIgnoreCase):
                 return Model.Z790_GAMING_X_AX;
+            case var _ when name.Equals("B760 AORUS ELITE AX", StringComparison.OrdinalIgnoreCase):
+                return Model.B760_AORUS_ELITE_AX;
             case var _ when name.Equals("FH67", StringComparison.OrdinalIgnoreCase):
                 return Model.FH67;
             case var _ when name.Equals("AX370-Gaming K7", StringComparison.OrdinalIgnoreCase):

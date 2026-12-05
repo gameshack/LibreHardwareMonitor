@@ -313,6 +313,7 @@ public enum Model
     Z790_UD_AC,
     Z790_GAMING_X,
     Z790_GAMING_X_AX,
+    B760_AORUS_ELITE_AX,
     Z170N_WIFI,
     B450_AORUS_M,
     B450_AORUS_PRO,
