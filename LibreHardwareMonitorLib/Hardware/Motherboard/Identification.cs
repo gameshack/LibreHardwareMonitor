@@ -358,6 +358,10 @@ internal class Identification
                 return Model.Z390_AORUS_PRO;
             case var _ when name.Equals("Z390 UD", StringComparison.OrdinalIgnoreCase):
                 return Model.Z390_UD;
+            case var _ when name.Equals("Z590 AORUS PRO AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z590_AORUS_PRO_AX;
+            case var _ when name.Equals("Z590 AORUS ULTRA", StringComparison.OrdinalIgnoreCase):
+                return Model.Z590_AORUS_ULTRA;
             case var _ when name.Equals("Z690 AORUS PRO", StringComparison.OrdinalIgnoreCase):
                 return Model.Z690_AORUS_PRO;
             case var _ when name.Equals("Z690 AORUS ULTRA", StringComparison.OrdinalIgnoreCase):
