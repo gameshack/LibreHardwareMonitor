@@ -2718,6 +2718,7 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.B650E_AORUS_MASTER: // IT8689E
+                    case Model.B650_AERO_G: // ITE IT8689E
                         v.Add(new Voltage("Vcore", 0, 0, 1));
                         v.Add(new Voltage("+3.3V", 1, 6.49F, 10));
                         v.Add(new Voltage("+12V", 2, 5, 1));
@@ -2744,7 +2745,7 @@ internal sealed class SuperIOHardware : Hardware
                         c.Add(new Control("System Fan #2", 2)); // SYS_FAN2
                         c.Add(new Control("System Fan #3", 3)); // SYS_FAN3
                         c.Add(new Control("CPU Optional Fan", 4)); // CPU_OPT
-                        // The sixth fan output is not connected to a header on this board.
+                        // The sixth fan output is not connected to a header on these boards.
 
                         break;
 
@@ -3076,6 +3077,7 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.B650E_AORUS_MASTER: // ITE IT8792E
+                    case Model.B650_AERO_G: // ITE IT8792E
                         v.Add(new Voltage("VIN0", 0));
                         v.Add(new Voltage("Voltage #2", 1, true));
                         v.Add(new Voltage("PM_VCC18", 2));
