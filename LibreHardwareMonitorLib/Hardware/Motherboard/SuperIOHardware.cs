@@ -2122,6 +2122,35 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.B360M_H: // IT8686E
+                    case Model.B360M_D2V: // IT8686E
+                    case Model.B360M_D3V: // IT8686E
+                    case Model.B360M_GAMING_HD: // IT8686E
+                    case Model.B360M_HD3: // IT8686E
+                    case Model.B365M_D2V: // IT8686E
+                    case Model.B365M_GAMING_HD: // IT8686E
+                    case Model.B365M_H: // IT8686E
+                    case Model.B365M_HD3: // IT8686E
+                    case Model.B365M_POWER: // IT8686E
+                    case Model.GA_H310TN: // IT8686E
+                    case Model.GA_H310TN_R2: // IT8686E
+                    case Model.H310M_A_CF: // IT8686E
+                    case Model.H310M_D2VX_SI_2_0: // IT8686E
+                    case Model.H310M_D3H: // IT8686E
+                    case Model.H310M_DS2: // IT8686E
+                    case Model.H310M_DS2V: // IT8686E
+                    case Model.H310M_DS2V_2_0: // IT8686E
+                    case Model.H310M_DS2V_DDR3: // IT8686E
+                    case Model.H310M_H: // IT8686E
+                    case Model.H310M_HD2: // IT8686E
+                    case Model.H310M_M_2_2_0: // IT8686E
+                    case Model.H310M_S2: // IT8686E
+                    case Model.H310M_S2H: // IT8686E
+                    case Model.H310M_S2H_GSM: // IT8686E
+                    case Model.H310M_S2P: // IT8686E
+                    case Model.H310M_S2V: // IT8686E
+                    case Model.H310N: // IT8686E
+                    case Model.Q370M_D3H_GSM_PLUS: // IT8686E
+                    case Model.Z370M_DS3H_CF: // IT8686E
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 29.4f, 45.3f));
                         v.Add(new Voltage("+12V", 2, 10f, 2f));
