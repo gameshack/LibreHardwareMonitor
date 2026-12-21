@@ -2268,6 +2268,9 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.X570_GAMING_X: // IT8688E
+                    case Model.X570_AORUS_ELITE: // IT8688E
+                    case Model.X570_AORUS_ELITE_WIFI: // IT8688E
+                    case Model.X570_UD: // IT8688E
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 29.4f, 45.3f));
                         v.Add(new Voltage("+12V", 2, 10f, 2f));
