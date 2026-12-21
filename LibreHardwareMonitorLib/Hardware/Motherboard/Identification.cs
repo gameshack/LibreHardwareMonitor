@@ -384,6 +384,30 @@ internal class Identification
                 return Model.Z690_AORUS_MASTER;
             case var _ when name.Equals("Z690 GAMING X DDR4", StringComparison.OrdinalIgnoreCase):
                 return Model.Z690_GAMING_X_DDR4;
+            case var _ when name.Equals("B660 AORUS ELITE AX DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660_AORUS_ELITE_AX_DDR4;
+            case var _ when name.Equals("B660 GAMING X AX DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660_GAMING_X_AX_DDR4;
+            case var _ when name.Equals("B660 GAMING X DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660_GAMING_X_DDR4;
+            case var _ when name.Equals("B660M AORUS PRO AX DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_AORUS_PRO_AX_DDR4;
+            case var _ when name.Equals("B660M AORUS PRO DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_AORUS_PRO_DDR4;
+            case var _ when name.Equals("Z690 AORUS ELITE AX DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.Z690_AORUS_ELITE_AX_DDR4;
+            case var _ when name.Equals("Z690 AORUS ELITE AX DDR4 V2", StringComparison.OrdinalIgnoreCase):
+                return Model.Z690_AORUS_ELITE_AX_DDR4_V2;
+            case var _ when name.Equals("Z690 AORUS ELITE DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.Z690_AORUS_ELITE_DDR4;
+            case var _ when name.Equals("Z690 AORUS ELITE DDR4 V2", StringComparison.OrdinalIgnoreCase):
+                return Model.Z690_AORUS_ELITE_DDR4_V2;
+            case var _ when name.Equals("Z690 GAMING X DDR4 V2", StringComparison.OrdinalIgnoreCase):
+                return Model.Z690_GAMING_X_DDR4_V2;
+            case var _ when name.Equals("Z690M AORUS ELITE AX DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.Z690M_AORUS_ELITE_AX_DDR4;
+            case var _ when name.Equals("Z690M AORUS ELITE DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.Z690M_AORUS_ELITE_DDR4;
             case var _ when name.Equals("Z790 AORUS PRO X", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("Z790 AORUS PRO X WIFI7", StringComparison.OrdinalIgnoreCase):
                 return Model.Z790_AORUS_PRO_X;

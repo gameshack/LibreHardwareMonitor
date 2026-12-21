@@ -2497,6 +2497,18 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.Z690_GAMING_X_DDR4:
+                    case Model.B660_AORUS_ELITE_AX_DDR4:
+                    case Model.B660_GAMING_X_AX_DDR4:
+                    case Model.B660_GAMING_X_DDR4:
+                    case Model.B660M_AORUS_PRO_AX_DDR4:
+                    case Model.B660M_AORUS_PRO_DDR4:
+                    case Model.Z690_AORUS_ELITE_AX_DDR4:
+                    case Model.Z690_AORUS_ELITE_AX_DDR4_V2:
+                    case Model.Z690_AORUS_ELITE_DDR4:
+                    case Model.Z690_AORUS_ELITE_DDR4_V2:
+                    case Model.Z690_GAMING_X_DDR4_V2:
+                    case Model.Z690M_AORUS_ELITE_AX_DDR4:
+                    case Model.Z690M_AORUS_ELITE_DDR4:
                         t.Add(new Temperature("System #1", 0));
                         t.Add(new Temperature("PCH", 1));
                         t.Add(new Temperature("CPU", 2));
