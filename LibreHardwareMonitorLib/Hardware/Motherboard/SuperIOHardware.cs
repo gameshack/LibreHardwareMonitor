@@ -2070,6 +2070,21 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.B650I_AX: // IT8689E
+                    case Model.A620M_C_Y1: // IT8689E
+                    case Model.A620M_DS3H: // IT8689E
+                    case Model.A620M_GAMING_X_AX: // IT8689E
+                    case Model.A620M_H: // IT8689E
+                    case Model.A620M_S2H: // IT8689E
+                    case Model.B650M_C_V2_Y1: // IT8689E
+                    case Model.B650M_C_V3_Y1: // IT8689E
+                    case Model.B650M_D2H: // IT8689E
+                    case Model.B650M_D2HP: // IT8689E
+                    case Model.B650M_D3HP: // IT8689E
+                    case Model.B650M_D3HP_AX: // IT8689E
+                    case Model.B650M_GAMING_PLUS_WIFI: // IT8689E
+                    case Model.B650M_GAMING_WIFI: // IT8689E
+                    case Model.B650M_GAMING_WIFI6E: // IT8689E
+                    case Model.B650M_K: // IT8689E
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 29.4f, 45.3f));
                         v.Add(new Voltage("+12V", 2, 10f, 2f));

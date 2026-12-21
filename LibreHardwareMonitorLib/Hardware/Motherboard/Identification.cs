@@ -742,6 +742,36 @@ internal class Identification
             case var _ when name.Equals("B650I AX", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("A620I AX", StringComparison.OrdinalIgnoreCase):
                 return Model.B650I_AX;
+            case var _ when name.Equals("A620M C-Y1", StringComparison.OrdinalIgnoreCase):
+                return Model.A620M_C_Y1;
+            case var _ when name.Equals("A620M DS3H", StringComparison.OrdinalIgnoreCase):
+                return Model.A620M_DS3H;
+            case var _ when name.Equals("A620M GAMING X AX", StringComparison.OrdinalIgnoreCase):
+                return Model.A620M_GAMING_X_AX;
+            case var _ when name.Equals("A620M H", StringComparison.OrdinalIgnoreCase):
+                return Model.A620M_H;
+            case var _ when name.Equals("A620M S2H", StringComparison.OrdinalIgnoreCase):
+                return Model.A620M_S2H;
+            case var _ when name.Equals("B650M C V2-Y1", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_C_V2_Y1;
+            case var _ when name.Equals("B650M C V3-Y1", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_C_V3_Y1;
+            case var _ when name.Equals("B650M D2H", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_D2H;
+            case var _ when name.Equals("B650M D2HP", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_D2HP;
+            case var _ when name.Equals("B650M D3HP", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_D3HP;
+            case var _ when name.Equals("B650M D3HP AX", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_D3HP_AX;
+            case var _ when name.Equals("B650M GAMING PLUS WIFI", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_GAMING_PLUS_WIFI;
+            case var _ when name.Equals("B650M GAMING WIFI", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_GAMING_WIFI;
+            case var _ when name.Equals("B650M GAMING WIFI6E", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_GAMING_WIFI6E;
+            case var _ when name.Equals("B650M K", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_K;
             case var _ when name.Equals("ROG STRIX Z370-G GAMING", StringComparison.OrdinalIgnoreCase):
                 return Model.ROG_STRIX_Z370_G_GAMING;
             case var _ when name.Equals("ROG STRIX Z390-E GAMING", StringComparison.OrdinalIgnoreCase):
