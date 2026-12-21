@@ -2085,6 +2085,16 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.A320M_S2H_CF: // IT8686E
+                    case Model.A320M_D2P_CF: // IT8686E
+                    case Model.A320M_H_CF: // IT8686E
+                    case Model.A320M_S2H_V2_CF: // IT8686E
+                    case Model.AB350M_D3V_CF: // IT8686E
+                    case Model.AB350M_DS2_CF: // IT8686E
+                    case Model.AB350M_DS3H_V2_CF: // IT8686E
+                    case Model.AB350M_DS3H_CF: // IT8686E
+                    case Model.AB350M_HD3_CF: // IT8686E
+                    case Model.AB350N_GAMING_WIFI_CF: // IT8686E
+                    case Model.AX370M_DS3H_CF: // IT8686E
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 29.4f, 45.3f));
                         v.Add(new Voltage("+12V", 2, 10f, 2f));

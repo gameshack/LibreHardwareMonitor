@@ -431,6 +431,26 @@ internal class Identification
                 return Model.B360M_PRO_VDH;
             case var _ when name.Equals("A320M-S2H-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.A320M_S2H_CF;
+            case var _ when name.Equals("A320M-D2P-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.A320M_D2P_CF;
+            case var _ when name.Equals("A320M-H-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.A320M_H_CF;
+            case var _ when name.Equals("A320M-S2H V2-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.A320M_S2H_V2_CF;
+            case var _ when name.Equals("AB350M-D3V-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AB350M_D3V_CF;
+            case var _ when name.Equals("AB350M-DS2-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AB350M_DS2_CF;
+            case var _ when name.Equals("AB350M-DS3H V2-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AB350M_DS3H_V2_CF;
+            case var _ when name.Equals("AB350M-DS3H-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AB350M_DS3H_CF;
+            case var _ when name.Equals("AB350M-HD3-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AB350M_HD3_CF;
+            case var _ when name.Equals("AB350N-Gaming WIFI-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AB350N_GAMING_WIFI_CF;
+            case var _ when name.Equals("AX370M-DS3H-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AX370M_DS3H_CF;
             case var _ when name.Equals("B360M H", StringComparison.OrdinalIgnoreCase):
                 return Model.B360M_H;
             case var _ when name.Equals("B550-A PRO (MS-7C56)", StringComparison.OrdinalIgnoreCase):
