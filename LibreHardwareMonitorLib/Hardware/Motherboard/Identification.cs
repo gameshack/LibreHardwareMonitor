@@ -719,6 +719,18 @@ internal class Identification
                 return Model.B650_AORUS_ELITE;
             case var _ when name.Equals("B650 EAGLE AX", StringComparison.OrdinalIgnoreCase):
                 return Model.B650_EAGLE_AX;
+            case var _ when name.Equals("B650 EAGLE", StringComparison.OrdinalIgnoreCase):
+                return Model.B650_EAGLE;
+            case var _ when name.Equals("B650 GAMING X", StringComparison.OrdinalIgnoreCase):
+                return Model.B650_GAMING_X;
+            case var _ when name.Equals("B650 GAMING X AX V2", StringComparison.OrdinalIgnoreCase):
+                return Model.B650_GAMING_X_AX_V2;
+            case var _ when name.Equals("B650 GAMING X V2", StringComparison.OrdinalIgnoreCase):
+                return Model.B650_GAMING_X_V2;
+            case var _ when name.Equals("B650 UD AC-Y1", StringComparison.OrdinalIgnoreCase):
+                return Model.B650_UD_AC_Y1;
+            case var _ when name.Equals("B650 UD AX-Y1", StringComparison.OrdinalIgnoreCase):
+                return Model.B650_UD_AX_Y1;
             case var _ when name.Equals("B650 AORUS ELITE AX", StringComparison.OrdinalIgnoreCase):
                 return Model.B650_AORUS_ELITE_AX;
             case var _ when name.Equals("B650 AORUS ELITE V2", StringComparison.OrdinalIgnoreCase):

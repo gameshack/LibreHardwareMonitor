@@ -2010,6 +2010,12 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.B650_EAGLE_AX: // IT8689E
+                    case Model.B650_EAGLE: // IT8689E
+                    case Model.B650_GAMING_X: // IT8689E
+                    case Model.B650_GAMING_X_AX_V2: // IT8689E
+                    case Model.B650_GAMING_X_V2: // IT8689E
+                    case Model.B650_UD_AC_Y1: // IT8689E
+                    case Model.B650_UD_AX_Y1: // IT8689E
                     case Model.B650_AORUS_ELITE: // IT8689E
                     case Model.B650_AORUS_ELITE_AX: // IT8689E
                     case Model.B650_AORUS_ELITE_V2: // IT8689E
