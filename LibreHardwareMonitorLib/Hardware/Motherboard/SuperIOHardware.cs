@@ -2333,6 +2333,10 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.Z390_AORUS_PRO:
+                    case Model.Z390_AORUS_MASTER_CF:
+                    case Model.Z390_AORUS_PRO_WIFI_CF:
+                    case Model.Z390_AORUS_ULTRA_CF:
+                    case Model.Z390_AORUS_XTREME_CF:
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 6.49f, 10));
                         v.Add(new Voltage("+12V", 2, 5f, 1));
@@ -3038,6 +3042,10 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.Z390_AORUS_PRO: // IT879XE
+                    case Model.Z390_AORUS_MASTER_CF: // IT879XE
+                    case Model.Z390_AORUS_PRO_WIFI_CF: // IT879XE
+                    case Model.Z390_AORUS_ULTRA_CF: // IT879XE
+                    case Model.Z390_AORUS_XTREME_CF: // IT879XE
                         v.Add(new Voltage("VCore", 0));
                         v.Add(new Voltage("DDRVTT AB", 1));
                         v.Add(new Voltage("Chipset Core", 2));

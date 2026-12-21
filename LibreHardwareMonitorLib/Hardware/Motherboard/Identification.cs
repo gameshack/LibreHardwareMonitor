@@ -366,6 +366,14 @@ internal class Identification
                 return Model.Z390_AORUS_ULTRA;
             case var _ when name.Equals("Z390 AORUS PRO-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.Z390_AORUS_PRO;
+            case var _ when name.Equals("Z390 AORUS MASTER-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z390_AORUS_MASTER_CF;
+            case var _ when name.Equals("Z390 AORUS PRO WIFI-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z390_AORUS_PRO_WIFI_CF;
+            case var _ when name.Equals("Z390 AORUS ULTRA-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z390_AORUS_ULTRA_CF;
+            case var _ when name.Equals("Z390 AORUS XTREME-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z390_AORUS_XTREME_CF;
             case var _ when name.Equals("Z390 UD", StringComparison.OrdinalIgnoreCase):
                 return Model.Z390_UD;
             case var _ when name.Equals("Z690 AORUS PRO", StringComparison.OrdinalIgnoreCase):
