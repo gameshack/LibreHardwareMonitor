@@ -741,6 +741,12 @@ internal class Identification
                 return Model.H510M_S2H_V2;
             case var _ when name.Equals("B650 AORUS ELITE", StringComparison.OrdinalIgnoreCase):
                 return Model.B650_AORUS_ELITE;
+            case var _ when name.Equals("B650E AORUS ELITE X AX ICE", StringComparison.OrdinalIgnoreCase):
+                return Model.B650E_AORUS_ELITE_X_AX_ICE;
+            case var _ when name.Equals("B650E AORUS STEALTH ICE", StringComparison.OrdinalIgnoreCase):
+                return Model.B650E_AORUS_STEALTH_ICE;
+            case var _ when name.Equals("B650M AORUS ELITE AX ICE", StringComparison.OrdinalIgnoreCase):
+                return Model.B650M_AORUS_ELITE_AX_ICE;
             case var _ when name.Equals("B650 EAGLE AX", StringComparison.OrdinalIgnoreCase):
                 return Model.B650_EAGLE_AX;
             case var _ when name.Equals("B650 EAGLE", StringComparison.OrdinalIgnoreCase):
