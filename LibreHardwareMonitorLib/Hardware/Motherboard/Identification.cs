@@ -413,6 +413,30 @@ internal class Identification
                 return Model.Z790_AORUS_PRO_X;
             case var _ when name.Equals("Z790 UD", StringComparison.OrdinalIgnoreCase):
                 return Model.Z790_UD;
+            case var _ when name.Equals("B760 DS3H", StringComparison.OrdinalIgnoreCase):
+                return Model.B760_DS3H;
+            case var _ when name.Equals("B760 DS3H AC", StringComparison.OrdinalIgnoreCase):
+                return Model.B760_DS3H_AC;
+            case var _ when name.Equals("B760 DS3H AX", StringComparison.OrdinalIgnoreCase):
+                return Model.B760_DS3H_AX;
+            case var _ when name.Equals("B760 DS3H AX V2", StringComparison.OrdinalIgnoreCase):
+                return Model.B760_DS3H_AX_V2;
+            case var _ when name.Equals("Z790 D", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_D;
+            case var _ when name.Equals("Z790 D AC", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_D_AC;
+            case var _ when name.Equals("Z790 D AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_D_AX;
+            case var _ when name.Equals("Z790 D WIFI", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_D_WIFI;
+            case var _ when name.Equals("Z790 EAGLE", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_EAGLE;
+            case var _ when name.Equals("Z790 EAGLE AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_EAGLE_AX;
+            case var _ when name.Equals("Z790 UD AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_UD_AX;
+            case var _ when name.Equals("Z790 UD WIFI7", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_UD_WIFI7;
             case var _ when name.Equals("Z790 UD AC", StringComparison.OrdinalIgnoreCase):
                 return Model.Z790_UD_AC;
             case var _ when name.Equals("Z790 GAMING X", StringComparison.OrdinalIgnoreCase):

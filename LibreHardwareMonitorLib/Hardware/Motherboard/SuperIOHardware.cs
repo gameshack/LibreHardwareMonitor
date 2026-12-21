@@ -2394,6 +2394,18 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.Z790_UD: // ITE IT8689E
+                    case Model.B760_DS3H: // ITE IT8689E
+                    case Model.B760_DS3H_AC: // ITE IT8689E
+                    case Model.B760_DS3H_AX: // ITE IT8689E
+                    case Model.B760_DS3H_AX_V2: // ITE IT8689E
+                    case Model.Z790_D: // ITE IT8689E
+                    case Model.Z790_D_AC: // ITE IT8689E
+                    case Model.Z790_D_AX: // ITE IT8689E
+                    case Model.Z790_D_WIFI: // ITE IT8689E
+                    case Model.Z790_EAGLE: // ITE IT8689E
+                    case Model.Z790_EAGLE_AX: // ITE IT8689E
+                    case Model.Z790_UD_AX: // ITE IT8689E
+                    case Model.Z790_UD_WIFI7: // ITE IT8689E
                     case Model.Z790_UD_AC: // ITE IT8689E
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 6.49f, 10));
