@@ -2705,6 +2705,11 @@ internal sealed class SuperIOHardware : Hardware
 
                     case Model.B660_DS3H_DDR4:
                     case Model.B660_DS3H_AC_DDR4:
+                    case Model.B660_DS3H_AX_DDR4:
+                    case Model.Z690_UD_AX_DDR4:
+                    case Model.Z690_UD_AX_DDR4_V2:
+                    case Model.Z690_UD_DDR4:
+                    case Model.Z690_UD_DDR4_V2:
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 6.5F, 10));
                         v.Add(new Voltage("+12V", 2, 5, 1));
