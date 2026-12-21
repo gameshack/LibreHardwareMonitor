@@ -2632,6 +2632,10 @@ internal sealed class SuperIOHardware : Hardware
 
                     case Model.B550_AORUS_ELITE:
                     case Model.B550_AORUS_ELITE_AX:
+                    case Model.B550_AORUS_ELITE_WIFI7:
+                    case Model.B550_EAGLE:
+                    case Model.B550_EAGLE_WIFI6:
+                    case Model.B550_UD_WIFI6E:
                     case Model.B550_GAMING_X:
                     case Model.B550_UD_AC:
                     case Model.B550M_AORUS_PRO:

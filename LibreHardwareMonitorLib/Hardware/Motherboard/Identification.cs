@@ -659,6 +659,14 @@ internal class Identification
             case var _ when name.Equals("B550 AORUS ELITE AX V2", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("B550 AORUS ELITE AX V3", StringComparison.OrdinalIgnoreCase):
                 return Model.B550_AORUS_ELITE_AX;
+            case var _ when name.Equals("B550 AORUS ELITE WIFI7", StringComparison.OrdinalIgnoreCase):
+                return Model.B550_AORUS_ELITE_WIFI7;
+            case var _ when name.Equals("B550 EAGLE", StringComparison.OrdinalIgnoreCase):
+                return Model.B550_EAGLE;
+            case var _ when name.Equals("B550 EAGLE WIFI6", StringComparison.OrdinalIgnoreCase):
+                return Model.B550_EAGLE_WIFI6;
+            case var _ when name.Equals("B550 UD WIFI6E", StringComparison.OrdinalIgnoreCase):
+                return Model.B550_UD_WIFI6E;
             case var _ when name.Equals("B550 GAMING X", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("B550 GAMING X V2", StringComparison.OrdinalIgnoreCase):
                 return Model.B550_GAMING_X;
