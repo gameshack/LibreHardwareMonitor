@@ -802,6 +802,26 @@ internal class Identification
                 return Model.B660_DS3H_AC_DDR4;
             case var _ when name.Equals("B660M DS3H AX DDR4", StringComparison.OrdinalIgnoreCase):
                 return Model.B660M_DS3H_AX_DDR4;
+            case var _ when name.Equals("B660M AORUS ELITE AX DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_AORUS_ELITE_AX_DDR4;
+            case var _ when name.Equals("B660M AORUS ELITE DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_AORUS_ELITE_DDR4;
+            case var _ when name.Equals("B660M D3H DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_D3H_DDR4;
+            case var _ when name.Equals("B660M DS3H DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_DS3H_DDR4;
+            case var _ when name.Equals("B660M GAMING AC DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_GAMING_AC_DDR4;
+            case var _ when name.Equals("B660M GAMING DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_GAMING_DDR4;
+            case var _ when name.Equals("B660M GAMING X AX DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_GAMING_X_AX_DDR4;
+            case var _ when name.Equals("B660M GAMING X DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.B660M_GAMING_X_DDR4;
+            case var _ when name.Equals("Q670M D3H DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.Q670M_D3H_DDR4;
+            case var _ when name.Equals("Z690M DS3H DDR4", StringComparison.OrdinalIgnoreCase):
+                return Model.Z690M_DS3H_DDR4;
             case var _ when name.Equals("MEG X570 UNIFY", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("MEG X570 UNIFY (MS-7C35)", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("MEG X570 ACE", StringComparison.OrdinalIgnoreCase):

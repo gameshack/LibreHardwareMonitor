@@ -2734,6 +2734,16 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.B660M_DS3H_AX_DDR4:
+                    case Model.B660M_AORUS_ELITE_AX_DDR4:
+                    case Model.B660M_AORUS_ELITE_DDR4:
+                    case Model.B660M_D3H_DDR4:
+                    case Model.B660M_DS3H_DDR4:
+                    case Model.B660M_GAMING_AC_DDR4:
+                    case Model.B660M_GAMING_DDR4:
+                    case Model.B660M_GAMING_X_AX_DDR4:
+                    case Model.B660M_GAMING_X_DDR4:
+                    case Model.Q670M_D3H_DDR4:
+                    case Model.Z690M_DS3H_DDR4:
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("VAXG", 1));
                         v.Add(new Voltage("CPU Input Auxiliary", 2));
