@@ -2295,6 +2295,10 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.Z390_M_GAMING: // IT8688E
+                    case Model.Z390_D: // IT8688E
+                    case Model.Z390_GAMING_X_CF: // IT8688E
+                    case Model.Z390_M_CF: // IT8688E
+                    case Model.Z390_UD_V2: // IT8688E
                     case Model.Z390_AORUS_ULTRA:
                     case Model.Z390_UD:
                         v.Add(new Voltage("Vcore", 0));

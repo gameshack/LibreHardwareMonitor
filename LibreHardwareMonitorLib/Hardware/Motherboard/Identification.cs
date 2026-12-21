@@ -354,6 +354,14 @@ internal class Identification
                 return Model.Z170N_WIFI;
             case var _ when name.Equals("Z390 M GAMING-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.Z390_M_GAMING;
+            case var _ when name.Equals("Z390 D", StringComparison.OrdinalIgnoreCase):
+                return Model.Z390_D;
+            case var _ when name.Equals("Z390 GAMING X-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z390_GAMING_X_CF;
+            case var _ when name.Equals("Z390 M-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z390_M_CF;
+            case var _ when name.Equals("Z390 UD V2", StringComparison.OrdinalIgnoreCase):
+                return Model.Z390_UD_V2;
             case var _ when name.Equals("Z390 AORUS ULTRA", StringComparison.OrdinalIgnoreCase):
                 return Model.Z390_AORUS_ULTRA;
             case var _ when name.Equals("Z390 AORUS PRO-CF", StringComparison.OrdinalIgnoreCase):
