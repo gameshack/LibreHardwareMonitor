@@ -2833,6 +2833,8 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.X670_AORUS_ELITE_AX:
+                    case Model.X670_GAMING_X_AX:
+                    case Model.X670_GAMING_X_AX_V2:
                         v.Add(new Voltage("Vcore", 0, 0, 1));
                         v.Add(new Voltage("+3.3V", 1, 6.49F, 10));
                         v.Add(new Voltage("+12V", 2, 5, 1));

@@ -1039,6 +1039,10 @@ internal class Identification
                 return Model.B650M_HDV_M_2;
             case var _ when name.Equals("X670 AORUS ELITE AX", StringComparison.OrdinalIgnoreCase):
                 return Model.X670_AORUS_ELITE_AX;
+            case var _ when name.Equals("X670 GAMING X AX", StringComparison.OrdinalIgnoreCase):
+                return Model.X670_GAMING_X_AX;
+            case var _ when name.Equals("X670 GAMING X AX V2", StringComparison.OrdinalIgnoreCase):
+                return Model.X670_GAMING_X_AX_V2;
             case var _ when name.Equals("PROART B760-CREATOR D4", StringComparison.OrdinalIgnoreCase):
                 return Model.PROART_B760_CREATOR_D4;
             case var _ when name.Equals("TUF GAMING B450-PLUS II", StringComparison.OrdinalIgnoreCase):

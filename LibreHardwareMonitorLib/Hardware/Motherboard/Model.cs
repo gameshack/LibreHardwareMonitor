@@ -463,6 +463,8 @@ public enum Model
     X870_AORUS_ELITE_WIFI7,
     X870_AORUS_ELITE_WIFI7_ICE,
     X670_AORUS_ELITE_AX,
+    X670_GAMING_X_AX,
+    X670_GAMING_X_AX_V2,
 
     // Shuttle
     FH67,
