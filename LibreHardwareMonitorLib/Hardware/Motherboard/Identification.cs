@@ -397,6 +397,12 @@ internal class Identification
                 return Model.ROG_MAXIMUS_X_APEX;
             case var _ when name.Equals("AB350-Gaming 3-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.AB350_Gaming_3;
+            case var _ when name.Equals("AX370-Gaming 3-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AX370_GAMING_3_CF;
+            case var _ when name.Equals("AX370-Gaming K3", StringComparison.OrdinalIgnoreCase):
+                return Model.AX370_GAMING_K3;
+            case var _ when name.Equals("AX370-Gaming K5-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.AX370_GAMING_K5_CF;
             case var _ when name.Equals("X399 AORUS Gaming 7", StringComparison.OrdinalIgnoreCase):
                 return Model.X399_AORUS_Gaming_7;
             case var _ when name.Equals("ROG ZENITH EXTREME", StringComparison.OrdinalIgnoreCase):

@@ -1781,6 +1781,9 @@ internal sealed class SuperIOHardware : Hardware
                     case Model.AX370_Gaming_K7: // IT8686E
                     case Model.AX370_Gaming_5:
                     case Model.AB350_Gaming_3: // IT8686E
+                    case Model.AX370_GAMING_3_CF: // IT8686E
+                    case Model.AX370_GAMING_K3: // IT8686E
+                    case Model.AX370_GAMING_K5_CF: // IT8686E
                         // Note: v3.3, v12, v5, and AVCC3 might be slightly off.
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 0.65f, 1));
