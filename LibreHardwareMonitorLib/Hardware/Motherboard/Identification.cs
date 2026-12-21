@@ -565,6 +565,8 @@ internal class Identification
                 return Model.B450_I_AORUS_PRO_WIFI;
             case var _ when name.Equals("X470 AORUS GAMING 7 WIFI-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.X470_AORUS_GAMING_7_WIFI;
+            case var _ when name.Equals("X470 AORUS GAMING 7 WIFI-50-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.X470_AORUS_GAMING_7_WIFI_50_CF;
             case var _ when name.Equals("X570 AORUS MASTER", StringComparison.OrdinalIgnoreCase):
                 return Model.X570_AORUS_MASTER;
             case var _ when name.Equals("X570 AORUS PRO", StringComparison.OrdinalIgnoreCase):

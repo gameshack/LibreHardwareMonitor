@@ -1944,6 +1944,7 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.X470_AORUS_GAMING_7_WIFI: // ITE IT8686E
+                    case Model.X470_AORUS_GAMING_7_WIFI_50_CF: // ITE IT8686E
                         v.Add(new Voltage("Vcore", 0, 0, 1));
                         v.Add(new Voltage("+3.3V", 1, 6.5F, 10));
                         v.Add(new Voltage("+12V", 2, 5, 1));
@@ -3009,6 +3010,7 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.X470_AORUS_GAMING_7_WIFI: // ITE IT8792
+                    case Model.X470_AORUS_GAMING_7_WIFI_50_CF: // ITE IT8792
                         v.Add(new Voltage("VIN0", 0, 0, 1));
                         v.Add(new Voltage("DDR VTT", 1, 0, 1));
                         v.Add(new Voltage("Chipset Core", 2, 0, 1));
