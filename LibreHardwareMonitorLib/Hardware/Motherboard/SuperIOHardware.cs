@@ -1972,6 +1972,8 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.B560M_AORUS_ELITE: // IT8689E
+                    case Model.B560_AORUS_PRO_AX: // IT8689E
+                    case Model.B560_HD3: // IT8689E
                     case Model.B560M_AORUS_PRO:
                     case Model.B560M_AORUS_PRO_AX:
                     case Model.B560I_AORUS_PRO_AX:

@@ -675,6 +675,10 @@ internal class Identification
                 return Model.B550_UD_AC;
             case var _ when name.Equals("B560M AORUS ELITE", StringComparison.OrdinalIgnoreCase):
                 return Model.B560M_AORUS_ELITE;
+            case var _ when name.Equals("B560 AORUS PRO AX", StringComparison.OrdinalIgnoreCase):
+                return Model.B560_AORUS_PRO_AX;
+            case var _ when name.Equals("B560 HD3", StringComparison.OrdinalIgnoreCase):
+                return Model.B560_HD3;
             case var _ when name.Equals("B560M AORUS PRO", StringComparison.OrdinalIgnoreCase):
                 return Model.B560M_AORUS_PRO;
             case var _ when name.Equals("B560M AORUS PRO AX", StringComparison.OrdinalIgnoreCase):
