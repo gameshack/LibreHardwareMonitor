@@ -2488,6 +2488,8 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.Z790_AORUS_PRO_X: // ITE IT8689E
+                    case Model.Z790_A_PRO_X_WIFI7: // ITE IT8689E
+                    case Model.Z790_AERO_G: // ITE IT8689E
                     case Model.Z690_AORUS_PRO:
                     case Model.Z690_AORUS_ULTRA: // ITE IT8689E
                     case Model.Z690_AORUS_MASTER: // ITE IT8689E
@@ -3159,6 +3161,8 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.Z790_AORUS_PRO_X: // ITE IT87952E
+                    case Model.Z790_A_PRO_X_WIFI7: // ITE IT87952E
+                    case Model.Z790_AERO_G: // ITE IT87952E
                     case Model.Z690_AORUS_PRO:
                     case Model.Z690_AORUS_MASTER: // ITE IT87952E
                         v.Add(new Voltage("Vcore", 0));

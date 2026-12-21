@@ -411,6 +411,10 @@ internal class Identification
             case var _ when name.Equals("Z790 AORUS PRO X", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("Z790 AORUS PRO X WIFI7", StringComparison.OrdinalIgnoreCase):
                 return Model.Z790_AORUS_PRO_X;
+            case var _ when name.Equals("Z790 A PRO X WIFI7", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_A_PRO_X_WIFI7;
+            case var _ when name.Equals("Z790 AERO G", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AERO_G;
             case var _ when name.Equals("Z790 UD", StringComparison.OrdinalIgnoreCase):
                 return Model.Z790_UD;
             case var _ when name.Equals("B760 DS3H", StringComparison.OrdinalIgnoreCase):
