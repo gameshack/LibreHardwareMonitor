@@ -441,6 +441,40 @@ internal class Identification
                 return Model.Z790_UD_AC;
             case var _ when name.Equals("Z790 GAMING X", StringComparison.OrdinalIgnoreCase):
                 return Model.Z790_GAMING_X;
+            case var _ when name.Equals("B760 AORUS ELITE", StringComparison.OrdinalIgnoreCase):
+                return Model.B760_AORUS_ELITE;
+            case var _ when name.Equals("B760 GAMING X", StringComparison.OrdinalIgnoreCase):
+                return Model.B760_GAMING_X;
+            case var _ when name.Equals("B760 GAMING X AX", StringComparison.OrdinalIgnoreCase):
+                return Model.B760_GAMING_X_AX;
+            case var _ when name.Equals("B760M AORUS PRO", StringComparison.OrdinalIgnoreCase):
+                return Model.B760M_AORUS_PRO;
+            case var _ when name.Equals("B760M AORUS PRO AX", StringComparison.OrdinalIgnoreCase):
+                return Model.B760M_AORUS_PRO_AX;
+            case var _ when name.Equals("Z790 AORUS ELITE", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AORUS_ELITE;
+            case var _ when name.Equals("Z790 AORUS ELITE AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AORUS_ELITE_AX;
+            case var _ when name.Equals("Z790 AORUS ELITE AX ICE", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AORUS_ELITE_AX_ICE;
+            case var _ when name.Equals("Z790 AORUS ELITE AX-W", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AORUS_ELITE_AX_W;
+            case var _ when name.Equals("Z790 AORUS ELITE X", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AORUS_ELITE_X;
+            case var _ when name.Equals("Z790 AORUS ELITE X AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AORUS_ELITE_X_AX;
+            case var _ when name.Equals("Z790 AORUS ELITE X WIFI7", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AORUS_ELITE_X_WIFI7;
+            case var _ when name.Equals("Z790 AORUS ELITE X-YM", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_AORUS_ELITE_X_YM;
+            case var _ when name.Equals("Z790 GAMING PLUS AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790_GAMING_PLUS_AX;
+            case var _ when name.Equals("Z790M AORUS ELITE", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790M_AORUS_ELITE;
+            case var _ when name.Equals("Z790M AORUS ELITE AX", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790M_AORUS_ELITE_AX;
+            case var _ when name.Equals("Z790M AORUS ELITE AX ICE", StringComparison.OrdinalIgnoreCase):
+                return Model.Z790M_AORUS_ELITE_AX_ICE;
             case var _ when name.Equals("Z790 GAMING X AX", StringComparison.OrdinalIgnoreCase):
                 return Model.Z790_GAMING_X_AX;
             case var _ when name.Equals("FH67", StringComparison.OrdinalIgnoreCase):

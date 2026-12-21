@@ -2439,6 +2439,23 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.Z790_GAMING_X: // ITE IT8689E
+                    case Model.B760_AORUS_ELITE: // ITE IT8689E
+                    case Model.B760_GAMING_X: // ITE IT8689E
+                    case Model.B760_GAMING_X_AX: // ITE IT8689E
+                    case Model.B760M_AORUS_PRO: // ITE IT8689E
+                    case Model.B760M_AORUS_PRO_AX: // ITE IT8689E
+                    case Model.Z790_AORUS_ELITE: // ITE IT8689E
+                    case Model.Z790_AORUS_ELITE_AX: // ITE IT8689E
+                    case Model.Z790_AORUS_ELITE_AX_ICE: // ITE IT8689E
+                    case Model.Z790_AORUS_ELITE_AX_W: // ITE IT8689E
+                    case Model.Z790_AORUS_ELITE_X: // ITE IT8689E
+                    case Model.Z790_AORUS_ELITE_X_AX: // ITE IT8689E
+                    case Model.Z790_AORUS_ELITE_X_WIFI7: // ITE IT8689E
+                    case Model.Z790_AORUS_ELITE_X_YM: // ITE IT8689E
+                    case Model.Z790_GAMING_PLUS_AX: // ITE IT8689E
+                    case Model.Z790M_AORUS_ELITE: // ITE IT8689E
+                    case Model.Z790M_AORUS_ELITE_AX: // ITE IT8689E
+                    case Model.Z790M_AORUS_ELITE_AX_ICE: // ITE IT8689E
                     case Model.Z790_GAMING_X_AX: // ITE IT8689E
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 6.49f, 10));
