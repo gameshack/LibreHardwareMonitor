@@ -581,6 +581,22 @@ internal class Identification
                 return Model.TUF_GAMING_B760M_PLUS_WIFI_D4;
             case var _ when name.Equals("B360 AORUS GAMING 3 WIFI-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.B360_AORUS_GAMING_3_WIFI_CF;
+            case var _ when name.Equals("B360 AORUS GAMING 3-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.B360_AORUS_GAMING_3_CF;
+            case var _ when name.Equals("H370 AORUS GAMING 3 WIFI-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.H370_AORUS_GAMING_3_WIFI_CF;
+            case var _ when name.Equals("H370 AORUS GAMING 3-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.H370_AORUS_GAMING_3_CF;
+            case var _ when name.Equals("Z370 AORUS Gaming 3", StringComparison.OrdinalIgnoreCase):
+                return Model.Z370_AORUS_GAMING_3;
+            case var _ when name.Equals("Z370 AORUS Gaming K3-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z370_AORUS_GAMING_K3_CF;
+            case var _ when name.Equals("Z370 AORUS Gaming WIFI-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z370_AORUS_GAMING_WIFI_CF;
+            case var _ when name.Equals("Z370 UD3H-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z370_UD3H_CF;
+            case var _ when name.Equals("Z370XP SLI-CF", StringComparison.OrdinalIgnoreCase):
+                return Model.Z370XP_SLI_CF;
             case var _ when name.Equals("B550I AORUS PRO AX", StringComparison.OrdinalIgnoreCase):
                 return Model.B550I_AORUS_PRO_AX;
             case var _ when name.Equals("B550M AORUS PRO", StringComparison.OrdinalIgnoreCase):

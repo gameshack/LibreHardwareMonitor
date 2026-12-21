@@ -2171,6 +2171,14 @@ internal sealed class SuperIOHardware : Hardware
                         break;
 
                     case Model.B360_AORUS_GAMING_3_WIFI_CF: // IT8688E
+                    case Model.B360_AORUS_GAMING_3_CF: // IT8688E
+                    case Model.H370_AORUS_GAMING_3_WIFI_CF: // IT8688E
+                    case Model.H370_AORUS_GAMING_3_CF: // IT8688E
+                    case Model.Z370_AORUS_GAMING_3: // IT8688E
+                    case Model.Z370_AORUS_GAMING_K3_CF: // IT8688E
+                    case Model.Z370_AORUS_GAMING_WIFI_CF: // IT8688E
+                    case Model.Z370_UD3H_CF: // IT8688E
+                    case Model.Z370XP_SLI_CF: // IT8688E
                         v.Add(new Voltage("Vcore", 0));
                         v.Add(new Voltage("+3.3V", 1, 29.4f, 45.3f));
                         v.Add(new Voltage("+12V", 2, 10f, 2f));
