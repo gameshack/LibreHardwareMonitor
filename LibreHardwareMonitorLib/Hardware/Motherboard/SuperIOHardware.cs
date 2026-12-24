@@ -1956,14 +1956,19 @@ internal sealed class SuperIOHardware : Hardware
                         t.Add(new Temperature("CPU", 2));
                         t.Add(new Temperature("PCIe x16", 3));
                         t.Add(new Temperature("VRM", 4));
-                        t.Add(new Temperature("Sensor #1", 5));
+                        t.Add(new Temperature("External #1", 5));
                         t.Add(new Temperature("Sensor #2", 6));
 
-                        for (int i = 0; i < superIO.Fans.Length; i++)
-                            f.Add(new Fan("Fan #" + (i + 1), i));
-
-                        for (int i = 0; i < superIO.Controls.Length; i++)
-                            c.Add(new Control("Fan #" + (i + 1), i));
+                        f.Add(new Fan("CPU Fan", 0));
+                        f.Add(new Fan("System Fan #1", 1));
+                        f.Add(new Fan("System Fan #2", 2));
+                        f.Add(new Fan("System Fan #3", 3));
+                        f.Add(new Fan("CPU Optional Fan", 4));
+                        c.Add(new Control("CPU Fan", 0));
+                        c.Add(new Control("System Fan #1", 1));
+                        c.Add(new Control("System Fan #2", 2));
+                        c.Add(new Control("System Fan #3", 3));
+                        c.Add(new Control("CPU Optional Fan", 4));
 
                         break;
 
@@ -2133,26 +2138,26 @@ internal sealed class SuperIOHardware : Hardware
                         v.Add(new Voltage("+3.3V", 1, 29.4f, 45.3f));
                         v.Add(new Voltage("+12V", 2, 10f, 2f));
                         v.Add(new Voltage("+5V", 3, 15f, 10f));
-                        v.Add(new Voltage("CPU Vcore", 4, 0, 1));
+                        v.Add(new Voltage("CPU VCCGT", 4, 0, 1));
                         v.Add(new Voltage("CPU System Agent", 5, 0, 1));
                         v.Add(new Voltage("DIMM A/B", 6, 0, 1));
                         v.Add(new Voltage("+3V Standby", 7, 1, 1));
                         v.Add(new Voltage("CMOS Battery", 8, 1, 1));
                         t.Add(new Temperature("System #1", 0));
-                        t.Add(new Temperature("Sensor #1", 1));
+                        t.Add(new Temperature("PCH", 1));
                         t.Add(new Temperature("CPU", 2));
                         t.Add(new Temperature("PCIe x16", 3));
                         t.Add(new Temperature("VRM MOS", 4));
-                        t.Add(new Temperature("PCH", 5));
+                        t.Add(new Temperature("System #2", 5));
                         f.Add(new Fan("CPU Fan", 0));
                         f.Add(new Fan("System Fan #1", 1));
                         f.Add(new Fan("System Fan #2", 2));
-                        f.Add(new Fan("PCH Fan", 3));
+                        f.Add(new Fan("System Fan #3 / Pump", 3));
                         f.Add(new Fan("CPU Optional Fan", 4));
                         c.Add(new Control("CPU Fan", 0));
                         c.Add(new Control("System Fan #1", 1));
                         c.Add(new Control("System Fan #2", 2));
-                        c.Add(new Control("PCH Fan", 3));
+                        c.Add(new Control("System Fan #3 / Pump", 3));
                         c.Add(new Control("CPU Optional Fan", 4));
 
                         break;
@@ -2253,10 +2258,10 @@ internal sealed class SuperIOHardware : Hardware
                         v.Add(new Voltage("CPU VCCGT", 4));
                         v.Add(new Voltage("CPU System Agent", 5));
                         v.Add(new Voltage("VDDQ", 6));
-                        v.Add(new Voltage("DDRVTT", 7));
-                        v.Add(new Voltage("PCHCore", 8));
-                        v.Add(new Voltage("CPU VCCIO", 9));
-                        v.Add(new Voltage("DDRVPP", 10));
+                        v.Add(new Voltage("+3V Standby", 7, 1, 1));
+                        v.Add(new Voltage("CMOS Battery", 8, 1, 1));
+                        v.Add(new Voltage("AVCC3", 9, 1, 1));
+                        v.Add(new Voltage("Voltage #11", 10, true));
                         t.Add(new Temperature("System #1", 0));
                         t.Add(new Temperature("PCH", 1));
                         t.Add(new Temperature("CPU", 2));
@@ -2282,10 +2287,10 @@ internal sealed class SuperIOHardware : Hardware
                         v.Add(new Voltage("CPU VCCGT", 4));
                         v.Add(new Voltage("CPU System Agent", 5));
                         v.Add(new Voltage("DDR", 6));
-                        v.Add(new Voltage("Voltage #7", 7, true));
-                        v.Add(new Voltage("+3V Standby", 8, 1f, 1f, -0.312f));
-                        v.Add(new Voltage("CMOS Battery", 9, 6f, 1f, 0.01f));
-                        v.Add(new Voltage("AVCC3", 10, 6f, 1f, 0.048f));
+                        v.Add(new Voltage("+3V Standby", 7, 1, 1));
+                        v.Add(new Voltage("CMOS Battery", 8, 1, 1));
+                        v.Add(new Voltage("AVCC3", 9, 1, 1));
+                        v.Add(new Voltage("Voltage #11", 10, true));
                         t.Add(new Temperature("System #1", 0));
                         t.Add(new Temperature("PCH", 1));
                         t.Add(new Temperature("CPU", 2));
@@ -2964,17 +2969,19 @@ internal sealed class SuperIOHardware : Hardware
                         v.Add(new Voltage("Chipset Core", 2, 0, 1));
                         v.Add(new Voltage("VIN3", 3, 0, 1));
                         v.Add(new Voltage("CPU VDD18", 4, 0, 1));
-                        v.Add(new Voltage("Chipset Core +2.5V", 5, 0.5F, 1));
+                        v.Add(new Voltage("Chipset Core +2.5V", 5, 6.49F, 10));
                         v.Add(new Voltage("+3V Standby", 6, 1, 10));
                         v.Add(new Voltage("CMOS Battery", 7, 0.7F, 1));
                         t.Add(new Temperature("PCIe x8", 0));
+                        t.Add(new Temperature("External #2", 1));
                         t.Add(new Temperature("System #2", 2));
 
-                        for (int i = 0; i < superIO.Fans.Length; i++)
-                            f.Add(new Fan("Fan #" + (i + 1), i));
-
-                        for (int i = 0; i < superIO.Controls.Length; i++)
-                            c.Add(new Control("Fan #" + (i + 1), i));
+                        f.Add(new Fan("System Fan #5 / Pump", 0));
+                        f.Add(new Fan("System Fan #6 / Pump", 1));
+                        f.Add(new Fan("System Fan #4", 2));
+                        c.Add(new Control("System Fan #5 / Pump", 0));
+                        c.Add(new Control("System Fan #6 / Pump", 1));
+                        c.Add(new Control("System Fan #4", 2));
 
                         break;
 
