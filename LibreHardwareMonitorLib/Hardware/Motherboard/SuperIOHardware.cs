@@ -235,6 +235,7 @@ internal sealed class SuperIOHardware : Hardware
             case Chip.IT8771E:
             case Chip.IT8772E:
             case Chip.IT8696E:
+            case Chip.IT8698E:
                 GetIteConfigurationsB(superIO, manufacturer, model, v, t, f, c);
                 break;
 
