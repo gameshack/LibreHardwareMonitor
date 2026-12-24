@@ -2984,8 +2984,8 @@ internal sealed class SuperIOHardware : Hardware
                         v.Add(new Voltage("Chipset Core", 2));
                         v.Add(new Voltage("VIN3", 3, true));
                         v.Add(new Voltage("VCCIO", 4));
-                        v.Add(new Voltage("Voltage #7", 5, true));
-                        v.Add(new Voltage("DDR VPP", 6));
+                        v.Add(new Voltage("DDR VPP", 5, 6.5F, 10));
+                        v.Add(new Voltage("Voltage #7", 6, true));
                         v.Add(new Voltage("+3V Standby", 7, 1f, 1f));
                         v.Add(new Voltage("CMOS Battery", 8, 1f, 1f));
                         t.Add(new Temperature("PCIe x8", 0));
