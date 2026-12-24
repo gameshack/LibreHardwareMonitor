@@ -442,7 +442,9 @@ internal class Identification
             case var _ when name.Equals("B350 GAMING PLUS (MS-7A34)", StringComparison.OrdinalIgnoreCase):
                 return Model.B350_Gaming_Plus;
             case var _ when name.Equals("B450 AORUS PRO", StringComparison.OrdinalIgnoreCase):
+            case var _ when name.Equals("B450 AORUS PRO-CF", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("B450 AORUS PRO WIFI", StringComparison.OrdinalIgnoreCase):
+            case var _ when name.Equals("B450 AORUS PRO WIFI-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.B450_AORUS_PRO;
             case var _ when name.Equals("B450 GAMING X", StringComparison.OrdinalIgnoreCase):
                 return Model.B450_GAMING_X;
@@ -457,6 +459,7 @@ internal class Identification
                 return Model.B450M_GAMING;
             case var _ when name.Equals("B450M AORUS M", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("B450M AORUS M-CF", StringComparison.OrdinalIgnoreCase):
+            case var _ when name.Equals("B450 AORUS M", StringComparison.OrdinalIgnoreCase):
                 return Model.B450_AORUS_M;
             case var _ when name.Equals("B450M DS3H", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("B450M DS3H WIFI", StringComparison.OrdinalIgnoreCase):
@@ -478,6 +481,8 @@ internal class Identification
                 return Model.B450M_K;
             case var _ when name.Equals("B450M I AORUS PRO WIFI", StringComparison.OrdinalIgnoreCase):
             case var _ when name.Equals("B450M I AORUS PRO WIFI-CF", StringComparison.OrdinalIgnoreCase):
+            case var _ when name.Equals("B450 I AORUS PRO WIFI", StringComparison.OrdinalIgnoreCase):
+            case var _ when name.Equals("B450 I AORUS PRO WIFI-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.B450_I_AORUS_PRO_WIFI;
             case var _ when name.Equals("X470 AORUS GAMING 7 WIFI-CF", StringComparison.OrdinalIgnoreCase):
                 return Model.X470_AORUS_GAMING_7_WIFI;
