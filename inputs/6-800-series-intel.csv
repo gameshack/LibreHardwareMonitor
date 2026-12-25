@@ -1,0 +1,1586 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,2,+12V,6,+12V,6,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860 AORUS ELITE WIFI7 ICE,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860 AORUS ELITE WIFI7 ICE,F11,1,temperature,0,System 1,,System #1,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,temperature,1,PCH,,PCH,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,temperature,2,CPU,,CPU,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,temperature,5,System 2,,System #2,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860 AORUS ELITE WIFI7 ICE,F11,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+B860 DS3H,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860 DS3H,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860 DS3H,F11,1,voltage,2,+12V,6,+12V,6,same
+B860 DS3H,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860 DS3H,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860 DS3H,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860 DS3H,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860 DS3H,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860 DS3H,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860 DS3H,F11,1,temperature,0,System 1,,System #1,,same
+B860 DS3H,F11,1,temperature,1,PCH,,PCH,,same
+B860 DS3H,F11,1,temperature,2,CPU,,CPU,,same
+B860 DS3H,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860 DS3H,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860 DS3H,F11,1,temperature,5,System 2,,System #2,,same
+B860 DS3H,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860 DS3H,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860 DS3H,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860 DS3H,F11,1,fan,3,FAN3A/B_PUMP,,System Fan #3A/B / Pump,,same
+B860 DS3H,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860 DS3H WIFI6E,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860 DS3H WIFI6E,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860 DS3H WIFI6E,F11,1,voltage,2,+12V,6,+12V,6,same
+B860 DS3H WIFI6E,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860 DS3H WIFI6E,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860 DS3H WIFI6E,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860 DS3H WIFI6E,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860 DS3H WIFI6E,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860 DS3H WIFI6E,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860 DS3H WIFI6E,F11,1,temperature,0,System 1,,System #1,,same
+B860 DS3H WIFI6E,F11,1,temperature,1,PCH,,PCH,,same
+B860 DS3H WIFI6E,F11,1,temperature,2,CPU,,CPU,,same
+B860 DS3H WIFI6E,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860 DS3H WIFI6E,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860 DS3H WIFI6E,F11,1,temperature,5,System 2,,System #2,,same
+B860 DS3H WIFI6E,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860 DS3H WIFI6E,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860 DS3H WIFI6E,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860 DS3H WIFI6E,F11,1,fan,3,FAN3A/B_PUMP,,System Fan #3A/B / Pump,,same
+B860 DS3H WIFI6E,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860 EAGLE WIFI6E,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860 EAGLE WIFI6E,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860 EAGLE WIFI6E,F11,1,voltage,2,+12V,6,+12V,6,same
+B860 EAGLE WIFI6E,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860 EAGLE WIFI6E,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860 EAGLE WIFI6E,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860 EAGLE WIFI6E,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860 EAGLE WIFI6E,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860 EAGLE WIFI6E,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860 EAGLE WIFI6E,F11,1,temperature,0,System 1,,System #1,,same
+B860 EAGLE WIFI6E,F11,1,temperature,1,PCH,,PCH,,same
+B860 EAGLE WIFI6E,F11,1,temperature,2,CPU,,CPU,,same
+B860 EAGLE WIFI6E,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860 EAGLE WIFI6E,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860 EAGLE WIFI6E,F11,1,temperature,5,System 2,,System #2,,same
+B860 EAGLE WIFI6E,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860 EAGLE WIFI6E,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860 EAGLE WIFI6E,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860 EAGLE WIFI6E,F11,1,fan,3,FAN3A/B_PUMP,,System Fan #3A/B / Pump,,same
+B860 EAGLE WIFI6E,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860 GAMING X WIFI6E,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860 GAMING X WIFI6E,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860 GAMING X WIFI6E,F11,1,voltage,2,+12V,6,+12V,6,same
+B860 GAMING X WIFI6E,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860 GAMING X WIFI6E,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860 GAMING X WIFI6E,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860 GAMING X WIFI6E,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860 GAMING X WIFI6E,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860 GAMING X WIFI6E,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860 GAMING X WIFI6E,F11,1,temperature,0,System 1,,System #1,,same
+B860 GAMING X WIFI6E,F11,1,temperature,1,PCH,,PCH,,same
+B860 GAMING X WIFI6E,F11,1,temperature,2,CPU,,CPU,,same
+B860 GAMING X WIFI6E,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860 GAMING X WIFI6E,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860 GAMING X WIFI6E,F11,1,temperature,5,System 2,,System #2,,same
+B860 GAMING X WIFI6E,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860 GAMING X WIFI6E,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860 GAMING X WIFI6E,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860 GAMING X WIFI6E,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B860 GAMING X WIFI6E,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860 GAMING X WIFI6E,F11,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+B860I AORUS PRO ICE,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860I AORUS PRO ICE,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860I AORUS PRO ICE,F10,1,voltage,2,+12V,6,+12V,6,same
+B860I AORUS PRO ICE,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860I AORUS PRO ICE,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860I AORUS PRO ICE,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860I AORUS PRO ICE,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860I AORUS PRO ICE,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860I AORUS PRO ICE,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860I AORUS PRO ICE,F10,1,temperature,0,System 1,,System #1,,same
+B860I AORUS PRO ICE,F10,1,temperature,1,PCH,,PCH,,same
+B860I AORUS PRO ICE,F10,1,temperature,2,CPU,,CPU,,same
+B860I AORUS PRO ICE,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860I AORUS PRO ICE,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860I AORUS PRO ICE,F10,1,temperature,5,System 2,,System #2,,same
+B860I AORUS PRO ICE,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860I AORUS PRO ICE,F10,1,fan,1,SYS_FAN,,System Fan,,same
+B860I AORUS PRO ICE,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M AORUS ELITE,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M AORUS ELITE,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M AORUS ELITE,F11,1,voltage,2,+12V,6,+12V,6,same
+B860M AORUS ELITE,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M AORUS ELITE,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M AORUS ELITE,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M AORUS ELITE,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M AORUS ELITE,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M AORUS ELITE,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M AORUS ELITE,F11,1,temperature,0,System 1,,System #1,,same
+B860M AORUS ELITE,F11,1,temperature,1,PCH,,PCH,,same
+B860M AORUS ELITE,F11,1,temperature,2,CPU,,CPU,,same
+B860M AORUS ELITE,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M AORUS ELITE,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M AORUS ELITE,F11,1,temperature,5,System 2,,System #2,,same
+B860M AORUS ELITE,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M AORUS ELITE,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M AORUS ELITE,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860M AORUS ELITE,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B860M AORUS ELITE,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M AORUS ELITE,F11,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+B860M AORUS ELITE WIFI6E,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M AORUS ELITE WIFI6E,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M AORUS ELITE WIFI6E,F11,1,voltage,2,+12V,6,+12V,6,same
+B860M AORUS ELITE WIFI6E,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M AORUS ELITE WIFI6E,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M AORUS ELITE WIFI6E,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M AORUS ELITE WIFI6E,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M AORUS ELITE WIFI6E,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M AORUS ELITE WIFI6E,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M AORUS ELITE WIFI6E,F11,1,temperature,0,System 1,,System #1,,same
+B860M AORUS ELITE WIFI6E,F11,1,temperature,1,PCH,,PCH,,same
+B860M AORUS ELITE WIFI6E,F11,1,temperature,2,CPU,,CPU,,same
+B860M AORUS ELITE WIFI6E,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M AORUS ELITE WIFI6E,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M AORUS ELITE WIFI6E,F11,1,temperature,5,System 2,,System #2,,same
+B860M AORUS ELITE WIFI6E,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M AORUS ELITE WIFI6E,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M AORUS ELITE WIFI6E,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860M AORUS ELITE WIFI6E,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B860M AORUS ELITE WIFI6E,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M AORUS ELITE WIFI6E,F11,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,2,+12V,6,+12V,6,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M AORUS ELITE WIFI6E ICE,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M AORUS ELITE WIFI6E ICE,F11,1,temperature,0,System 1,,System #1,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,temperature,1,PCH,,PCH,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,temperature,2,CPU,,CPU,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,temperature,5,System 2,,System #2,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M AORUS ELITE WIFI6E ICE,F11,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+B860M AORUS PRO WIFI7,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M AORUS PRO WIFI7,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M AORUS PRO WIFI7,F11,1,voltage,2,+12V,6,+12V,6,same
+B860M AORUS PRO WIFI7,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M AORUS PRO WIFI7,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M AORUS PRO WIFI7,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M AORUS PRO WIFI7,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M AORUS PRO WIFI7,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M AORUS PRO WIFI7,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M AORUS PRO WIFI7,F11,1,temperature,0,System 1,,System #1,,same
+B860M AORUS PRO WIFI7,F11,1,temperature,1,PCH,,PCH,,same
+B860M AORUS PRO WIFI7,F11,1,temperature,2,CPU,,CPU,,same
+B860M AORUS PRO WIFI7,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M AORUS PRO WIFI7,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M AORUS PRO WIFI7,F11,1,temperature,5,System 2,,System #2,,same
+B860M AORUS PRO WIFI7,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M AORUS PRO WIFI7,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M AORUS PRO WIFI7,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B860M AORUS PRO WIFI7,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B860M AORUS PRO WIFI7,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M AORUS PRO WIFI7,F11,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+B860M C,F4,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M C,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M C,F4,1,voltage,2,+12V,6,+12V,6,same
+B860M C,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M C,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M C,F4,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M C,F4,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M C,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M C,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M C,F4,1,temperature,0,System 1,,System #1,,same
+B860M C,F4,1,temperature,1,PCH,,PCH,,same
+B860M C,F4,1,temperature,2,CPU,,CPU,,same
+B860M C,F4,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M C,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M C,F4,1,temperature,5,System 2,,System #2,,same
+B860M C,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M C,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M C,F4,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M C,F4,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M D,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M D,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M D,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M D,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M D,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M D,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M D,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M D,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M D,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M D,F10,1,temperature,0,System 1,,System #1,,same
+B860M D,F10,1,temperature,1,PCH,,PCH,,same
+B860M D,F10,1,temperature,2,CPU,,CPU,,same
+B860M D,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M D,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M D,F10,1,temperature,5,System 2,,System #2,,same
+B860M D,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M D,F10,1,fan,1,FAN1_PUMP,,System Fan #1 / Pump,,same
+B860M D,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M D2H,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M D2H,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M D2H,F11,1,voltage,2,+12V,6,+12V,6,same
+B860M D2H,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M D2H,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M D2H,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M D2H,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M D2H,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M D2H,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M D2H,F11,1,temperature,0,System 1,,System #1,,same
+B860M D2H,F11,1,temperature,1,PCH,,PCH,,same
+B860M D2H,F11,1,temperature,2,CPU,,CPU,,same
+B860M D2H,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M D2H,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M D2H,F11,1,temperature,5,System 2,,System #2,,same
+B860M D2H,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M D2H,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M D2H,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M D2HX SI,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M D2HX SI,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M D2HX SI,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M D2HX SI,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M D2HX SI,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M D2HX SI,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M D2HX SI,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M D2HX SI,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M D2HX SI,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M D2HX SI,F10,1,temperature,0,System 1,,System #1,,same
+B860M D2HX SI,F10,1,temperature,1,PCH,,PCH,,same
+B860M D2HX SI,F10,1,temperature,2,CPU,,CPU,,same
+B860M D2HX SI,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M D2HX SI,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M D2HX SI,F10,1,temperature,5,System 2,,System #2,,same
+B860M D2HX SI,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M D2HX SI,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M D2HX SI,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M D2HX SI 5G,F1,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M D2HX SI 5G,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M D2HX SI 5G,F1,1,voltage,2,+12V,6,+12V,6,same
+B860M D2HX SI 5G,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M D2HX SI 5G,F1,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M D2HX SI 5G,F1,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M D2HX SI 5G,F1,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M D2HX SI 5G,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M D2HX SI 5G,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M D2HX SI 5G,F1,1,temperature,0,System 1,,System #1,,same
+B860M D2HX SI 5G,F1,1,temperature,1,PCH,,PCH,,same
+B860M D2HX SI 5G,F1,1,temperature,2,CPU,,CPU,,same
+B860M D2HX SI 5G,F1,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M D2HX SI 5G,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M D2HX SI 5G,F1,1,temperature,5,System 2,,System #2,,same
+B860M D2HX SI 5G,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M D2HX SI 5G,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M D2HX SI 5G,F1,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M D3HP,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M D3HP,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M D3HP,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M D3HP,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M D3HP,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M D3HP,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M D3HP,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M D3HP,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M D3HP,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M D3HP,F10,1,temperature,0,System 1,,System #1,,same
+B860M D3HP,F10,1,temperature,1,PCH,,PCH,,same
+B860M D3HP,F10,1,temperature,2,CPU,,CPU,,same
+B860M D3HP,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M D3HP,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M D3HP,F10,1,temperature,5,System 2,,System #2,,same
+B860M D3HP,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M D3HP,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M D3HP,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M D3HP,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M D3W,F2,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M D3W,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M D3W,F2,1,voltage,2,+12V,6,+12V,6,same
+B860M D3W,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M D3W,F2,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M D3W,F2,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M D3W,F2,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M D3W,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M D3W,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M D3W,F2,1,temperature,0,System 1,,System #1,,same
+B860M D3W,F2,1,temperature,1,PCH,,PCH,,same
+B860M D3W,F2,1,temperature,2,CPU,,CPU,,same
+B860M D3W,F2,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M D3W,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M D3W,F2,1,temperature,5,System 2,,System #2,,same
+B860M D3W,F2,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M D3W,F2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M D3W,F2,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M D3W,F2,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M DS3H,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M DS3H,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M DS3H,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M DS3H,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M DS3H,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M DS3H,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M DS3H,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M DS3H,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M DS3H,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M DS3H,F10,1,temperature,0,System 1,,System #1,,same
+B860M DS3H,F10,1,temperature,1,PCH,,PCH,,same
+B860M DS3H,F10,1,temperature,2,CPU,,CPU,,same
+B860M DS3H,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M DS3H,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M DS3H,F10,1,temperature,5,System 2,,System #2,,same
+B860M DS3H,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M DS3H,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M DS3H,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M DS3H,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M DS3H,FA6,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M DS3H,FA6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M DS3H,FA6,1,voltage,2,+12V,6,+12V,6,same
+B860M DS3H,FA6,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M DS3H,FA6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M DS3H,FA6,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M DS3H,FA6,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M DS3H,FA6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M DS3H,FA6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M DS3H,FA6,1,temperature,0,System 1,,System #1,,same
+B860M DS3H,FA6,1,temperature,1,PCH,,PCH,,same
+B860M DS3H,FA6,1,temperature,2,CPU,,CPU,,same
+B860M DS3H,FA6,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M DS3H,FA6,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M DS3H,FA6,1,temperature,5,System 2,,System #2,,same
+B860M DS3H,FA6,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M DS3H,FA6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M DS3H,FA6,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M DS3H,FA6,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M DS3H WIFI6E,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M DS3H WIFI6E,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M DS3H WIFI6E,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M DS3H WIFI6E,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M DS3H WIFI6E,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M DS3H WIFI6E,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M DS3H WIFI6E,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M DS3H WIFI6E,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M DS3H WIFI6E,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M DS3H WIFI6E,F10,1,temperature,0,System 1,,System #1,,same
+B860M DS3H WIFI6E,F10,1,temperature,1,PCH,,PCH,,same
+B860M DS3H WIFI6E,F10,1,temperature,2,CPU,,CPU,,same
+B860M DS3H WIFI6E,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M DS3H WIFI6E,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M DS3H WIFI6E,F10,1,temperature,5,System 2,,System #2,,same
+B860M DS3H WIFI6E,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M DS3H WIFI6E,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M DS3H WIFI6E,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M DS3H WIFI6E,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M DS3H WIFI6E,FA6,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M DS3H WIFI6E,FA6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M DS3H WIFI6E,FA6,1,voltage,2,+12V,6,+12V,6,same
+B860M DS3H WIFI6E,FA6,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M DS3H WIFI6E,FA6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M DS3H WIFI6E,FA6,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M DS3H WIFI6E,FA6,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M DS3H WIFI6E,FA6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M DS3H WIFI6E,FA6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M DS3H WIFI6E,FA6,1,temperature,0,System 1,,System #1,,same
+B860M DS3H WIFI6E,FA6,1,temperature,1,PCH,,PCH,,same
+B860M DS3H WIFI6E,FA6,1,temperature,2,CPU,,CPU,,same
+B860M DS3H WIFI6E,FA6,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M DS3H WIFI6E,FA6,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M DS3H WIFI6E,FA6,1,temperature,5,System 2,,System #2,,same
+B860M DS3H WIFI6E,FA6,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M DS3H WIFI6E,FA6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M DS3H WIFI6E,FA6,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M DS3H WIFI6E,FA6,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M E,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M E,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M E,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M E,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M E,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M E,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M E,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M E,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M E,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M E,F10,1,temperature,0,System 1,,System #1,,same
+B860M E,F10,1,temperature,1,PCH,,PCH,,same
+B860M E,F10,1,temperature,2,CPU,,CPU,,same
+B860M E,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M E,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M E,F10,1,temperature,5,System 2,,System #2,,same
+B860M E,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M E,F10,1,fan,1,FAN1_PUMP,,System Fan #1 / Pump,,same
+B860M E,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M E GEN5,F3,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M E GEN5,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M E GEN5,F3,1,voltage,2,+12V,6,+12V,6,same
+B860M E GEN5,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M E GEN5,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M E GEN5,F3,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M E GEN5,F3,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M E GEN5,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M E GEN5,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M E GEN5,F3,1,temperature,0,System 1,,System #1,,same
+B860M E GEN5,F3,1,temperature,1,PCH,,PCH,,same
+B860M E GEN5,F3,1,temperature,2,CPU,,CPU,,same
+B860M E GEN5,F3,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M E GEN5,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M E GEN5,F3,1,temperature,5,System 2,,System #2,,same
+B860M E GEN5,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M E GEN5,F3,1,fan,1,FAN1_PUMP,,System Fan #1 / Pump,,same
+B860M E GEN5,F3,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M EAGLE,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M EAGLE,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M EAGLE,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M EAGLE,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M EAGLE,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M EAGLE,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M EAGLE,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M EAGLE,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M EAGLE,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M EAGLE,F10,1,temperature,0,System 1,,System #1,,same
+B860M EAGLE,F10,1,temperature,1,PCH,,PCH,,same
+B860M EAGLE,F10,1,temperature,2,CPU,,CPU,,same
+B860M EAGLE,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M EAGLE,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M EAGLE,F10,1,temperature,5,System 2,,System #2,,same
+B860M EAGLE,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M EAGLE,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M EAGLE,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M EAGLE,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M EAGLE PLUS WIFI6E,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M EAGLE PLUS WIFI6E,F10,1,temperature,0,System 1,,System #1,,same
+B860M EAGLE PLUS WIFI6E,F10,1,temperature,1,PCH,,PCH,,same
+B860M EAGLE PLUS WIFI6E,F10,1,temperature,2,CPU,,CPU,,same
+B860M EAGLE PLUS WIFI6E,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M EAGLE PLUS WIFI6E,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M EAGLE PLUS WIFI6E,F10,1,temperature,5,System 2,,System #2,,same
+B860M EAGLE PLUS WIFI6E,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M EAGLE PLUS WIFI6E,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M EAGLE PLUS WIFI6E,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M EAGLE PLUS WIFI6E,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,2,+12V,6,+12V,6,same
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M EAGLE PLUS WIFI6E,FA5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M EAGLE PLUS WIFI6E,FA5,1,temperature,0,System 1,,System #1,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,temperature,1,PCH,,PCH,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,temperature,2,CPU,,CPU,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,temperature,5,System 2,,System #2,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M EAGLE PLUS WIFI6E,FA5,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M EAGLE V2,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M EAGLE V2,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M EAGLE V2,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M EAGLE V2,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M EAGLE V2,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M EAGLE V2,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M EAGLE V2,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M EAGLE V2,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M EAGLE V2,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M EAGLE V2,F10,1,temperature,0,System 1,,System #1,,same
+B860M EAGLE V2,F10,1,temperature,1,PCH,,PCH,,same
+B860M EAGLE V2,F10,1,temperature,2,CPU,,CPU,,same
+B860M EAGLE V2,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M EAGLE V2,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M EAGLE V2,F10,1,temperature,5,System 2,,System #2,,same
+B860M EAGLE V2,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M EAGLE V2,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M EAGLE V2,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M EAGLE V2,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M EAGLE WIFI6,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M EAGLE WIFI6,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M EAGLE WIFI6,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M EAGLE WIFI6,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M EAGLE WIFI6,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M EAGLE WIFI6,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M EAGLE WIFI6,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M EAGLE WIFI6,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M EAGLE WIFI6,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M EAGLE WIFI6,F10,1,temperature,0,System 1,,System #1,,same
+B860M EAGLE WIFI6,F10,1,temperature,1,PCH,,PCH,,same
+B860M EAGLE WIFI6,F10,1,temperature,2,CPU,,CPU,,same
+B860M EAGLE WIFI6,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M EAGLE WIFI6,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M EAGLE WIFI6,F10,1,temperature,5,System 2,,System #2,,same
+B860M EAGLE WIFI6,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M EAGLE WIFI6,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M EAGLE WIFI6,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M EAGLE WIFI6,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M EAGLE WIFI6 V2,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M EAGLE WIFI6 V2,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M EAGLE WIFI6 V2,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M EAGLE WIFI6 V2,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M EAGLE WIFI6 V2,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M EAGLE WIFI6 V2,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M EAGLE WIFI6 V2,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M EAGLE WIFI6 V2,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M EAGLE WIFI6 V2,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M EAGLE WIFI6 V2,F10,1,temperature,0,System 1,,System #1,,same
+B860M EAGLE WIFI6 V2,F10,1,temperature,1,PCH,,PCH,,same
+B860M EAGLE WIFI6 V2,F10,1,temperature,2,CPU,,CPU,,same
+B860M EAGLE WIFI6 V2,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M EAGLE WIFI6 V2,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M EAGLE WIFI6 V2,F10,1,temperature,5,System 2,,System #2,,same
+B860M EAGLE WIFI6 V2,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M EAGLE WIFI6 V2,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M EAGLE WIFI6 V2,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M EAGLE WIFI6 V2,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M GAMING WIFI6,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M GAMING WIFI6,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M GAMING WIFI6,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M GAMING WIFI6,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M GAMING WIFI6,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M GAMING WIFI6,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M GAMING WIFI6,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M GAMING WIFI6,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M GAMING WIFI6,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M GAMING WIFI6,F10,1,temperature,0,System 1,,System #1,,same
+B860M GAMING WIFI6,F10,1,temperature,1,PCH,,PCH,,same
+B860M GAMING WIFI6,F10,1,temperature,2,CPU,,CPU,,same
+B860M GAMING WIFI6,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M GAMING WIFI6,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M GAMING WIFI6,F10,1,temperature,5,System 2,,System #2,,same
+B860M GAMING WIFI6,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M GAMING WIFI6,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M GAMING WIFI6,F10,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M GAMING WIFI6,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M GAMING X,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M GAMING X,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M GAMING X,F11,1,voltage,2,+12V,6,+12V,6,same
+B860M GAMING X,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M GAMING X,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M GAMING X,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M GAMING X,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M GAMING X,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M GAMING X,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M GAMING X,F11,1,temperature,0,System 1,,System #1,,same
+B860M GAMING X,F11,1,temperature,1,PCH,,PCH,,same
+B860M GAMING X,F11,1,temperature,2,CPU,,CPU,,same
+B860M GAMING X,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M GAMING X,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M GAMING X,F11,1,temperature,5,System 2,,System #2,,same
+B860M GAMING X,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M GAMING X,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M GAMING X,F11,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M GAMING X,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M GAMING X WIFI6E,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M GAMING X WIFI6E,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M GAMING X WIFI6E,F11,1,voltage,2,+12V,6,+12V,6,same
+B860M GAMING X WIFI6E,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M GAMING X WIFI6E,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M GAMING X WIFI6E,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M GAMING X WIFI6E,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M GAMING X WIFI6E,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M GAMING X WIFI6E,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M GAMING X WIFI6E,F11,1,temperature,0,System 1,,System #1,,same
+B860M GAMING X WIFI6E,F11,1,temperature,1,PCH,,PCH,,same
+B860M GAMING X WIFI6E,F11,1,temperature,2,CPU,,CPU,,same
+B860M GAMING X WIFI6E,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M GAMING X WIFI6E,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M GAMING X WIFI6E,F11,1,temperature,5,System 2,,System #2,,same
+B860M GAMING X WIFI6E,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M GAMING X WIFI6E,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M GAMING X WIFI6E,F11,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+B860M GAMING X WIFI6E,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M H,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M H,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M H,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M H,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M H,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M H,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M H,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M H,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M H,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M H,F10,1,temperature,0,System 1,,System #1,,same
+B860M H,F10,1,temperature,1,PCH,,PCH,,same
+B860M H,F10,1,temperature,2,CPU,,CPU,,same
+B860M H,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M H,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M H,F10,1,temperature,5,System 2,,System #2,,same
+B860M H,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M H,F10,1,fan,1,FAN1_PUMP,,System Fan #1 / Pump,,same
+B860M H,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M K,F10,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M K,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M K,F10,1,voltage,2,+12V,6,+12V,6,same
+B860M K,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M K,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M K,F10,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M K,F10,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M K,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M K,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M K,F10,1,temperature,0,System 1,,System #1,,same
+B860M K,F10,1,temperature,1,PCH,,PCH,,same
+B860M K,F10,1,temperature,2,CPU,,CPU,,same
+B860M K,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M K,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M K,F10,1,temperature,5,System 2,,System #2,,same
+B860M K,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M K,F10,1,fan,1,FAN1_PUMP,,System Fan #1 / Pump,,same
+B860M K,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M K GEN5,F3,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M K GEN5,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M K GEN5,F3,1,voltage,2,+12V,6,+12V,6,same
+B860M K GEN5,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M K GEN5,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M K GEN5,F3,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M K GEN5,F3,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M K GEN5,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M K GEN5,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M K GEN5,F3,1,temperature,0,System 1,,System #1,,same
+B860M K GEN5,F3,1,temperature,1,PCH,,PCH,,same
+B860M K GEN5,F3,1,temperature,2,CPU,,CPU,,same
+B860M K GEN5,F3,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M K GEN5,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M K GEN5,F3,1,temperature,5,System 2,,System #2,,same
+B860M K GEN5,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M K GEN5,F3,1,fan,1,FAN1_PUMP,,System Fan #1 / Pump,,same
+B860M K GEN5,F3,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B860M POWER,F11,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+B860M POWER,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B860M POWER,F11,1,voltage,2,+12V,6,+12V,6,same
+B860M POWER,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B860M POWER,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B860M POWER,F11,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+B860M POWER,F11,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+B860M POWER,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M POWER,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M POWER,F11,1,temperature,0,System 1,,System #1,,same
+B860M POWER,F11,1,temperature,1,PCH,,PCH,,same
+B860M POWER,F11,1,temperature,2,CPU,,CPU,,same
+B860M POWER,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B860M POWER,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B860M POWER,F11,1,temperature,5,System 2,,System #2,,same
+B860M POWER,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B860M POWER,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B860M POWER,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+H810M D2HX SI GEN5,F4,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M D2HX SI GEN5,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M D2HX SI GEN5,F4,1,voltage,2,+12V,6,+12V,6,same
+H810M D2HX SI GEN5,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M D2HX SI GEN5,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M D2HX SI GEN5,F4,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M D2HX SI GEN5,F4,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M D2HX SI GEN5,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M D2HX SI GEN5,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M D2HX SI GEN5,F4,1,temperature,0,System 1,,System #1,,same
+H810M D2HX SI GEN5,F4,1,temperature,1,PCH,,PCH,,same
+H810M D2HX SI GEN5,F4,1,temperature,2,CPU,,CPU,,same
+H810M D2HX SI GEN5,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M D2HX SI GEN5,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M D2HX SI GEN5,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M D2HX SI GEN5,F4,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H810M GAMING WIFI6,F8,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M GAMING WIFI6,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M GAMING WIFI6,F8,1,voltage,2,+12V,6,+12V,6,same
+H810M GAMING WIFI6,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M GAMING WIFI6,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M GAMING WIFI6,F8,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M GAMING WIFI6,F8,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M GAMING WIFI6,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M GAMING WIFI6,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M GAMING WIFI6,F8,1,temperature,0,System 1,,System #1,,same
+H810M GAMING WIFI6,F8,1,temperature,1,PCH,,PCH,,same
+H810M GAMING WIFI6,F8,1,temperature,2,CPU,,CPU,,same
+H810M GAMING WIFI6,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M GAMING WIFI6,F8,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M GAMING WIFI6,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M GAMING WIFI6,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H810M GAMING WIFI6 GEN5,F4,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M GAMING WIFI6 GEN5,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M GAMING WIFI6 GEN5,F4,1,voltage,2,+12V,6,+12V,6,same
+H810M GAMING WIFI6 GEN5,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M GAMING WIFI6 GEN5,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M GAMING WIFI6 GEN5,F4,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M GAMING WIFI6 GEN5,F4,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M GAMING WIFI6 GEN5,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M GAMING WIFI6 GEN5,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M GAMING WIFI6 GEN5,F4,1,temperature,0,System 1,,System #1,,same
+H810M GAMING WIFI6 GEN5,F4,1,temperature,1,PCH,,PCH,,same
+H810M GAMING WIFI6 GEN5,F4,1,temperature,2,CPU,,CPU,,same
+H810M GAMING WIFI6 GEN5,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M GAMING WIFI6 GEN5,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M GAMING WIFI6 GEN5,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M GAMING WIFI6 GEN5,F4,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H810M H,F7,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M H,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M H,F7,1,voltage,2,+12V,6,+12V,6,same
+H810M H,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M H,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M H,F7,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M H,F7,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M H,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M H,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M H,F7,1,temperature,0,System 1,,System #1,,same
+H810M H,F7,1,temperature,1,PCH,,PCH,,same
+H810M H,F7,1,temperature,2,CPU,,CPU,,same
+H810M H,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M H,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M H,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M H,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H810M H,FA3,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M H,FA3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M H,FA3,1,voltage,2,+12V,6,+12V,6,same
+H810M H,FA3,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M H,FA3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M H,FA3,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M H,FA3,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M H,FA3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M H,FA3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M H,FA3,1,temperature,0,System 1,,System #1,,same
+H810M H,FA3,1,temperature,1,PCH,,PCH,,same
+H810M H,FA3,1,temperature,2,CPU,,CPU,,same
+H810M H,FA3,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M H,FA3,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M H,FA3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M H,FA3,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H810M H GEN5,F4,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M H GEN5,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M H GEN5,F4,1,voltage,2,+12V,6,+12V,6,same
+H810M H GEN5,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M H GEN5,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M H GEN5,F4,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M H GEN5,F4,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M H GEN5,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M H GEN5,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M H GEN5,F4,1,temperature,0,System 1,,System #1,,same
+H810M H GEN5,F4,1,temperature,1,PCH,,PCH,,same
+H810M H GEN5,F4,1,temperature,2,CPU,,CPU,,same
+H810M H GEN5,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M H GEN5,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M H GEN5,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M H GEN5,F4,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H810M K,F8,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M K,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M K,F8,1,voltage,2,+12V,6,+12V,6,same
+H810M K,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M K,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M K,F8,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M K,F8,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M K,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M K,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M K,F8,1,temperature,0,System 1,,System #1,,same
+H810M K,F8,1,temperature,1,PCH,,PCH,,same
+H810M K,F8,1,temperature,2,CPU,,CPU,,same
+H810M K,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M K,F8,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M K,F8,1,fan,1,SYS_FAN,,System Fan,,same
+H810M K GEN5,F4,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M K GEN5,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M K GEN5,F4,1,voltage,2,+12V,6,+12V,6,same
+H810M K GEN5,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M K GEN5,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M K GEN5,F4,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M K GEN5,F4,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M K GEN5,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M K GEN5,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M K GEN5,F4,1,temperature,0,System 1,,System #1,,same
+H810M K GEN5,F4,1,temperature,1,PCH,,PCH,,same
+H810M K GEN5,F4,1,temperature,2,CPU,,CPU,,same
+H810M K GEN5,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M K GEN5,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M K GEN5,F4,1,fan,1,SYS_FAN,,System Fan,,same
+H810M S2H,F7,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M S2H,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M S2H,F7,1,voltage,2,+12V,6,+12V,6,same
+H810M S2H,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M S2H,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M S2H,F7,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M S2H,F7,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M S2H,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M S2H,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M S2H,F7,1,temperature,0,System 1,,System #1,,same
+H810M S2H,F7,1,temperature,1,PCH,,PCH,,same
+H810M S2H,F7,1,temperature,2,CPU,,CPU,,same
+H810M S2H,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M S2H,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M S2H,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M S2H,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H810M S2H,FA3,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M S2H,FA3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M S2H,FA3,1,voltage,2,+12V,6,+12V,6,same
+H810M S2H,FA3,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M S2H,FA3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M S2H,FA3,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M S2H,FA3,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M S2H,FA3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M S2H,FA3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M S2H,FA3,1,temperature,0,System 1,,System #1,,same
+H810M S2H,FA3,1,temperature,1,PCH,,PCH,,same
+H810M S2H,FA3,1,temperature,2,CPU,,CPU,,same
+H810M S2H,FA3,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M S2H,FA3,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M S2H,FA3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M S2H,FA3,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H810M S2H GEN5,F4,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+H810M S2H GEN5,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H810M S2H GEN5,F4,1,voltage,2,+12V,6,+12V,6,same
+H810M S2H GEN5,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H810M S2H GEN5,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H810M S2H GEN5,F4,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+H810M S2H GEN5,F4,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+H810M S2H GEN5,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M S2H GEN5,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M S2H GEN5,F4,1,temperature,0,System 1,,System #1,,same
+H810M S2H GEN5,F4,1,temperature,1,PCH,,PCH,,same
+H810M S2H GEN5,F4,1,temperature,2,CPU,,CPU,,same
+H810M S2H GEN5,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+H810M S2H GEN5,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+H810M S2H GEN5,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H810M S2H GEN5,F4,1,fan,2,SYS_FAN2,,System Fan #2,,same
+W880 AI TOP,F8,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+W880 AI TOP,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+W880 AI TOP,F8,1,voltage,2,+12V,6,+12V,6,same
+W880 AI TOP,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+W880 AI TOP,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+W880 AI TOP,F8,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+W880 AI TOP,F8,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+W880 AI TOP,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+W880 AI TOP,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+W880 AI TOP,F8,1,temperature,0,System 1,,System #1,,same
+W880 AI TOP,F8,1,temperature,1,PCH,,PCH,,same
+W880 AI TOP,F8,1,temperature,2,CPU,,CPU,,same
+W880 AI TOP,F8,1,temperature,3,PCIEX16,,PCIe x16,,same
+W880 AI TOP,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+W880 AI TOP,F8,1,temperature,5,EC_TEMP1,,External #1,,same
+W880 AI TOP,F8,1,fan,0,CPU_FAN,,CPU Fan,,same
+W880 AI TOP,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
+W880 AI TOP,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
+W880 AI TOP,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
+W880 AI TOP,F8,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+W880 AI TOP,F8,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+W880 AI TOP,F8,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+W880 AI TOP,F8,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+W880 AI TOP,F8,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+W880 AI TOP,F8,2,voltage,7,,,+3V Standby,2,supply inside the chip
+W880 AI TOP,F8,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+W880 AI TOP,F8,2,temperature,0,PCIEX4,,PCIe x4,,same
+W880 AI TOP,F8,2,temperature,1,EC_TEMP2,,External #2,,same
+W880 AI TOP,F8,2,temperature,2,System 2,,System #2,,same
+W880 AI TOP,F8,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+W880 AI TOP,F8,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+W880 AI TOP,F8,2,fan,2,SYS_FAN4,,System Fan #4,,same
+W880 AI TOP,F8,2,fan,3,SYS_FAN7,,,,"third chip, LHM doesn't read it"
+Z890 AERO D,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AERO D,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AERO D,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 AERO D,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AERO D,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AERO D,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AERO D,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AERO D,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AERO D,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AERO D,F21,1,temperature,0,System 1,,System #1,,same
+Z890 AERO D,F21,1,temperature,1,PCH,,PCH,,same
+Z890 AERO D,F21,1,temperature,2,CPU,,CPU,,same
+Z890 AERO D,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AERO D,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AERO D,F21,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AERO D,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AERO D,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AERO D,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AERO D,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AERO D,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AERO D,F21,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AERO D,F21,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AERO D,F21,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z890 AERO D,F21,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AERO D,F21,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AERO D,F21,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AERO D,F21,2,temperature,0,PCIEX4,,PCIe x4,,same
+Z890 AERO D,F21,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AERO D,F21,2,temperature,2,System 2,,System #2,,same
+Z890 AERO D,F21,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AERO D,F21,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AERO D,F21,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AERO D,F21,2,fan,3,SYS_FAN7,,,,"third chip, LHM doesn't read it"
+Z890 AERO G,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AERO G,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AERO G,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 AERO G,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AERO G,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AERO G,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AERO G,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AERO G,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AERO G,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AERO G,F21,1,temperature,0,System 1,,System #1,,same
+Z890 AERO G,F21,1,temperature,1,PCH,,PCH,,same
+Z890 AERO G,F21,1,temperature,2,CPU,,CPU,,same
+Z890 AERO G,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AERO G,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AERO G,F21,1,temperature,5,System 2,,System #2,,same
+Z890 AERO G,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AERO G,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AERO G,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AERO G,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AERO G,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AERO G,F21,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 AI TOP,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AI TOP,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AI TOP,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 AI TOP,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AI TOP,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AI TOP,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AI TOP,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AI TOP,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AI TOP,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AI TOP,F21,1,temperature,0,System 1,,System #1,,same
+Z890 AI TOP,F21,1,temperature,1,PCH,,PCH,,same
+Z890 AI TOP,F21,1,temperature,2,CPU,,CPU,,same
+Z890 AI TOP,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AI TOP,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AI TOP,F21,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AI TOP,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AI TOP,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AI TOP,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AI TOP,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AI TOP,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AI TOP,F21,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AI TOP,F21,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AI TOP,F21,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z890 AI TOP,F21,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AI TOP,F21,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AI TOP,F21,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AI TOP,F21,2,temperature,0,PCIEX4,,PCIe x4,,same
+Z890 AI TOP,F21,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AI TOP,F21,2,temperature,2,System 2,,System #2,,same
+Z890 AI TOP,F21,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AI TOP,F21,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AI TOP,F21,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AI TOP,F21,2,fan,3,SYS_FAN7,,,,"third chip, LHM doesn't read it"
+Z890 AORUS ELITE DUO X,F3,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS ELITE DUO X,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS ELITE DUO X,F3,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS ELITE DUO X,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS ELITE DUO X,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS ELITE DUO X,F3,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS ELITE DUO X,F3,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS ELITE DUO X,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS ELITE DUO X,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS ELITE DUO X,F3,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS ELITE DUO X,F3,1,temperature,1,VRM MOS,,VRM MOS,,same
+Z890 AORUS ELITE DUO X,F3,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS ELITE DUO X,F3,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS ELITE DUO X,F3,1,temperature,4,PCH,,PCH,,same
+Z890 AORUS ELITE DUO X,F3,1,temperature,5,System 2,,System #2,,same
+Z890 AORUS ELITE DUO X,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS ELITE DUO X,F3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS ELITE DUO X,F3,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS ELITE DUO X,F3,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS ELITE DUO X,F3,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS ELITE DUO X,F3,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 AORUS ELITE WIFI7,F20,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS ELITE WIFI7,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS ELITE WIFI7,F20,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS ELITE WIFI7,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS ELITE WIFI7,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS ELITE WIFI7,F20,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS ELITE WIFI7,F20,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS ELITE WIFI7,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS ELITE WIFI7,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS ELITE WIFI7,F20,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS ELITE WIFI7,F20,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS ELITE WIFI7,F20,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS ELITE WIFI7,F20,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS ELITE WIFI7,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS ELITE WIFI7,F20,1,temperature,5,System 2,,System #2,,same
+Z890 AORUS ELITE WIFI7,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS ELITE WIFI7,F20,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS ELITE WIFI7,F20,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS ELITE WIFI7,F20,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS ELITE WIFI7,F20,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS ELITE WIFI7,F20,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS ELITE WIFI7 ICE,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS ELITE WIFI7 ICE,F20,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,temperature,5,System 2,,System #2,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS ELITE WIFI7 ICE,F20,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,temperature,1,VRM MOS,,VRM MOS,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,temperature,4,PCH,,PCH,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,temperature,5,System 2,,System #2,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS ELITE WIFI7 PLUS,F5,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 AORUS ELITE X ICE,F20,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS ELITE X ICE,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS ELITE X ICE,F20,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS ELITE X ICE,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS ELITE X ICE,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS ELITE X ICE,F20,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS ELITE X ICE,F20,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS ELITE X ICE,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS ELITE X ICE,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS ELITE X ICE,F20,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS ELITE X ICE,F20,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS ELITE X ICE,F20,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS ELITE X ICE,F20,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS ELITE X ICE,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS ELITE X ICE,F20,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AORUS ELITE X ICE,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS ELITE X ICE,F20,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS ELITE X ICE,F20,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS ELITE X ICE,F20,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS ELITE X ICE,F20,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS ELITE X ICE,F20,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AORUS ELITE X ICE,F20,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AORUS ELITE X ICE,F20,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z890 AORUS ELITE X ICE,F20,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AORUS ELITE X ICE,F20,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS ELITE X ICE,F20,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS ELITE X ICE,F20,2,temperature,0,PCIEX4,,PCIe x4,,same
+Z890 AORUS ELITE X ICE,F20,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AORUS ELITE X ICE,F20,2,temperature,2,System 2,,System #2,,same
+Z890 AORUS ELITE X ICE,F20,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AORUS ELITE X ICE,F20,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AORUS ELITE X ICE,F20,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AORUS ELITE X ICE,F20,2,fan,3,SYS_FAN7,,,,"third chip, LHM doesn't read it"
+Z890 AORUS MASTER,F20,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS MASTER,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS MASTER,F20,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS MASTER,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS MASTER,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS MASTER,F20,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS MASTER,F20,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS MASTER,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS MASTER,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS MASTER,F20,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS MASTER,F20,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS MASTER,F20,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS MASTER,F20,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS MASTER,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS MASTER,F20,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AORUS MASTER,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS MASTER,F20,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS MASTER,F20,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS MASTER,F20,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS MASTER,F20,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS MASTER,F20,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AORUS MASTER,F20,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AORUS MASTER,F20,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z890 AORUS MASTER,F20,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AORUS MASTER,F20,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS MASTER,F20,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS MASTER,F20,2,temperature,0,PCIEX4,,PCIe x4,,same
+Z890 AORUS MASTER,F20,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AORUS MASTER,F20,2,temperature,2,System 2,,System #2,,same
+Z890 AORUS MASTER,F20,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AORUS MASTER,F20,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AORUS MASTER,F20,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AORUS MASTER,F20,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+Z890 AORUS MASTER,F20,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+Z890 AORUS MASTER AI TOP,F20,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS MASTER AI TOP,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS MASTER AI TOP,F20,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS MASTER AI TOP,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS MASTER AI TOP,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS MASTER AI TOP,F20,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS MASTER AI TOP,F20,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS MASTER AI TOP,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS MASTER AI TOP,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS MASTER AI TOP,F20,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS MASTER AI TOP,F20,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS MASTER AI TOP,F20,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS MASTER AI TOP,F20,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS MASTER AI TOP,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS MASTER AI TOP,F20,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AORUS MASTER AI TOP,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS MASTER AI TOP,F20,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS MASTER AI TOP,F20,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS MASTER AI TOP,F20,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS MASTER AI TOP,F20,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS MASTER AI TOP,F20,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AORUS MASTER AI TOP,F20,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AORUS MASTER AI TOP,F20,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z890 AORUS MASTER AI TOP,F20,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AORUS MASTER AI TOP,F20,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS MASTER AI TOP,F20,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS MASTER AI TOP,F20,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z890 AORUS MASTER AI TOP,F20,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AORUS MASTER AI TOP,F20,2,temperature,2,System 2,,System #2,,same
+Z890 AORUS MASTER AI TOP,F20,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AORUS MASTER AI TOP,F20,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AORUS MASTER AI TOP,F20,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AORUS MASTER AI TOP,F20,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+Z890 AORUS MASTER AI TOP,F20,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+Z890 AORUS PRO ICE,F20,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS PRO ICE,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS PRO ICE,F20,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS PRO ICE,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS PRO ICE,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS PRO ICE,F20,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS PRO ICE,F20,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS PRO ICE,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS PRO ICE,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS PRO ICE,F20,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS PRO ICE,F20,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS PRO ICE,F20,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS PRO ICE,F20,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS PRO ICE,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS PRO ICE,F20,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AORUS PRO ICE,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS PRO ICE,F20,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS PRO ICE,F20,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS PRO ICE,F20,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS PRO ICE,F20,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS PRO ICE,F20,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AORUS PRO ICE,F20,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AORUS PRO ICE,F20,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z890 AORUS PRO ICE,F20,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AORUS PRO ICE,F20,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS PRO ICE,F20,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS PRO ICE,F20,2,temperature,0,PCIEX4,,PCIe x4,,same
+Z890 AORUS PRO ICE,F20,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AORUS PRO ICE,F20,2,temperature,2,System 2,,System #2,,same
+Z890 AORUS PRO ICE,F20,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AORUS PRO ICE,F20,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AORUS PRO ICE,F20,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AORUS PRO ICE,F20,2,fan,3,SYS_FAN7,,,,"third chip, LHM doesn't read it"
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS TACHYON DUO X ICE,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS TACHYON DUO X ICE,F2,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS TACHYON DUO X ICE,F2,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS TACHYON DUO X ICE,F2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS TACHYON DUO X ICE,F2,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,temperature,2,System 2,,System #2,,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AORUS TACHYON DUO X ICE,F2,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+Z890 AORUS TACHYON ICE,F7,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS TACHYON ICE,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS TACHYON ICE,F7,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS TACHYON ICE,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS TACHYON ICE,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS TACHYON ICE,F7,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS TACHYON ICE,F7,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS TACHYON ICE,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS TACHYON ICE,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS TACHYON ICE,F7,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS TACHYON ICE,F7,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS TACHYON ICE,F7,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS TACHYON ICE,F7,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS TACHYON ICE,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS TACHYON ICE,F7,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AORUS TACHYON ICE,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS TACHYON ICE,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS TACHYON ICE,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS TACHYON ICE,F7,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS TACHYON ICE,F7,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS TACHYON ICE,F7,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AORUS TACHYON ICE,F7,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AORUS TACHYON ICE,F7,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AORUS TACHYON ICE,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS TACHYON ICE,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS TACHYON ICE,F7,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z890 AORUS TACHYON ICE,F7,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AORUS TACHYON ICE,F7,2,temperature,2,System 2,,System #2,,same
+Z890 AORUS TACHYON ICE,F7,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AORUS TACHYON ICE,F7,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AORUS TACHYON ICE,F7,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AORUS TACHYON ICE,F7,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+Z890 AORUS XTREME AI TOP,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 AORUS XTREME AI TOP,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 AORUS XTREME AI TOP,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 AORUS XTREME AI TOP,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 AORUS XTREME AI TOP,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 AORUS XTREME AI TOP,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 AORUS XTREME AI TOP,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 AORUS XTREME AI TOP,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS XTREME AI TOP,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS XTREME AI TOP,F21,1,temperature,0,System 1,,System #1,,same
+Z890 AORUS XTREME AI TOP,F21,1,temperature,1,PCH,,PCH,,same
+Z890 AORUS XTREME AI TOP,F21,1,temperature,2,CPU,,CPU,,same
+Z890 AORUS XTREME AI TOP,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 AORUS XTREME AI TOP,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 AORUS XTREME AI TOP,F21,1,temperature,5,EC_TEMP1,,External #1,,same
+Z890 AORUS XTREME AI TOP,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 AORUS XTREME AI TOP,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 AORUS XTREME AI TOP,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 AORUS XTREME AI TOP,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 AORUS XTREME AI TOP,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 AORUS XTREME AI TOP,F21,2,voltage,1,VDD2 CPU,1,CPU VDD2,1,same
+Z890 AORUS XTREME AI TOP,F21,2,voltage,2,PCH 0.82V,1,PCH +0.82V,1,same
+Z890 AORUS XTREME AI TOP,F21,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z890 AORUS XTREME AI TOP,F21,2,voltage,5,PCH 1.8V,1,PCH +1.8V,1,same
+Z890 AORUS XTREME AI TOP,F21,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AORUS XTREME AI TOP,F21,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AORUS XTREME AI TOP,F21,2,temperature,0,PCIEX4,,PCIe x4,,same
+Z890 AORUS XTREME AI TOP,F21,2,temperature,1,EC_TEMP2,,External #2,,same
+Z890 AORUS XTREME AI TOP,F21,2,temperature,2,System 2,,System #2,,same
+Z890 AORUS XTREME AI TOP,F21,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z890 AORUS XTREME AI TOP,F21,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z890 AORUS XTREME AI TOP,F21,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z890 AORUS XTREME AI TOP,F21,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+Z890 AORUS XTREME AI TOP,F21,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+Z890 AORUS XTREME AI TOP,F21,2,fan,5,DDR_FAN,,,,"third chip, LHM doesn't read it"
+Z890 D PLUS,F4,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 D PLUS,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 D PLUS,F4,1,voltage,2,+12V,6,+12V,6,same
+Z890 D PLUS,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 D PLUS,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 D PLUS,F4,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 D PLUS,F4,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 D PLUS,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 D PLUS,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 D PLUS,F4,1,temperature,0,System 1,,System #1,,same
+Z890 D PLUS,F4,1,temperature,1,PCH,,PCH,,same
+Z890 D PLUS,F4,1,temperature,2,CPU,,CPU,,same
+Z890 D PLUS,F4,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 D PLUS,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 D PLUS,F4,1,temperature,5,System 2,,System #2,,same
+Z890 D PLUS,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 D PLUS,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 D PLUS,F4,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 D PLUS,F4,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 D PLUS,F4,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 D PLUS,F4,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 EAGLE,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 EAGLE,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 EAGLE,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 EAGLE,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 EAGLE,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 EAGLE,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 EAGLE,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 EAGLE,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 EAGLE,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 EAGLE,F21,1,temperature,0,System 1,,System #1,,same
+Z890 EAGLE,F21,1,temperature,1,PCH,,PCH,,same
+Z890 EAGLE,F21,1,temperature,2,CPU,,CPU,,same
+Z890 EAGLE,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 EAGLE,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 EAGLE,F21,1,temperature,5,System 2,,System #2,,same
+Z890 EAGLE,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 EAGLE,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 EAGLE,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 EAGLE,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 EAGLE,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 EAGLE,F21,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 EAGLE PLUS,F5,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 EAGLE PLUS,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 EAGLE PLUS,F5,1,voltage,2,+12V,6,+12V,6,same
+Z890 EAGLE PLUS,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 EAGLE PLUS,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 EAGLE PLUS,F5,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 EAGLE PLUS,F5,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 EAGLE PLUS,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 EAGLE PLUS,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 EAGLE PLUS,F5,1,temperature,0,System 1,,System #1,,same
+Z890 EAGLE PLUS,F5,1,temperature,1,VRM MOS,,VRM MOS,,same
+Z890 EAGLE PLUS,F5,1,temperature,2,CPU,,CPU,,same
+Z890 EAGLE PLUS,F5,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 EAGLE PLUS,F5,1,temperature,4,PCH,,PCH,,same
+Z890 EAGLE PLUS,F5,1,temperature,5,System 2,,System #2,,same
+Z890 EAGLE PLUS,F5,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 EAGLE PLUS,F5,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 EAGLE PLUS,F5,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 EAGLE PLUS,F5,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 EAGLE PLUS,F5,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 EAGLE PLUS,F5,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 EAGLE WIFI7,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 EAGLE WIFI7,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 EAGLE WIFI7,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 EAGLE WIFI7,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 EAGLE WIFI7,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 EAGLE WIFI7,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 EAGLE WIFI7,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 EAGLE WIFI7,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 EAGLE WIFI7,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 EAGLE WIFI7,F21,1,temperature,0,System 1,,System #1,,same
+Z890 EAGLE WIFI7,F21,1,temperature,1,PCH,,PCH,,same
+Z890 EAGLE WIFI7,F21,1,temperature,2,CPU,,CPU,,same
+Z890 EAGLE WIFI7,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 EAGLE WIFI7,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 EAGLE WIFI7,F21,1,temperature,5,System 2,,System #2,,same
+Z890 EAGLE WIFI7,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 EAGLE WIFI7,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 EAGLE WIFI7,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 EAGLE WIFI7,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 EAGLE WIFI7,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 EAGLE WIFI7,F21,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,2,+12V,6,+12V,6,same
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 EAGLE WIFI7 PLUS,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 EAGLE WIFI7 PLUS,F5,1,temperature,0,System 1,,System #1,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,temperature,1,VRM MOS,,VRM MOS,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,temperature,2,CPU,,CPU,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,temperature,4,PCH,,PCH,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,temperature,5,System 2,,System #2,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 EAGLE WIFI7 PLUS,F5,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 GAMING X WIFI7,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 GAMING X WIFI7,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 GAMING X WIFI7,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 GAMING X WIFI7,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 GAMING X WIFI7,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 GAMING X WIFI7,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 GAMING X WIFI7,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 GAMING X WIFI7,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 GAMING X WIFI7,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 GAMING X WIFI7,F21,1,temperature,0,System 1,,System #1,,same
+Z890 GAMING X WIFI7,F21,1,temperature,1,PCH,,PCH,,same
+Z890 GAMING X WIFI7,F21,1,temperature,2,CPU,,CPU,,same
+Z890 GAMING X WIFI7,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 GAMING X WIFI7,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 GAMING X WIFI7,F21,1,temperature,5,System 2,,System #2,,same
+Z890 GAMING X WIFI7,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 GAMING X WIFI7,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 GAMING X WIFI7,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 GAMING X WIFI7,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890 GAMING X WIFI7,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 GAMING X WIFI7,F21,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890 UD,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 UD,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 UD,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 UD,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 UD,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 UD,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 UD,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 UD,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 UD,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 UD,F21,1,temperature,0,System 1,,System #1,,same
+Z890 UD,F21,1,temperature,1,PCH,,PCH,,same
+Z890 UD,F21,1,temperature,2,CPU,,CPU,,same
+Z890 UD,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 UD,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 UD,F21,1,temperature,5,System 2,,System #2,,same
+Z890 UD,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 UD,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 UD,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 UD,F21,1,fan,3,FAN3A/B_PUMP,,System Fan #3A/B / Pump,,same
+Z890 UD,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 UD WIFI6E,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 UD WIFI6E,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 UD WIFI6E,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890 UD WIFI6E,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 UD WIFI6E,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 UD WIFI6E,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 UD WIFI6E,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 UD WIFI6E,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 UD WIFI6E,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 UD WIFI6E,F21,1,temperature,0,System 1,,System #1,,same
+Z890 UD WIFI6E,F21,1,temperature,1,PCH,,PCH,,same
+Z890 UD WIFI6E,F21,1,temperature,2,CPU,,CPU,,same
+Z890 UD WIFI6E,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 UD WIFI6E,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 UD WIFI6E,F21,1,temperature,5,System 2,,System #2,,same
+Z890 UD WIFI6E,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 UD WIFI6E,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 UD WIFI6E,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 UD WIFI6E,F21,1,fan,3,FAN3A/B_PUMP,,System Fan #3A/B / Pump,,same
+Z890 UD WIFI6E,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890 UD WIFI7,F2,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890 UD WIFI7,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890 UD WIFI7,F2,1,voltage,2,+12V,6,+12V,6,same
+Z890 UD WIFI7,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890 UD WIFI7,F2,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890 UD WIFI7,F2,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890 UD WIFI7,F2,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890 UD WIFI7,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 UD WIFI7,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 UD WIFI7,F2,1,temperature,0,System 1,,System #1,,same
+Z890 UD WIFI7,F2,1,temperature,1,PCH,,PCH,,same
+Z890 UD WIFI7,F2,1,temperature,2,CPU,,CPU,,same
+Z890 UD WIFI7,F2,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890 UD WIFI7,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890 UD WIFI7,F2,1,temperature,5,System 2,,System #2,,same
+Z890 UD WIFI7,F2,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890 UD WIFI7,F2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890 UD WIFI7,F2,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890 UD WIFI7,F2,1,fan,3,FAN3A/B_PUMP,,System Fan #3A/B / Pump,,same
+Z890 UD WIFI7,F2,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890I AORUS ULTRA,F20,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890I AORUS ULTRA,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890I AORUS ULTRA,F20,1,voltage,2,+12V,6,+12V,6,same
+Z890I AORUS ULTRA,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890I AORUS ULTRA,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890I AORUS ULTRA,F20,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890I AORUS ULTRA,F20,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890I AORUS ULTRA,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890I AORUS ULTRA,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890I AORUS ULTRA,F20,1,temperature,0,System 1,,System #1,,same
+Z890I AORUS ULTRA,F20,1,temperature,1,PCH,,PCH,,same
+Z890I AORUS ULTRA,F20,1,temperature,2,CPU,,CPU,,same
+Z890I AORUS ULTRA,F20,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890I AORUS ULTRA,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890I AORUS ULTRA,F20,1,temperature,5,System 2,,System #2,,same
+Z890I AORUS ULTRA,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890I AORUS ULTRA,F20,1,fan,1,SYS_FAN,,System Fan,,same
+Z890I AORUS ULTRA,F20,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890M AORUS ELITE WIFI7,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890M AORUS ELITE WIFI7,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890M AORUS ELITE WIFI7,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890M AORUS ELITE WIFI7,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890M AORUS ELITE WIFI7,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890M AORUS ELITE WIFI7,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890M AORUS ELITE WIFI7,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890M AORUS ELITE WIFI7,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890M AORUS ELITE WIFI7,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890M AORUS ELITE WIFI7,F21,1,temperature,0,System 1,,System #1,,same
+Z890M AORUS ELITE WIFI7,F21,1,temperature,1,PCH,,PCH,,same
+Z890M AORUS ELITE WIFI7,F21,1,temperature,2,CPU,,CPU,,same
+Z890M AORUS ELITE WIFI7,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890M AORUS ELITE WIFI7,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890M AORUS ELITE WIFI7,F21,1,temperature,5,System 2,,System #2,,same
+Z890M AORUS ELITE WIFI7,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890M AORUS ELITE WIFI7,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890M AORUS ELITE WIFI7,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890M AORUS ELITE WIFI7,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890M AORUS ELITE WIFI7,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890M AORUS ELITE WIFI7,F21,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,2,+12V,6,+12V,6,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890M AORUS ELITE WIFI7 ICE,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890M AORUS ELITE WIFI7 ICE,F21,1,temperature,0,System 1,,System #1,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,temperature,1,PCH,,PCH,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,temperature,2,CPU,,CPU,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,temperature,5,System 2,,System #2,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890M AORUS ELITE WIFI7 ICE,F21,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890M FORCE DUO X WIFI7,F3,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890M FORCE DUO X WIFI7,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890M FORCE DUO X WIFI7,F3,1,voltage,2,+12V,6,+12V,6,same
+Z890M FORCE DUO X WIFI7,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890M FORCE DUO X WIFI7,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890M FORCE DUO X WIFI7,F3,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890M FORCE DUO X WIFI7,F3,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890M FORCE DUO X WIFI7,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890M FORCE DUO X WIFI7,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890M FORCE DUO X WIFI7,F3,1,temperature,0,System 1,,System #1,,same
+Z890M FORCE DUO X WIFI7,F3,1,temperature,1,PCH,,PCH,,same
+Z890M FORCE DUO X WIFI7,F3,1,temperature,2,CPU,,CPU,,same
+Z890M FORCE DUO X WIFI7,F3,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890M FORCE DUO X WIFI7,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890M FORCE DUO X WIFI7,F3,1,temperature,5,System 2,,System #2,,same
+Z890M FORCE DUO X WIFI7,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890M FORCE DUO X WIFI7,F3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890M FORCE DUO X WIFI7,F3,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z890M FORCE DUO X WIFI7,F3,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z890M FORCE DUO X WIFI7,F3,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z890M FORCE DUO X WIFI7,F3,1,fan,5,FAN4_PUMP,,System Fan #4 / Pump,,same
+Z890M GAMING X,F20,1,voltage,0,P-core/E-core Voltage,1,Vcore,1,same
+Z890M GAMING X,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z890M GAMING X,F20,1,voltage,2,+12V,6,+12V,6,same
+Z890M GAMING X,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z890M GAMING X,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z890M GAMING X,F20,1,voltage,5,CPU VNNAON,1,CPU VNNAON,1,same
+Z890M GAMING X,F20,1,voltage,6,DRAM Voltage,1,CPU System Agent,1,on purpose: Setup's health page shows CPU VCCSA
+Z890M GAMING X,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890M GAMING X,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890M GAMING X,F20,1,temperature,0,System 1,,System #1,,same
+Z890M GAMING X,F20,1,temperature,1,PCH,,PCH,,same
+Z890M GAMING X,F20,1,temperature,2,CPU,,CPU,,same
+Z890M GAMING X,F20,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z890M GAMING X,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z890M GAMING X,F20,1,temperature,5,System 2,,System #2,,same
+Z890M GAMING X,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z890M GAMING X,F20,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z890M GAMING X,F20,1,fan,2,FAN2_PUMP,,System Fan #2 / Pump,,same
+Z890M GAMING X,F20,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same

@@ -1,0 +1,160 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+TRX50 AERO D,F11,1,voltage,0,CPU Vcore0,1,Vcore #1,1,same
+TRX50 AERO D,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX50 AERO D,F11,1,voltage,2,+12V,6,+12V,6,same
+TRX50 AERO D,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX50 AERO D,F11,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX50 AERO D,F11,1,voltage,5,CPU Vcore1,1,Vcore #2,1,same
+TRX50 AERO D,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX50 AERO D,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX50 AERO D,F11,1,temperature,0,System 1,,System #1,,same
+TRX50 AERO D,F11,1,temperature,1,Chipset,,Chipset,,same
+TRX50 AERO D,F11,1,temperature,2,CPU,,CPU,,same
+TRX50 AERO D,F11,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX50 AERO D,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX50 AERO D,F11,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX50 AERO D,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX50 AERO D,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+TRX50 AERO D,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX50 AERO D,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+TRX50 AERO D,F11,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX50 AERO D,F11,2,voltage,2,CPU VDD11 S3,1,CPU VDD11 S3,1,same
+TRX50 AERO D,F11,2,voltage,4,CPU VDD18 S5,1,CPU VDD18 S5,1,same
+TRX50 AERO D,F11,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX50 AERO D,F11,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX50 AERO D,F11,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX50 AERO D,F11,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX50 AERO D,F11,2,temperature,2,System 2,,System #2,,same
+TRX50 AERO D,F11,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+TRX50 AERO D,F11,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+TRX50 AERO D,F11,2,fan,2,SYS_FAN4,,System Fan #4,,same
+TRX50 AERO D,F11,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+TRX50 AERO D,F11,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+TRX50 AERO D,FA2,1,voltage,0,CPU Vcore0,1,Vcore #1,1,same
+TRX50 AERO D,FA2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX50 AERO D,FA2,1,voltage,2,+12V,6,+12V,6,same
+TRX50 AERO D,FA2,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX50 AERO D,FA2,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX50 AERO D,FA2,1,voltage,5,CPU Vcore1,1,Vcore #2,1,same
+TRX50 AERO D,FA2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX50 AERO D,FA2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX50 AERO D,FA2,1,temperature,0,System 1,,System #1,,same
+TRX50 AERO D,FA2,1,temperature,1,Chipset,,Chipset,,same
+TRX50 AERO D,FA2,1,temperature,2,CPU,,CPU,,same
+TRX50 AERO D,FA2,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX50 AERO D,FA2,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX50 AERO D,FA2,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX50 AERO D,FA2,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX50 AERO D,FA2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+TRX50 AERO D,FA2,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX50 AERO D,FA2,1,fan,3,SYS_FAN3,,System Fan #3,,same
+TRX50 AERO D,FA2,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX50 AERO D,FA2,2,voltage,2,CPU VDD11 S3,1,CPU VDD11 S3,1,same
+TRX50 AERO D,FA2,2,voltage,4,CPU VDD18 S5,1,CPU VDD18 S5,1,same
+TRX50 AERO D,FA2,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX50 AERO D,FA2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX50 AERO D,FA2,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX50 AERO D,FA2,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX50 AERO D,FA2,2,temperature,2,System 2,,System #2,,same
+TRX50 AERO D,FA2,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+TRX50 AERO D,FA2,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+TRX50 AERO D,FA2,2,fan,2,SYS_FAN4,,System Fan #4,,same
+TRX50 AERO D,FA2,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+TRX50 AERO D,FA2,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+TRX50 AI TOP,FA,1,voltage,0,CPU Vcore0,1,Vcore #1,1,same
+TRX50 AI TOP,FA,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX50 AI TOP,FA,1,voltage,2,+12V,6,+12V,6,same
+TRX50 AI TOP,FA,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX50 AI TOP,FA,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX50 AI TOP,FA,1,voltage,5,CPU Vcore1,1,Vcore #2,1,same
+TRX50 AI TOP,FA,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX50 AI TOP,FA,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX50 AI TOP,FA,1,temperature,0,System 1,,System #1,,same
+TRX50 AI TOP,FA,1,temperature,1,Chipset,,Chipset,,same
+TRX50 AI TOP,FA,1,temperature,2,CPU,,CPU,,same
+TRX50 AI TOP,FA,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX50 AI TOP,FA,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX50 AI TOP,FA,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX50 AI TOP,FA,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX50 AI TOP,FA,1,fan,1,SYS_FAN1,,System Fan #1,,same
+TRX50 AI TOP,FA,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX50 AI TOP,FA,1,fan,3,PCH_FAN,,PCH Fan,,same
+TRX50 AI TOP,FA,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX50 AI TOP,FA,2,voltage,2,CPU VDD11 S3,1,CPU VDD11 S3,1,same
+TRX50 AI TOP,FA,2,voltage,4,CPU VDD18 S5,1,CPU VDD18 S5,1,same
+TRX50 AI TOP,FA,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX50 AI TOP,FA,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX50 AI TOP,FA,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX50 AI TOP,FA,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX50 AI TOP,FA,2,temperature,2,System 2,,System #2,,same
+TRX50 AI TOP,FA,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+TRX50 AI TOP,FA,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+TRX50 AI TOP,FA,2,fan,2,MOS_FAN1,,MOS Fan #1,,same
+TRX50 AI TOP,FA,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+TRX50 AI TOP,FA,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+TRX50 AI TOP,FA,2,fan,5,MOS_FAN2,,,,"third chip, LHM doesn't read it"
+TRX50 AI TOP,F11,1,voltage,0,CPU Vcore0,1,Vcore #1,1,same
+TRX50 AI TOP,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX50 AI TOP,F11,1,voltage,2,+12V,6,+12V,6,same
+TRX50 AI TOP,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX50 AI TOP,F11,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX50 AI TOP,F11,1,voltage,5,CPU Vcore1,1,Vcore #2,1,same
+TRX50 AI TOP,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX50 AI TOP,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX50 AI TOP,F11,1,temperature,0,System 1,,System #1,,same
+TRX50 AI TOP,F11,1,temperature,1,Chipset,,Chipset,,same
+TRX50 AI TOP,F11,1,temperature,2,CPU,,CPU,,same
+TRX50 AI TOP,F11,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX50 AI TOP,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX50 AI TOP,F11,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX50 AI TOP,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX50 AI TOP,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+TRX50 AI TOP,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX50 AI TOP,F11,1,fan,3,PCH_FAN,,PCH Fan,,same
+TRX50 AI TOP,F11,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX50 AI TOP,F11,2,voltage,2,CPU VDD11 S3,1,CPU VDD11 S3,1,same
+TRX50 AI TOP,F11,2,voltage,4,CPU VDD18 S5,1,CPU VDD18 S5,1,same
+TRX50 AI TOP,F11,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX50 AI TOP,F11,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX50 AI TOP,F11,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX50 AI TOP,F11,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX50 AI TOP,F11,2,temperature,2,System 2,,System #2,,same
+TRX50 AI TOP,F11,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+TRX50 AI TOP,F11,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+TRX50 AI TOP,F11,2,fan,2,MOS_FAN1,,MOS Fan #1,,same
+TRX50 AI TOP,F11,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+TRX50 AI TOP,F11,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+TRX50 AI TOP,F11,2,fan,5,MOS_FAN2,,,,"third chip, LHM doesn't read it"
+W790 AI TOP,F5,1,voltage,0,VCCIN,1,VCCIN,1,same
+W790 AI TOP,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+W790 AI TOP,F5,1,voltage,2,+12V,6,+12V,6,same
+W790 AI TOP,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+W790 AI TOP,F5,1,voltage,4,VCCVNN,1,VCCVNN,1,same
+W790 AI TOP,F5,1,voltage,5,PCH 0.82V,1,PCH +0.82V,1,same
+W790 AI TOP,F5,1,voltage,6,PCH 1.8V,1,PCH +1.8V,1,same
+W790 AI TOP,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+W790 AI TOP,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+W790 AI TOP,F5,1,temperature,0,System 1,,System #1,,same
+W790 AI TOP,F5,1,temperature,1,PCH,,PCH,,same
+W790 AI TOP,F5,1,temperature,2,CPU,,CPU,,same
+W790 AI TOP,F5,1,temperature,3,PCIEX16,,PCIe x16,,same
+W790 AI TOP,F5,1,temperature,4,VRM_TEMP1,,VRM MOS #1,,same
+W790 AI TOP,F5,1,temperature,5,EC_TEMP1,,External #1,,same
+W790 AI TOP,F5,1,fan,0,CPU_FAN,,CPU Fan,,same
+W790 AI TOP,F5,1,fan,1,SYS_FAN1,,System Fan #1,,same
+W790 AI TOP,F5,1,fan,2,SYS_FAN2,,System Fan #2,,same
+W790 AI TOP,F5,1,fan,3,SYS_FAN3,,System Fan #3,,same
+W790 AI TOP,F5,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+W790 AI TOP,F5,2,voltage,1,VCCDHV,1,VCCDHV,1,same
+W790 AI TOP,F5,2,voltage,2,VCCINFAON,1,VCCINFAON,1,same
+W790 AI TOP,F5,2,voltage,4,VCCFAEHV,1,VCCFAEHV,1,same
+W790 AI TOP,F5,2,voltage,5,DRAM Voltage,1,VCCFAFIVRA,1,on purpose: Setup's health page shows VCCFAFIVRA
+W790 AI TOP,F5,2,voltage,7,,,+3V Standby,2,supply inside the chip
+W790 AI TOP,F5,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+W790 AI TOP,F5,2,temperature,1,EC_TEMP2,,External #2,,same
+W790 AI TOP,F5,2,temperature,2,VRM_TEMP2,,VRM MOS #2,,same
+W790 AI TOP,F5,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+W790 AI TOP,F5,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+W790 AI TOP,F5,2,fan,2,SYS_FAN4,,System Fan #4,,same
+W790 AI TOP,F5,2,fan,3,VRM_FAN1,,,,"third chip, LHM doesn't read it"
+W790 AI TOP,F5,2,fan,4,VRM_FAN2,,,,"third chip, LHM doesn't read it"

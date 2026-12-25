@@ -1,0 +1,2339 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+B460 AORUS PRO AC,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460 AORUS PRO AC,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460 AORUS PRO AC,F9,1,voltage,2,+12V,6,+12V,6,same
+B460 AORUS PRO AC,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460 AORUS PRO AC,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460 AORUS PRO AC,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460 AORUS PRO AC,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460 AORUS PRO AC,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460 AORUS PRO AC,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460 AORUS PRO AC,F9,1,temperature,0,System 1,,System #1,,same
+B460 AORUS PRO AC,F9,1,temperature,1,PCH,,PCH,,same
+B460 AORUS PRO AC,F9,1,temperature,2,CPU,,CPU,,same
+B460 AORUS PRO AC,F9,1,temperature,3,PCIEX16,,PCIe x16,,same
+B460 AORUS PRO AC,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460 AORUS PRO AC,F9,1,temperature,5,System 2,,System #2,,same
+B460 AORUS PRO AC,F9,1,fan,0,CPU Fan,,CPU Fan,,same
+B460 AORUS PRO AC,F9,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460 AORUS PRO AC,F9,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460 AORUS PRO AC,F9,1,fan,3,System FAN 3,,System Fan #3,,same
+B460 AORUS PRO AC,F9,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+B460 HD3,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460 HD3,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460 HD3,F6,1,voltage,2,+12V,6,+12V,6,same
+B460 HD3,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460 HD3,F6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460 HD3,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460 HD3,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460 HD3,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460 HD3,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460 HD3,F6,1,temperature,0,System 1,,System #1,,same
+B460 HD3,F6,1,temperature,1,PCH,,PCH,,same
+B460 HD3,F6,1,temperature,2,CPU,,CPU,,same
+B460 HD3,F6,1,temperature,3,PCIEX16,,PCIe x16,,same
+B460 HD3,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460 HD3,F6,1,temperature,5,System 2,,System #2,,same
+B460 HD3,F6,1,fan,0,CPU Fan,,CPU Fan,,same
+B460 HD3,F6,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460 HD3,F6,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460 HD3,F6,1,fan,3,System 3 Fan,,System Fan #3,,same
+B460M AORUS ELITE,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M AORUS ELITE,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M AORUS ELITE,F7,1,voltage,2,+12V,6,+12V,6,same
+B460M AORUS ELITE,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M AORUS ELITE,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M AORUS ELITE,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M AORUS ELITE,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M AORUS ELITE,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M AORUS ELITE,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M AORUS ELITE,F7,1,temperature,0,System 1,,System #1,,same
+B460M AORUS ELITE,F7,1,temperature,1,PCH,,PCH,,same
+B460M AORUS ELITE,F7,1,temperature,2,CPU,,CPU,,same
+B460M AORUS ELITE,F7,1,temperature,3,PCIEX16,,PCIe x16,,same
+B460M AORUS ELITE,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M AORUS ELITE,F7,1,temperature,5,System 2,,System #2,,same
+B460M AORUS ELITE,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M AORUS ELITE,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M AORUS ELITE,F7,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460M AORUS ELITE,F7,1,fan,3,System 3 Fan,,System Fan #3,,same
+B460M AORUS PRO,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M AORUS PRO,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M AORUS PRO,F8,1,voltage,2,+12V,6,+12V,6,same
+B460M AORUS PRO,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M AORUS PRO,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M AORUS PRO,F8,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M AORUS PRO,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M AORUS PRO,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M AORUS PRO,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M AORUS PRO,F8,1,temperature,0,System 1,,System #1,,same
+B460M AORUS PRO,F8,1,temperature,1,PCH,,PCH,,same
+B460M AORUS PRO,F8,1,temperature,2,CPU,,CPU,,same
+B460M AORUS PRO,F8,1,temperature,3,PCIEX16,,PCIe x16,,same
+B460M AORUS PRO,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M AORUS PRO,F8,1,temperature,5,System 2,,System #2,,same
+B460M AORUS PRO,F8,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M AORUS PRO,F8,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M AORUS PRO,F8,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460M AORUS PRO,F8,1,fan,3,System 3 Fan,,System Fan #3,,same
+B460M D2V,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M D2V,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M D2V,F8,1,voltage,2,+12V,6,+12V,6,same
+B460M D2V,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M D2V,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M D2V,F8,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M D2V,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M D2V,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M D2V,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M D2V,F8,1,temperature,0,System,,System,,same
+B460M D2V,F8,1,temperature,1,PCH,,PCH,,same
+B460M D2V,F8,1,temperature,2,CPU,,CPU,,same
+B460M D2V,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M D2V,F8,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M D2V,F8,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M D3H,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M D3H,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M D3H,F7,1,voltage,2,+12V,6,+12V,6,same
+B460M D3H,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M D3H,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M D3H,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M D3H,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M D3H,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M D3H,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M D3H,F7,1,temperature,0,System 1,,System #1,,same
+B460M D3H,F7,1,temperature,1,PCH,,PCH,,same
+B460M D3H,F7,1,temperature,2,CPU,,CPU,,same
+B460M D3H,F7,1,temperature,3,PCIEX16,,PCIe x16,,same
+B460M D3H,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M D3H,F7,1,temperature,5,System 2,,System #2,,same
+B460M D3H,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M D3H,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M D3H,F7,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460M D3H,F7,1,fan,3,System 3 Fan,,System Fan #3,,same
+B460M DS3H,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M DS3H,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M DS3H,F7,1,voltage,2,+12V,6,+12V,6,same
+B460M DS3H,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M DS3H,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M DS3H,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M DS3H,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M DS3H,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M DS3H,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M DS3H,F7,1,temperature,0,System 1,,System #1,,same
+B460M DS3H,F7,1,temperature,1,PCH,,PCH,,same
+B460M DS3H,F7,1,temperature,2,CPU,,CPU,,same
+B460M DS3H,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M DS3H,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M DS3H,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M DS3H,F7,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460M DS3H AC,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M DS3H AC,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M DS3H AC,F7,1,voltage,2,+12V,6,+12V,6,same
+B460M DS3H AC,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M DS3H AC,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M DS3H AC,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M DS3H AC,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M DS3H AC,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M DS3H AC,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M DS3H AC,F7,1,temperature,0,System 1,,System #1,,same
+B460M DS3H AC,F7,1,temperature,1,PCH,,PCH,,same
+B460M DS3H AC,F7,1,temperature,2,CPU,,CPU,,same
+B460M DS3H AC,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M DS3H AC,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M DS3H AC,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M DS3H AC,F7,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460M DS3H AC,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M DS3H AC,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M DS3H AC,F5,1,voltage,2,+12V,6,+12V,6,same
+B460M DS3H AC,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M DS3H AC,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M DS3H AC,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M DS3H AC,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M DS3H AC,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M DS3H AC,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M DS3H AC,F5,1,temperature,0,System 1,,System #1,,same
+B460M DS3H AC,F5,1,temperature,1,PCH,,PCH,,same
+B460M DS3H AC,F5,1,temperature,2,CPU,,CPU,,same
+B460M DS3H AC,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M DS3H AC,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M DS3H AC,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M DS3H AC,F5,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460M DS3H AC V2-Y1,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M DS3H AC V2-Y1,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M DS3H AC V2-Y1,F5,1,voltage,2,+12V,6,+12V,6,same
+B460M DS3H AC V2-Y1,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M DS3H AC V2-Y1,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M DS3H AC V2-Y1,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M DS3H AC V2-Y1,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M DS3H AC V2-Y1,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M DS3H AC V2-Y1,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M DS3H AC V2-Y1,F5,1,temperature,0,System 1,,System #1,,same
+B460M DS3H AC V2-Y1,F5,1,temperature,1,PCH,,PCH,,same
+B460M DS3H AC V2-Y1,F5,1,temperature,2,CPU,,CPU,,same
+B460M DS3H AC V2-Y1,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M DS3H AC V2-Y1,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M DS3H AC V2-Y1,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M DS3H AC V2-Y1,F5,1,fan,2,System 2 Fan,,System Fan #2,,same
+B460M DS3H V2,F26,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M DS3H V2,F26,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M DS3H V2,F26,1,voltage,2,+12V,6,+12V,6,same
+B460M DS3H V2,F26,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M DS3H V2,F26,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M DS3H V2,F26,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M DS3H V2,F26,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M DS3H V2,F26,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M DS3H V2,F26,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M DS3H V2,F26,1,temperature,0,System,,System,,same
+B460M DS3H V2,F26,1,temperature,1,PCH,,PCH,,same
+B460M DS3H V2,F26,1,temperature,2,CPU,,CPU,,same
+B460M DS3H V2,F26,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M DS3H V2,F26,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M DS3H V2,F26,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M GAMING HD,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M GAMING HD,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M GAMING HD,F7,1,voltage,2,+12V,6,+12V,6,same
+B460M GAMING HD,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M GAMING HD,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M GAMING HD,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M GAMING HD,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M GAMING HD,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M GAMING HD,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M GAMING HD,F7,1,temperature,0,System,,System,,same
+B460M GAMING HD,F7,1,temperature,1,PCH,,PCH,,same
+B460M GAMING HD,F7,1,temperature,2,CPU,,CPU,,same
+B460M GAMING HD,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M GAMING HD,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M GAMING HD,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M H,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M H,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M H,F5,1,voltage,2,+12V,6,+12V,6,same
+B460M H,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M H,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M H,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M H,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M H,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M H,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M H,F5,1,temperature,0,System,,System,,same
+B460M H,F5,1,temperature,1,PCH,,PCH,,same
+B460M H,F5,1,temperature,2,CPU,,CPU,,same
+B460M H,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M H,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M H,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+B460M POWER,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B460M POWER,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B460M POWER,F7,1,voltage,2,+12V,6,+12V,6,same
+B460M POWER,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+B460M POWER,F7,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B460M POWER,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B460M POWER,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B460M POWER,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B460M POWER,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B460M POWER,F7,1,temperature,0,System,,System,,same
+B460M POWER,F7,1,temperature,1,PCH,,PCH,,same
+B460M POWER,F7,1,temperature,2,CPU,,CPU,,same
+B460M POWER,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+B460M POWER,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+B460M POWER,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+B560 AORUS PRO AX,F13,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560 AORUS PRO AX,F13,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560 AORUS PRO AX,F13,1,voltage,2,+12V,6,+12V,6,same
+B560 AORUS PRO AX,F13,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560 AORUS PRO AX,F13,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560 AORUS PRO AX,F13,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560 AORUS PRO AX,F13,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560 AORUS PRO AX,F13,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560 AORUS PRO AX,F13,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560 AORUS PRO AX,F13,1,temperature,0,System 1,,System #1,,same
+B560 AORUS PRO AX,F13,1,temperature,1,PCH,,PCH,,same
+B560 AORUS PRO AX,F13,1,temperature,2,CPU,,CPU,,same
+B560 AORUS PRO AX,F13,1,temperature,3,PCIEX16,,PCIe x16,,same
+B560 AORUS PRO AX,F13,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560 AORUS PRO AX,F13,1,temperature,5,System 2,,System #2,,same
+B560 AORUS PRO AX,F13,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560 AORUS PRO AX,F13,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560 AORUS PRO AX,F13,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B560 AORUS PRO AX,F13,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B560 AORUS PRO AX,F13,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B560 DS3H AC-Y1,F11,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560 DS3H AC-Y1,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560 DS3H AC-Y1,F11,1,voltage,2,+12V,6,+12V,6,same
+B560 DS3H AC-Y1,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560 DS3H AC-Y1,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560 DS3H AC-Y1,F11,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560 DS3H AC-Y1,F11,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560 DS3H AC-Y1,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560 DS3H AC-Y1,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560 DS3H AC-Y1,F11,1,temperature,0,System 1,,System #1,,same
+B560 DS3H AC-Y1,F11,1,temperature,1,PCH,,PCH,,same
+B560 DS3H AC-Y1,F11,1,temperature,2,CPU,,CPU,,same
+B560 DS3H AC-Y1,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B560 DS3H AC-Y1,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560 DS3H AC-Y1,F11,1,temperature,5,System 2,,System #2,,same
+B560 DS3H AC-Y1,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560 DS3H AC-Y1,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560 DS3H AC-Y1,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B560 DS3H AC-Y1,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B560 HD3,F17,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560 HD3,F17,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560 HD3,F17,1,voltage,2,+12V,6,+12V,6,same
+B560 HD3,F17,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560 HD3,F17,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560 HD3,F17,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560 HD3,F17,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560 HD3,F17,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560 HD3,F17,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560 HD3,F17,1,temperature,0,System 1,,System #1,,same
+B560 HD3,F17,1,temperature,1,PCH,,PCH,,same
+B560 HD3,F17,1,temperature,2,CPU,,CPU,,same
+B560 HD3,F17,1,temperature,3,PCIEX16,,PCIe x16,,same
+B560 HD3,F17,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560 HD3,F17,1,temperature,5,System 2,,System #2,,same
+B560 HD3,F17,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560 HD3,F17,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560 HD3,F17,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B560 HD3,F17,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B560 HD3,F17,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+B560M D2V,F14,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M D2V,F14,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M D2V,F14,1,voltage,2,+12V,6,+12V,6,same
+B560M D2V,F14,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M D2V,F14,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M D2V,F14,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M D2V,F14,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M D2V,F14,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M D2V,F14,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M D2V,F14,1,temperature,0,System 1,,System #1,,same
+B560M D2V,F14,1,temperature,1,PCH,,PCH,,same
+B560M D2V,F14,1,temperature,2,CPU,,CPU,,same
+B560M D2V,F14,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M D2V,F14,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M D2V,F14,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M D2VX SI,F12,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M D2VX SI,F12,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M D2VX SI,F12,1,voltage,2,+12V,6,+12V,6,same
+B560M D2VX SI,F12,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M D2VX SI,F12,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M D2VX SI,F12,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M D2VX SI,F12,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M D2VX SI,F12,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M D2VX SI,F12,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M D2VX SI,F12,1,temperature,0,System 1,,System #1,,same
+B560M D2VX SI,F12,1,temperature,1,PCH,,PCH,,same
+B560M D2VX SI,F12,1,temperature,2,CPU,,CPU,,same
+B560M D2VX SI,F12,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M D2VX SI,F12,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M D2VX SI,F12,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M D3H,F12,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M D3H,F12,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M D3H,F12,1,voltage,2,+12V,6,+12V,6,same
+B560M D3H,F12,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M D3H,F12,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M D3H,F12,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M D3H,F12,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M D3H,F12,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M D3H,F12,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M D3H,F12,1,temperature,0,System 1,,System #1,,same
+B560M D3H,F12,1,temperature,1,PCH,,PCH,,same
+B560M D3H,F12,1,temperature,2,CPU,,CPU,,same
+B560M D3H,F12,1,temperature,3,PCIEX16,,PCIe x16,,same
+B560M D3H,F12,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M D3H,F12,1,temperature,5,System 2,,System #2,,same
+B560M D3H,F12,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M D3H,F12,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M D3H,F12,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B560M D3H,F12,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B560M DS3H,F11,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M DS3H,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M DS3H,F11,1,voltage,2,+12V,6,+12V,6,same
+B560M DS3H,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M DS3H,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M DS3H,F11,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M DS3H,F11,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M DS3H,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M DS3H,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M DS3H,F11,1,temperature,0,System 1,,System #1,,same
+B560M DS3H,F11,1,temperature,1,PCH,,PCH,,same
+B560M DS3H,F11,1,temperature,2,CPU,,CPU,,same
+B560M DS3H,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B560M DS3H,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M DS3H,F11,1,temperature,5,System 2,,System #2,,same
+B560M DS3H,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M DS3H,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M DS3H,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B560M DS3H,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B560M DS3H AC,F14,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M DS3H AC,F14,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M DS3H AC,F14,1,voltage,2,+12V,6,+12V,6,same
+B560M DS3H AC,F14,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M DS3H AC,F14,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M DS3H AC,F14,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M DS3H AC,F14,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M DS3H AC,F14,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M DS3H AC,F14,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M DS3H AC,F14,1,temperature,0,System 1,,System #1,,same
+B560M DS3H AC,F14,1,temperature,1,PCH,,PCH,,same
+B560M DS3H AC,F14,1,temperature,2,CPU,,CPU,,same
+B560M DS3H AC,F14,1,temperature,3,PCIEX16,,PCIe x16,,same
+B560M DS3H AC,F14,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M DS3H AC,F14,1,temperature,5,System 2,,System #2,,same
+B560M DS3H AC,F14,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M DS3H AC,F14,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M DS3H AC,F14,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B560M DS3H AC,F14,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B560M DS3H PLUS,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M DS3H PLUS,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M DS3H PLUS,F9,1,voltage,2,+12V,6,+12V,6,same
+B560M DS3H PLUS,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M DS3H PLUS,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M DS3H PLUS,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M DS3H PLUS,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M DS3H PLUS,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M DS3H PLUS,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M DS3H PLUS,F9,1,temperature,0,System 1,,System #1,,same
+B560M DS3H PLUS,F9,1,temperature,1,PCH,,PCH,,same
+B560M DS3H PLUS,F9,1,temperature,2,CPU,,CPU,,same
+B560M DS3H PLUS,F9,1,temperature,3,PCIEX16,,PCIe x16,,same
+B560M DS3H PLUS,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M DS3H PLUS,F9,1,temperature,5,System 2,,System #2,,same
+B560M DS3H PLUS,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M DS3H PLUS,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M DS3H PLUS,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B560M DS3H PLUS,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B560M DS3H V2,F11,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M DS3H V2,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M DS3H V2,F11,1,voltage,2,+12V,6,+12V,6,same
+B560M DS3H V2,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M DS3H V2,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M DS3H V2,F11,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M DS3H V2,F11,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M DS3H V2,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M DS3H V2,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M DS3H V2,F11,1,temperature,0,System 1,,System #1,,same
+B560M DS3H V2,F11,1,temperature,1,PCH,,PCH,,same
+B560M DS3H V2,F11,1,temperature,2,CPU,,CPU,,same
+B560M DS3H V2,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+B560M DS3H V2,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M DS3H V2,F11,1,temperature,5,System 2,,System #2,,same
+B560M DS3H V2,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M DS3H V2,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M DS3H V2,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B560M DS3H V2,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B560M DS3H V3,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M DS3H V3,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M DS3H V3,F1,1,voltage,2,+12V,6,+12V,6,same
+B560M DS3H V3,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M DS3H V3,F1,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M DS3H V3,F1,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M DS3H V3,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M DS3H V3,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M DS3H V3,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M DS3H V3,F1,1,temperature,0,System,,System,,same
+B560M DS3H V3,F1,1,temperature,1,PCH,,PCH,,same
+B560M DS3H V3,F1,1,temperature,2,CPU,,CPU,,same
+B560M DS3H V3,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M DS3H V3,F1,1,fan,0,CPU Fan,,CPU Fan,,same
+B560M DS3H V3,F1,1,fan,1,System 1 Fan,,System Fan #1,,same
+B560M GAMING HD,F14,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M GAMING HD,F14,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M GAMING HD,F14,1,voltage,2,+12V,6,+12V,6,same
+B560M GAMING HD,F14,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M GAMING HD,F14,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M GAMING HD,F14,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M GAMING HD,F14,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M GAMING HD,F14,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M GAMING HD,F14,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M GAMING HD,F14,1,temperature,0,System 1,,System #1,,same
+B560M GAMING HD,F14,1,temperature,1,PCH,,PCH,,same
+B560M GAMING HD,F14,1,temperature,2,CPU,,CPU,,same
+B560M GAMING HD,F14,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M GAMING HD,F14,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M GAMING HD,F14,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M H,F13,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M H,F13,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M H,F13,1,voltage,2,+12V,6,+12V,6,same
+B560M H,F13,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M H,F13,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M H,F13,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M H,F13,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M H,F13,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M H,F13,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M H,F13,1,temperature,0,System 1,,System #1,,same
+B560M H,F13,1,temperature,1,PCH,,PCH,,same
+B560M H,F13,1,temperature,2,CPU,,CPU,,same
+B560M H,F13,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M H,F13,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M H,F13,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M H V2,F4,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M H V2,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M H V2,F4,1,voltage,2,+12V,6,+12V,6,same
+B560M H V2,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M H V2,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M H V2,F4,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M H V2,F4,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M H V2,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M H V2,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M H V2,F4,1,temperature,0,System 1,,System #1,,same
+B560M H V2,F4,1,temperature,1,PCH,,PCH,,same
+B560M H V2,F4,1,temperature,2,CPU,,CPU,,same
+B560M H V2,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M H V2,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M H V2,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B560M POWER,F14,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B560M POWER,F14,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B560M POWER,F14,1,voltage,2,+12V,6,+12V,6,same
+B560M POWER,F14,1,voltage,3,+5V,2.5,+5V,2.5,same
+B560M POWER,F14,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B560M POWER,F14,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B560M POWER,F14,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B560M POWER,F14,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B560M POWER,F14,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B560M POWER,F14,1,temperature,0,System 1,,System #1,,same
+B560M POWER,F14,1,temperature,1,PCH,,PCH,,same
+B560M POWER,F14,1,temperature,2,CPU,,CPU,,same
+B560M POWER,F14,1,temperature,4,VRM MOS,,VRM MOS,,same
+B560M POWER,F14,1,fan,0,CPU_FAN,,CPU Fan,,same
+B560M POWER,F14,1,fan,1,SYS_FAN1,,System Fan #1,,same
+GA-B560M-D3P,F11,1,voltage,0,CPU Vcore,1,Vcore,1,same
+GA-B560M-D3P,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+GA-B560M-D3P,F11,1,voltage,2,+12V,6,+12V,6,same
+GA-B560M-D3P,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+GA-B560M-D3P,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+GA-B560M-D3P,F11,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+GA-B560M-D3P,F11,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+GA-B560M-D3P,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+GA-B560M-D3P,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+GA-B560M-D3P,F11,1,temperature,0,System,,System,,same
+GA-B560M-D3P,F11,1,temperature,1,PCH,,PCH,,same
+GA-B560M-D3P,F11,1,temperature,2,CPU,,CPU,,same
+GA-B560M-D3P,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+GA-B560M-D3P,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+GA-B560M-D3P,F11,1,temperature,5,2nd System,,System #2,,same
+GA-B560M-D3P,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+GA-B560M-D3P,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+GA-B560M-D3P,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H410M DS2V,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M DS2V,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M DS2V,F6,1,voltage,2,+12V,6,+12V,6,same
+H410M DS2V,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M DS2V,F6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M DS2V,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M DS2V,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M DS2V,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M DS2V,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M DS2V,F6,1,temperature,0,System,,System,,same
+H410M DS2V,F6,1,temperature,1,PCH,,PCH,,same
+H410M DS2V,F6,1,temperature,2,CPU,,CPU,,same
+H410M DS2V,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M DS2V,F6,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M DS2V,F6,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M DS2V V2,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M DS2V V2,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M DS2V V2,F5,1,voltage,2,+12V,6,+12V,6,same
+H410M DS2V V2,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M DS2V V2,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M DS2V V2,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M DS2V V2,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M DS2V V2,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M DS2V V2,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M DS2V V2,F5,1,temperature,0,System,,System,,same
+H410M DS2V V2,F5,1,temperature,1,PCH,,PCH,,same
+H410M DS2V V2,F5,1,temperature,2,CPU,,CPU,,same
+H410M DS2V V2,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M DS2V V2,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M DS2V V2,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M DS2V V2,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M DS2V V2,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M DS2V V2,FF,1,voltage,2,+12V,6,+12V,6,same
+H410M DS2V V2,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M DS2V V2,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M DS2V V2,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M DS2V V2,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M DS2V V2,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M DS2V V2,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M DS2V V2,FF,1,temperature,0,System,,System,,same
+H410M DS2V V2,FF,1,temperature,1,PCH,,PCH,,same
+H410M DS2V V2,FF,1,temperature,2,CPU,,CPU,,same
+H410M DS2V V2,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M DS2V V2,FF,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M DS2V V2,FF,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M DS2V V3,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M DS2V V3,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M DS2V V3,F9,1,voltage,2,+12V,6,+12V,6,same
+H410M DS2V V3,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M DS2V V3,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M DS2V V3,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M DS2V V3,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M DS2V V3,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M DS2V V3,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M DS2V V3,F9,1,temperature,0,System 1,,System #1,,same
+H410M DS2V V3,F9,1,temperature,1,PCH,,PCH,,same
+H410M DS2V V3,F9,1,temperature,2,CPU,,CPU,,same
+H410M DS2V V3,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M DS2V V3,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+H410M DS2V V3,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H410M DS2V V3,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M DS2V V3,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M DS2V V3,FF,1,voltage,2,+12V,6,+12V,6,same
+H410M DS2V V3,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M DS2V V3,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M DS2V V3,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M DS2V V3,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M DS2V V3,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M DS2V V3,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M DS2V V3,FF,1,temperature,0,System 1,,System #1,,same
+H410M DS2V V3,FF,1,temperature,1,PCH,,PCH,,same
+H410M DS2V V3,FF,1,temperature,2,CPU,,CPU,,same
+H410M DS2V V3,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M DS2V V3,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+H410M DS2V V3,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H410M H,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M H,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M H,F8,1,voltage,2,+12V,6,+12V,6,same
+H410M H,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M H,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M H,F8,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M H,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M H,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M H,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M H,F8,1,temperature,0,System,,System,,same
+H410M H,F8,1,temperature,1,PCH,,PCH,,same
+H410M H,F8,1,temperature,2,CPU,,CPU,,same
+H410M H,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M H,F8,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M H,F8,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M H,FA2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M H,FA2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M H,FA2,1,voltage,2,+12V,6,+12V,6,same
+H410M H,FA2,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M H,FA2,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M H,FA2,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M H,FA2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M H,FA2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M H,FA2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M H,FA2,1,temperature,0,System,,System,,same
+H410M H,FA2,1,temperature,1,PCH,,PCH,,same
+H410M H,FA2,1,temperature,2,CPU,,CPU,,same
+H410M H,FA2,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M H,FA2,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M H,FA2,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M H V2,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M H V2,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M H V2,F5,1,voltage,2,+12V,6,+12V,6,same
+H410M H V2,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M H V2,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M H V2,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M H V2,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M H V2,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M H V2,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M H V2,F5,1,temperature,0,System,,System,,same
+H410M H V2,F5,1,temperature,1,PCH,,PCH,,same
+H410M H V2,F5,1,temperature,2,CPU,,CPU,,same
+H410M H V2,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M H V2,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M H V2,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M H V2,FH,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M H V2,FH,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M H V2,FH,1,voltage,2,+12V,6,+12V,6,same
+H410M H V2,FH,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M H V2,FH,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M H V2,FH,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M H V2,FH,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M H V2,FH,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M H V2,FH,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M H V2,FH,1,temperature,0,System,,System,,same
+H410M H V2,FH,1,temperature,1,PCH,,PCH,,same
+H410M H V2,FH,1,temperature,2,CPU,,CPU,,same
+H410M H V2,FH,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M H V2,FH,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M H V2,FH,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M H V2,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M H V2,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M H V2,F5,1,voltage,2,+12V,6,+12V,6,same
+H410M H V2,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M H V2,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M H V2,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M H V2,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M H V2,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M H V2,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M H V2,F5,1,temperature,0,System,,System,,same
+H410M H V2,F5,1,temperature,1,PCH,,PCH,,same
+H410M H V2,F5,1,temperature,2,CPU,,CPU,,same
+H410M H V2,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M H V2,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M H V2,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M H V2,FC,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M H V2,FC,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M H V2,FC,1,voltage,2,+12V,6,+12V,6,same
+H410M H V2,FC,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M H V2,FC,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M H V2,FC,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M H V2,FC,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M H V2,FC,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M H V2,FC,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M H V2,FC,1,temperature,0,System,,System,,same
+H410M H V2,FC,1,temperature,1,PCH,,PCH,,same
+H410M H V2,FC,1,temperature,2,CPU,,CPU,,same
+H410M H V2,FC,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M H V2,FC,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M H V2,FC,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M H V3,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M H V3,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M H V3,F9,1,voltage,2,+12V,6,+12V,6,same
+H410M H V3,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M H V3,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M H V3,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M H V3,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M H V3,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M H V3,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M H V3,F9,1,temperature,0,System 1,,System #1,,same
+H410M H V3,F9,1,temperature,1,PCH,,PCH,,same
+H410M H V3,F9,1,temperature,2,CPU,,CPU,,same
+H410M H V3,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M H V3,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+H410M H V3,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H410M H V3,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M H V3,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M H V3,FF,1,voltage,2,+12V,6,+12V,6,same
+H410M H V3,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M H V3,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M H V3,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M H V3,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M H V3,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M H V3,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M H V3,FF,1,temperature,0,System 1,,System #1,,same
+H410M H V3,FF,1,temperature,1,PCH,,PCH,,same
+H410M H V3,FF,1,temperature,2,CPU,,CPU,,same
+H410M H V3,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M H V3,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+H410M H V3,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H410M HD3P,FB,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M HD3P,FB,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M HD3P,FB,1,voltage,2,+12V,6,+12V,6,same
+H410M HD3P,FB,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M HD3P,FB,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M HD3P,FB,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M HD3P,FB,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M HD3P,FB,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M HD3P,FB,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M HD3P,FB,1,temperature,0,System,,System,,same
+H410M HD3P,FB,1,temperature,1,PCH,,PCH,,same
+H410M HD3P,FB,1,temperature,2,CPU,,CPU,,same
+H410M HD3P,FB,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M HD3P,FB,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M HD3P,FB,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M HD3P,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M HD3P,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M HD3P,F8,1,voltage,2,+12V,6,+12V,6,same
+H410M HD3P,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M HD3P,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M HD3P,F8,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M HD3P,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M HD3P,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M HD3P,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M HD3P,F8,1,temperature,0,System,,System,,same
+H410M HD3P,F8,1,temperature,1,PCH,,PCH,,same
+H410M HD3P,F8,1,temperature,2,CPU,,CPU,,same
+H410M HD3P,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M HD3P,F8,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M HD3P,F8,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M K,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M K,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M K,F6,1,voltage,2,+12V,6,+12V,6,same
+H410M K,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M K,F6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M K,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M K,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M K,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M K,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M K,F6,1,temperature,0,System,,System,,same
+H410M K,F6,1,temperature,1,PCH,,PCH,,same
+H410M K,F6,1,temperature,2,CPU,,CPU,,same
+H410M K,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M K,F6,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M K,F6,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M K,FC,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M K,FC,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M K,FC,1,voltage,2,+12V,6,+12V,6,same
+H410M K,FC,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M K,FC,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M K,FC,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M K,FC,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M K,FC,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M K,FC,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M K,FC,1,temperature,0,System,,System,,same
+H410M K,FC,1,temperature,1,PCH,,PCH,,same
+H410M K,FC,1,temperature,2,CPU,,CPU,,same
+H410M K,FC,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M K,FC,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M K,FC,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M K 2.0,F2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M K 2.0,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M K 2.0,F2,1,voltage,2,+12V,6,+12V,6,same
+H410M K 2.0,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M K 2.0,F2,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M K 2.0,F2,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M K 2.0,F2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M K 2.0,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M K 2.0,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M K 2.0,F2,1,temperature,0,System,,System,,same
+H410M K 2.0,F2,1,temperature,1,PCH,,PCH,,same
+H410M K 2.0,F2,1,temperature,2,CPU,,CPU,,same
+H410M K 2.0,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M K 2.0,F2,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M K 2.0,F2,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2,F9,1,voltage,2,+12V,6,+12V,6,same
+H410M S2,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2,F9,1,temperature,0,System,,System,,same
+H410M S2,F9,1,temperature,1,PCH,,PCH,,same
+H410M S2,F9,1,temperature,2,CPU,,CPU,,same
+H410M S2,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2,F9,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2,F9,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2 V2,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2 V2,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2 V2,F5,1,voltage,2,+12V,6,+12V,6,same
+H410M S2 V2,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2 V2,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2 V2,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2 V2,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2 V2,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2 V2,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2 V2,F5,1,temperature,0,System,,System,,same
+H410M S2 V2,F5,1,temperature,1,PCH,,PCH,,same
+H410M S2 V2,F5,1,temperature,2,CPU,,CPU,,same
+H410M S2 V2,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2 V2,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2 V2,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2 V2,FH,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2 V2,FH,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2 V2,FH,1,voltage,2,+12V,6,+12V,6,same
+H410M S2 V2,FH,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2 V2,FH,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2 V2,FH,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2 V2,FH,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2 V2,FH,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2 V2,FH,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2 V2,FH,1,temperature,0,System,,System,,same
+H410M S2 V2,FH,1,temperature,1,PCH,,PCH,,same
+H410M S2 V2,FH,1,temperature,2,CPU,,CPU,,same
+H410M S2 V2,FH,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2 V2,FH,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2 V2,FH,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2 V2,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2 V2,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2 V2,F5,1,voltage,2,+12V,6,+12V,6,same
+H410M S2 V2,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2 V2,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2 V2,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2 V2,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2 V2,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2 V2,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2 V2,F5,1,temperature,0,System,,System,,same
+H410M S2 V2,F5,1,temperature,1,PCH,,PCH,,same
+H410M S2 V2,F5,1,temperature,2,CPU,,CPU,,same
+H410M S2 V2,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2 V2,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2 V2,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2 V2,FC,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2 V2,FC,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2 V2,FC,1,voltage,2,+12V,6,+12V,6,same
+H410M S2 V2,FC,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2 V2,FC,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2 V2,FC,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2 V2,FC,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2 V2,FC,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2 V2,FC,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2 V2,FC,1,temperature,0,System,,System,,same
+H410M S2 V2,FC,1,temperature,1,PCH,,PCH,,same
+H410M S2 V2,FC,1,temperature,2,CPU,,CPU,,same
+H410M S2 V2,FC,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2 V2,FC,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2 V2,FC,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2 V3,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2 V3,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2 V3,F9,1,voltage,2,+12V,6,+12V,6,same
+H410M S2 V3,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2 V3,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2 V3,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2 V3,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2 V3,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2 V3,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2 V3,F9,1,temperature,0,System 1,,System #1,,same
+H410M S2 V3,F9,1,temperature,1,PCH,,PCH,,same
+H410M S2 V3,F9,1,temperature,2,CPU,,CPU,,same
+H410M S2 V3,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2 V3,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+H410M S2 V3,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H410M S2 V3,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2 V3,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2 V3,FF,1,voltage,2,+12V,6,+12V,6,same
+H410M S2 V3,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2 V3,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2 V3,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2 V3,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2 V3,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2 V3,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2 V3,FF,1,temperature,0,System 1,,System #1,,same
+H410M S2 V3,FF,1,temperature,1,PCH,,PCH,,same
+H410M S2 V3,FF,1,temperature,2,CPU,,CPU,,same
+H410M S2 V3,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2 V3,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+H410M S2 V3,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H410M S2H,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2H,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2H,F8,1,voltage,2,+12V,6,+12V,6,same
+H410M S2H,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2H,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2H,F8,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2H,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2H,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2H,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2H,F8,1,temperature,0,System,,System,,same
+H410M S2H,F8,1,temperature,1,PCH,,PCH,,same
+H410M S2H,F8,1,temperature,2,CPU,,CPU,,same
+H410M S2H,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2H,F8,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2H,F8,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2H V2,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2H V2,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2H V2,F6,1,voltage,2,+12V,6,+12V,6,same
+H410M S2H V2,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2H V2,F6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2H V2,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2H V2,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2H V2,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2H V2,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2H V2,F6,1,temperature,0,System,,System,,same
+H410M S2H V2,F6,1,temperature,1,PCH,,PCH,,same
+H410M S2H V2,F6,1,temperature,2,CPU,,CPU,,same
+H410M S2H V2,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2H V2,F6,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2H V2,F6,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2H V2,FH,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2H V2,FH,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2H V2,FH,1,voltage,2,+12V,6,+12V,6,same
+H410M S2H V2,FH,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2H V2,FH,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2H V2,FH,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2H V2,FH,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2H V2,FH,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2H V2,FH,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2H V2,FH,1,temperature,0,System,,System,,same
+H410M S2H V2,FH,1,temperature,1,PCH,,PCH,,same
+H410M S2H V2,FH,1,temperature,2,CPU,,CPU,,same
+H410M S2H V2,FH,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2H V2,FH,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2H V2,FH,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2H V2,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2H V2,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2H V2,F5,1,voltage,2,+12V,6,+12V,6,same
+H410M S2H V2,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2H V2,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2H V2,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2H V2,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2H V2,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2H V2,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2H V2,F5,1,temperature,0,System,,System,,same
+H410M S2H V2,F5,1,temperature,1,PCH,,PCH,,same
+H410M S2H V2,F5,1,temperature,2,CPU,,CPU,,same
+H410M S2H V2,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2H V2,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H410M S2H V2,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+H410M S2H V3,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2H V3,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2H V3,F9,1,voltage,2,+12V,6,+12V,6,same
+H410M S2H V3,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2H V3,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2H V3,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2H V3,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2H V3,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2H V3,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2H V3,F9,1,temperature,0,System 1,,System #1,,same
+H410M S2H V3,F9,1,temperature,1,PCH,,PCH,,same
+H410M S2H V3,F9,1,temperature,2,CPU,,CPU,,same
+H410M S2H V3,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2H V3,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+H410M S2H V3,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H410M S2H V3,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H410M S2H V3,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H410M S2H V3,FF,1,voltage,2,+12V,6,+12V,6,same
+H410M S2H V3,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H410M S2H V3,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H410M S2H V3,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H410M S2H V3,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H410M S2H V3,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H410M S2H V3,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H410M S2H V3,FF,1,temperature,0,System 1,,System #1,,same
+H410M S2H V3,FF,1,temperature,1,PCH,,PCH,,same
+H410M S2H V3,FF,1,temperature,2,CPU,,CPU,,same
+H410M S2H V3,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H410M S2H V3,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+H410M S2H V3,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H470 AORUS PRO AX,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H470 AORUS PRO AX,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H470 AORUS PRO AX,F25,1,voltage,2,+12V,6,+12V,6,same
+H470 AORUS PRO AX,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H470 AORUS PRO AX,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H470 AORUS PRO AX,F25,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H470 AORUS PRO AX,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H470 AORUS PRO AX,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H470 AORUS PRO AX,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H470 AORUS PRO AX,F25,1,temperature,0,System 1,,System #1,,same
+H470 AORUS PRO AX,F25,1,temperature,1,PCH,,PCH,,same
+H470 AORUS PRO AX,F25,1,temperature,2,CPU,,CPU,,same
+H470 AORUS PRO AX,F25,1,temperature,3,PCIEX16,,PCIe x16,,same
+H470 AORUS PRO AX,F25,1,temperature,4,VRM MOS,,VRM MOS,,same
+H470 AORUS PRO AX,F25,1,temperature,5,System 2,,System #2,,same
+H470 AORUS PRO AX,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H470 AORUS PRO AX,F25,1,fan,1,System 1 Fan,,System Fan #1,,same
+H470 AORUS PRO AX,F25,1,fan,2,System 2 Fan,,System Fan #2,,same
+H470 AORUS PRO AX,F25,1,fan,3,System FAN 3,,System Fan #3,,same
+H470 AORUS PRO AX,F25,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+H470 HD3,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H470 HD3,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H470 HD3,F25,1,voltage,2,+12V,6,+12V,6,same
+H470 HD3,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H470 HD3,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H470 HD3,F25,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H470 HD3,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H470 HD3,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H470 HD3,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H470 HD3,F25,1,temperature,0,System 1,,System #1,,same
+H470 HD3,F25,1,temperature,1,PCH,,PCH,,same
+H470 HD3,F25,1,temperature,2,CPU,,CPU,,same
+H470 HD3,F25,1,temperature,3,PCIEX16,,PCIe x16,,same
+H470 HD3,F25,1,temperature,4,VRM MOS,,VRM MOS,,same
+H470 HD3,F25,1,temperature,5,System 2,,System #2,,same
+H470 HD3,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H470 HD3,F25,1,fan,1,System 1 Fan,,System Fan #1,,same
+H470 HD3,F25,1,fan,2,System 2 Fan,,System Fan #2,,same
+H470 HD3,F25,1,fan,3,System 3 Fan,,System Fan #3,,same
+H470I AORUS PRO AX,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H470I AORUS PRO AX,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H470I AORUS PRO AX,F25,1,voltage,2,+12V,6,+12V,6,same
+H470I AORUS PRO AX,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H470I AORUS PRO AX,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H470I AORUS PRO AX,F25,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H470I AORUS PRO AX,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H470I AORUS PRO AX,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H470I AORUS PRO AX,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H470I AORUS PRO AX,F25,1,temperature,0,System 1,,System #1,,same
+H470I AORUS PRO AX,F25,1,temperature,1,PCH,,PCH,,same
+H470I AORUS PRO AX,F25,1,temperature,2,CPU,,CPU,,same
+H470I AORUS PRO AX,F25,1,temperature,4,VRM MOS,,VRM MOS,,same
+H470I AORUS PRO AX,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H470I AORUS PRO AX,F25,1,fan,1,System 1 Fan,,System Fan #1,,same
+H470I AORUS PRO AX,F25,1,fan,2,System 2 Fan,,System Fan #2,,same
+H470M DS3H,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H470M DS3H,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H470M DS3H,F25,1,voltage,2,+12V,6,+12V,6,same
+H470M DS3H,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H470M DS3H,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H470M DS3H,F25,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H470M DS3H,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H470M DS3H,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H470M DS3H,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H470M DS3H,F25,1,temperature,0,System 1,,System #1,,same
+H470M DS3H,F25,1,temperature,1,PCH,,PCH,,same
+H470M DS3H,F25,1,temperature,2,CPU,,CPU,,same
+H470M DS3H,F25,1,temperature,3,PCIEX16,,PCIe x16,,same
+H470M DS3H,F25,1,temperature,4,VRM MOS,,VRM MOS,,same
+H470M DS3H,F25,1,temperature,5,System 2,,System #2,,same
+H470M DS3H,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H470M DS3H,F25,1,fan,1,System 1 Fan,,System Fan #1,,same
+H470M DS3H,F25,1,fan,2,System 2 Fan,,System Fan #2,,same
+H470M DS3H,F25,1,fan,3,System 3 Fan,,System Fan #3,,same
+H470M H,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H470M H,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H470M H,F5,1,voltage,2,+12V,6,+12V,6,same
+H470M H,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H470M H,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H470M H,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H470M H,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H470M H,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H470M H,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H470M H,F5,1,temperature,0,System,,System,,same
+H470M H,F5,1,temperature,1,PCH,,PCH,,same
+H470M H,F5,1,temperature,2,CPU,,CPU,,same
+H470M H,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+H470M H,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H470M H,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+H470M K,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H470M K,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H470M K,F8,1,voltage,2,+12V,6,+12V,6,same
+H470M K,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+H470M K,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H470M K,F8,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H470M K,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H470M K,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H470M K,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H470M K,F8,1,temperature,0,System,,System,,same
+H470M K,F8,1,temperature,1,PCH,,PCH,,same
+H470M K,F8,1,temperature,2,CPU,,CPU,,same
+H470M K,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+H470M K,F8,1,fan,0,CPU Fan,,CPU Fan,,same
+H470M K,F8,1,fan,1,System 1 Fan,,System Fan #1,,same
+H510M A,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M A,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M A,F10,1,voltage,2,+12V,6,+12V,6,same
+H510M A,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M A,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M A,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M A,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M A,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M A,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M A,F10,1,temperature,0,System 1,,System #1,,same
+H510M A,F10,1,temperature,1,PCH,,PCH,,same
+H510M A,F10,1,temperature,2,CPU,,CPU,,same
+H510M A,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M A,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M A,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M A,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H510M DS2,F15,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M DS2,F15,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M DS2,F15,1,voltage,2,+12V,6,+12V,6,same
+H510M DS2,F15,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M DS2,F15,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M DS2,F15,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M DS2,F15,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M DS2,F15,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M DS2,F15,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M DS2,F15,1,temperature,0,System 1,,System #1,,same
+H510M DS2,F15,1,temperature,1,PCH,,PCH,,same
+H510M DS2,F15,1,temperature,2,CPU,,CPU,,same
+H510M DS2,F15,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M DS2,F15,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M DS2,F15,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M DS2V,F16,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M DS2V,F16,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M DS2V,F16,1,voltage,2,+12V,6,+12V,6,same
+H510M DS2V,F16,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M DS2V,F16,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M DS2V,F16,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M DS2V,F16,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M DS2V,F16,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M DS2V,F16,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M DS2V,F16,1,temperature,0,System 1,,System #1,,same
+H510M DS2V,F16,1,temperature,1,PCH,,PCH,,same
+H510M DS2V,F16,1,temperature,2,CPU,,CPU,,same
+H510M DS2V,F16,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M DS2V,F16,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M DS2V,F16,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M DS2V,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M DS2V,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M DS2V,FF,1,voltage,2,+12V,6,+12V,6,same
+H510M DS2V,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M DS2V,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M DS2V,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M DS2V,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M DS2V,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M DS2V,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M DS2V,FF,1,temperature,0,System 1,,System #1,,same
+H510M DS2V,FF,1,temperature,1,PCH,,PCH,,same
+H510M DS2V,FF,1,temperature,2,CPU,,CPU,,same
+H510M DS2V,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M DS2V,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M DS2V,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M H,F19,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M H,F19,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M H,F19,1,voltage,2,+12V,6,+12V,6,same
+H510M H,F19,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M H,F19,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M H,F19,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M H,F19,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M H,F19,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M H,F19,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M H,F19,1,temperature,0,System 1,,System #1,,same
+H510M H,F19,1,temperature,1,PCH,,PCH,,same
+H510M H,F19,1,temperature,2,CPU,,CPU,,same
+H510M H,F19,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M H,F19,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M H,F19,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M H,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M H,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M H,FF,1,voltage,2,+12V,6,+12V,6,same
+H510M H,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M H,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M H,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M H,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M H,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M H,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M H,FF,1,temperature,0,System 1,,System #1,,same
+H510M H,FF,1,temperature,1,PCH,,PCH,,same
+H510M H,FF,1,temperature,2,CPU,,CPU,,same
+H510M H,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M H,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M H,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M H V2,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M H V2,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M H V2,F3,1,voltage,2,+12V,6,+12V,6,same
+H510M H V2,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M H V2,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M H V2,F3,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M H V2,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M H V2,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M H V2,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M H V2,F3,1,temperature,0,System,,System,,same
+H510M H V2,F3,1,temperature,1,PCH,,PCH,,same
+H510M H V2,F3,1,temperature,2,CPU,,CPU,,same
+H510M H V2,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M H V2,F3,1,fan,0,CPU Fan,,CPU Fan,,same
+H510M H V2,F3,1,fan,1,System 1 Fan,,System Fan #1,,same
+H510M HD3P,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M HD3P,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M HD3P,F10,1,voltage,2,+12V,6,+12V,6,same
+H510M HD3P,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M HD3P,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M HD3P,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M HD3P,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M HD3P,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M HD3P,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M HD3P,F10,1,temperature,0,System 1,,System #1,,same
+H510M HD3P,F10,1,temperature,1,PCH,,PCH,,same
+H510M HD3P,F10,1,temperature,2,CPU,,CPU,,same
+H510M HD3P,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M HD3P,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M HD3P,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M K,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M K,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M K,F6,1,voltage,2,+12V,6,+12V,6,same
+H510M K,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M K,F6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M K,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M K,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M K,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M K,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M K,F6,1,temperature,0,System 1,,System #1,,same
+H510M K,F6,1,temperature,1,PCH,,PCH,,same
+H510M K,F6,1,temperature,2,CPU,,CPU,,same
+H510M K,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M K,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M K,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M K V2,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M K V2,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M K V2,F3,1,voltage,2,+12V,6,+12V,6,same
+H510M K V2,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M K V2,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M K V2,F3,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M K V2,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M K V2,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M K V2,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M K V2,F3,1,temperature,0,System,,System,,same
+H510M K V2,F3,1,temperature,1,PCH,,PCH,,same
+H510M K V2,F3,1,temperature,2,CPU,,CPU,,same
+H510M K V2,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M K V2,F3,1,fan,0,CPU Fan,,CPU Fan,,same
+H510M K V2,F3,1,fan,1,System 1 Fan,,System Fan #1,,same
+H510M S2,F16,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M S2,F16,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M S2,F16,1,voltage,2,+12V,6,+12V,6,same
+H510M S2,F16,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M S2,F16,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M S2,F16,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M S2,F16,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M S2,F16,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M S2,F16,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M S2,F16,1,temperature,0,System 1,,System #1,,same
+H510M S2,F16,1,temperature,1,PCH,,PCH,,same
+H510M S2,F16,1,temperature,2,CPU,,CPU,,same
+H510M S2,F16,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M S2,F16,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M S2,F16,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M S2,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M S2,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M S2,FF,1,voltage,2,+12V,6,+12V,6,same
+H510M S2,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M S2,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M S2,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M S2,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M S2,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M S2,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M S2,FF,1,temperature,0,System 1,,System #1,,same
+H510M S2,FF,1,temperature,1,PCH,,PCH,,same
+H510M S2,FF,1,temperature,2,CPU,,CPU,,same
+H510M S2,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M S2,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M S2,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M S2 V2,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M S2 V2,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M S2 V2,F3,1,voltage,2,+12V,6,+12V,6,same
+H510M S2 V2,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M S2 V2,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M S2 V2,F3,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M S2 V2,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M S2 V2,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M S2 V2,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M S2 V2,F3,1,temperature,0,System,,System,,same
+H510M S2 V2,F3,1,temperature,1,PCH,,PCH,,same
+H510M S2 V2,F3,1,temperature,2,CPU,,CPU,,same
+H510M S2 V2,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M S2 V2,F3,1,fan,0,CPU Fan,,CPU Fan,,same
+H510M S2 V2,F3,1,fan,1,System 1 Fan,,System Fan #1,,same
+H510M S2H,F17,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M S2H,F17,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M S2H,F17,1,voltage,2,+12V,6,+12V,6,same
+H510M S2H,F17,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M S2H,F17,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M S2H,F17,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M S2H,F17,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M S2H,F17,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M S2H,F17,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M S2H,F17,1,temperature,0,System 1,,System #1,,same
+H510M S2H,F17,1,temperature,1,PCH,,PCH,,same
+H510M S2H,F17,1,temperature,2,CPU,,CPU,,same
+H510M S2H,F17,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M S2H,F17,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M S2H,F17,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M S2H,F17,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H510M S2H V2,F13,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M S2H V2,F13,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M S2H V2,F13,1,voltage,2,+12V,6,+12V,6,same
+H510M S2H V2,F13,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M S2H V2,F13,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M S2H V2,F13,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M S2H V2,F13,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M S2H V2,F13,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M S2H V2,F13,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M S2H V2,F13,1,temperature,0,System 1,,System #1,,same
+H510M S2H V2,F13,1,temperature,1,PCH,,PCH,,same
+H510M S2H V2,F13,1,temperature,2,CPU,,CPU,,same
+H510M S2H V2,F13,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M S2H V2,F13,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M S2H V2,F13,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M S2H V2,F13,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H510M S2H V2,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M S2H V2,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M S2H V2,FF,1,voltage,2,+12V,6,+12V,6,same
+H510M S2H V2,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M S2H V2,FF,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M S2H V2,FF,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M S2H V2,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M S2H V2,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M S2H V2,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M S2H V2,FF,1,temperature,0,System 1,,System #1,,same
+H510M S2H V2,FF,1,temperature,1,PCH,,PCH,,same
+H510M S2H V2,FF,1,temperature,2,CPU,,CPU,,same
+H510M S2H V2,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M S2H V2,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M S2H V2,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+H510M S2H V2,FF,1,fan,2,SYS_FAN2,,System Fan #2,,same
+H510M S2H V3,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M S2H V3,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M S2H V3,F3,1,voltage,2,+12V,6,+12V,6,same
+H510M S2H V3,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M S2H V3,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M S2H V3,F3,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M S2H V3,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M S2H V3,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M S2H V3,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M S2H V3,F3,1,temperature,0,System,,System,,same
+H510M S2H V3,F3,1,temperature,1,PCH,,PCH,,same
+H510M S2H V3,F3,1,temperature,2,CPU,,CPU,,same
+H510M S2H V3,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M S2H V3,F3,1,fan,0,CPU Fan,,CPU Fan,,same
+H510M S2H V3,F3,1,fan,1,System 1 Fan,,System Fan #1,,same
+H510M S2P,F14,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H510M S2P,F14,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H510M S2P,F14,1,voltage,2,+12V,6,+12V,6,same
+H510M S2P,F14,1,voltage,3,+5V,2.5,+5V,2.5,same
+H510M S2P,F14,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H510M S2P,F14,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H510M S2P,F14,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H510M S2P,F14,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M S2P,F14,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M S2P,F14,1,temperature,0,System 1,,System #1,,same
+H510M S2P,F14,1,temperature,1,PCH,,PCH,,same
+H510M S2P,F14,1,temperature,2,CPU,,CPU,,same
+H510M S2P,F14,1,temperature,4,VRM MOS,,VRM MOS,,same
+H510M S2P,F14,1,fan,0,CPU_FAN,,CPU Fan,,same
+H510M S2P,F14,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Q570M D3H,F11,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Q570M D3H,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Q570M D3H,F11,1,voltage,2,+12V,6,+12V,6,same
+Q570M D3H,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+Q570M D3H,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Q570M D3H,F11,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Q570M D3H,F11,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Q570M D3H,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Q570M D3H,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Q570M D3H,F11,1,temperature,0,System 1,,System #1,,same
+Q570M D3H,F11,1,temperature,1,PCH,,PCH,,same
+Q570M D3H,F11,1,temperature,2,CPU,,CPU,,same
+Q570M D3H,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+Q570M D3H,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+Q570M D3H,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+W480 VISION D,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+W480 VISION D,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+W480 VISION D,F23,1,voltage,2,+12V,6,+12V,6,same
+W480 VISION D,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+W480 VISION D,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+W480 VISION D,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+W480 VISION D,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+W480 VISION D,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+W480 VISION D,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+W480 VISION D,F23,1,temperature,0,System 1,,System #1,,same
+W480 VISION D,F23,1,temperature,1,PCH,,PCH,,same
+W480 VISION D,F23,1,temperature,2,CPU,,CPU,,same
+W480 VISION D,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+W480 VISION D,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+W480 VISION D,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+W480 VISION D,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+W480 VISION D,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+W480 VISION D,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+W480 VISION D,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+W480 VISION D,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+W480 VISION D,F23,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+W480 VISION D,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+W480 VISION D,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+W480 VISION D,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+W480 VISION D,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+W480 VISION D,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+W480 VISION D,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+W480 VISION D,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+W480 VISION D,F23,2,temperature,2,System 2,,System #2,,same
+W480 VISION D,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+W480 VISION D,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+W480 VISION D,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+W480 VISION W,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+W480 VISION W,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+W480 VISION W,F24,1,voltage,2,+12V,6,+12V,6,same
+W480 VISION W,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+W480 VISION W,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+W480 VISION W,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+W480 VISION W,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+W480 VISION W,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+W480 VISION W,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+W480 VISION W,F24,1,temperature,0,System 1,,System #1,,same
+W480 VISION W,F24,1,temperature,1,PCH,,PCH,,same
+W480 VISION W,F24,1,temperature,2,CPU,,CPU,,same
+W480 VISION W,F24,1,temperature,3,PCIEX16,,PCIe x16,,same
+W480 VISION W,F24,1,temperature,4,VRM MOS,,VRM MOS,,same
+W480 VISION W,F24,1,temperature,5,EC_TEMP1,,External #1,,same
+W480 VISION W,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+W480 VISION W,F24,1,fan,1,System 1 Fan,,System Fan #1,,same
+W480 VISION W,F24,1,fan,2,CPU OPT Fan,,CPU Optional Fan,,same
+W480 VISION W,F24,2,voltage,1,DDRVTT Channel A/B Voltage,1,DDR VTT A/B,1,same
+W480 VISION W,F24,2,voltage,2,PCH Core,1,PCH Core,1,same
+W480 VISION W,F24,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+W480 VISION W,F24,2,voltage,5,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
+W480 VISION W,F24,2,voltage,7,,,+3V Standby,2,supply inside the chip
+W480 VISION W,F24,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+W480 VISION W,F24,2,temperature,0,PCIEX8,,PCIe x8,,same
+W480 VISION W,F24,2,temperature,1,EC_TEMP2,,External #2,,same
+W480 VISION W,F24,2,temperature,2,System 2,,System #2,,same
+W480 VISION W,F24,2,fan,0,SYS_Fan3_PUMP,,System Fan #3 / Pump,,same
+W480 VISION W,F24,2,fan,1,SYS_Fan4_PUMP,,System Fan #4 / Pump,,same
+W480 VISION W,F24,2,fan,2,System 2 Fan,,System Fan #2,,same
+W480M VISION W,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+W480M VISION W,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+W480M VISION W,F24,1,voltage,2,+12V,6,+12V,6,same
+W480M VISION W,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+W480M VISION W,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+W480M VISION W,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+W480M VISION W,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+W480M VISION W,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+W480M VISION W,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+W480M VISION W,F24,1,temperature,0,System 1,,System #1,,same
+W480M VISION W,F24,1,temperature,1,PCH,,PCH,,same
+W480M VISION W,F24,1,temperature,2,CPU,,CPU,,same
+W480M VISION W,F24,1,temperature,3,PCIEX16,,PCIe x16,,same
+W480M VISION W,F24,1,temperature,4,VRM MOS,,VRM MOS,,same
+W480M VISION W,F24,1,temperature,5,System 2,,System #2,,same
+W480M VISION W,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+W480M VISION W,F24,1,fan,1,System 1 Fan,,System Fan #1,,same
+W480M VISION W,F24,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS ELITE,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS ELITE,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS ELITE,F24,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS ELITE,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS ELITE,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS ELITE,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS ELITE,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS ELITE,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS ELITE,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS ELITE,F24,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS ELITE,F24,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS ELITE,F24,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS ELITE,F24,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS ELITE,F24,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS ELITE,F24,1,temperature,5,System 2,,System #2,,same
+Z490 AORUS ELITE,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS ELITE,F24,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS ELITE,F24,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS ELITE,F24,1,fan,3,System FAN 3,,System Fan #3,,same
+Z490 AORUS ELITE,F24,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS ELITE AC,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS ELITE AC,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS ELITE AC,F24,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS ELITE AC,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS ELITE AC,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS ELITE AC,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS ELITE AC,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS ELITE AC,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS ELITE AC,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS ELITE AC,F24,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS ELITE AC,F24,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS ELITE AC,F24,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS ELITE AC,F24,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS ELITE AC,F24,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS ELITE AC,F24,1,temperature,5,System 2,,System #2,,same
+Z490 AORUS ELITE AC,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS ELITE AC,F24,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS ELITE AC,F24,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS ELITE AC,F24,1,fan,3,System FAN 3,,System Fan #3,,same
+Z490 AORUS ELITE AC,F24,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS MASTER,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS MASTER,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS MASTER,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS MASTER,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS MASTER,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS MASTER,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS MASTER,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS MASTER,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS MASTER,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS MASTER,F23,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS MASTER,F23,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS MASTER,F23,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS MASTER,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS MASTER,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS MASTER,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+Z490 AORUS MASTER,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS MASTER,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS MASTER,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS MASTER,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490 AORUS MASTER,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS MASTER,F23,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z490 AORUS MASTER,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z490 AORUS MASTER,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z490 AORUS MASTER,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z490 AORUS MASTER,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS MASTER,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS MASTER,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z490 AORUS MASTER,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+Z490 AORUS MASTER,F23,2,temperature,2,System 2,,System #2,,same
+Z490 AORUS MASTER,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+Z490 AORUS MASTER,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+Z490 AORUS MASTER,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+Z490 AORUS MASTER WF,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS MASTER WF,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS MASTER WF,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS MASTER WF,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS MASTER WF,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS MASTER WF,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS MASTER WF,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS MASTER WF,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS MASTER WF,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS MASTER WF,F23,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS MASTER WF,F23,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS MASTER WF,F23,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS MASTER WF,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS MASTER WF,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS MASTER WF,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+Z490 AORUS MASTER WF,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS MASTER WF,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS MASTER WF,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS MASTER WF,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490 AORUS MASTER WF,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS MASTER WF,F23,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z490 AORUS MASTER WF,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z490 AORUS MASTER WF,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z490 AORUS MASTER WF,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z490 AORUS MASTER WF,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS MASTER WF,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS MASTER WF,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z490 AORUS MASTER WF,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+Z490 AORUS MASTER WF,F23,2,temperature,2,System 2,,System #2,,same
+Z490 AORUS MASTER WF,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+Z490 AORUS MASTER WF,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+Z490 AORUS MASTER WF,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+Z490 AORUS PRO AX,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS PRO AX,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS PRO AX,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS PRO AX,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS PRO AX,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS PRO AX,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS PRO AX,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS PRO AX,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS PRO AX,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS PRO AX,F23,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS PRO AX,F23,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS PRO AX,F23,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS PRO AX,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS PRO AX,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS PRO AX,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+Z490 AORUS PRO AX,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS PRO AX,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS PRO AX,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS PRO AX,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490 AORUS PRO AX,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS PRO AX,F23,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z490 AORUS PRO AX,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z490 AORUS PRO AX,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z490 AORUS PRO AX,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z490 AORUS PRO AX,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS PRO AX,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS PRO AX,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z490 AORUS PRO AX,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+Z490 AORUS PRO AX,F23,2,temperature,2,System 2,,System #2,,same
+Z490 AORUS PRO AX,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+Z490 AORUS PRO AX,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+Z490 AORUS PRO AX,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+Z490 AORUS ULTRA,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS ULTRA,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS ULTRA,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS ULTRA,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS ULTRA,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS ULTRA,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS ULTRA,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS ULTRA,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS ULTRA,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS ULTRA,F23,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS ULTRA,F23,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS ULTRA,F23,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS ULTRA,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS ULTRA,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS ULTRA,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+Z490 AORUS ULTRA,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS ULTRA,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS ULTRA,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS ULTRA,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490 AORUS ULTRA,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS ULTRA,F23,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z490 AORUS ULTRA,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z490 AORUS ULTRA,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z490 AORUS ULTRA,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z490 AORUS ULTRA,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS ULTRA,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS ULTRA,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z490 AORUS ULTRA,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+Z490 AORUS ULTRA,F23,2,temperature,2,System 2,,System #2,,same
+Z490 AORUS ULTRA,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+Z490 AORUS ULTRA,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+Z490 AORUS ULTRA,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+Z490 AORUS ULTRA-GU,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS ULTRA-GU,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS ULTRA-GU,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS ULTRA-GU,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS ULTRA-GU,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS ULTRA-GU,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS ULTRA-GU,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS ULTRA-GU,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS ULTRA-GU,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS ULTRA-GU,F23,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS ULTRA-GU,F23,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS ULTRA-GU,F23,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS ULTRA-GU,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS ULTRA-GU,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS ULTRA-GU,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+Z490 AORUS ULTRA-GU,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS ULTRA-GU,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS ULTRA-GU,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS ULTRA-GU,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490 AORUS ULTRA-GU,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS ULTRA-GU,F23,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z490 AORUS ULTRA-GU,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z490 AORUS ULTRA-GU,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z490 AORUS ULTRA-GU,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z490 AORUS ULTRA-GU,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS ULTRA-GU,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS ULTRA-GU,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z490 AORUS ULTRA-GU,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+Z490 AORUS ULTRA-GU,F23,2,temperature,2,System 2,,System #2,,same
+Z490 AORUS ULTRA-GU,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+Z490 AORUS ULTRA-GU,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+Z490 AORUS ULTRA-GU,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+Z490 AORUS XTREME,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS XTREME,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS XTREME,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS XTREME,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS XTREME,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS XTREME,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS XTREME,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS XTREME,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS XTREME,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS XTREME,F23,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS XTREME,F23,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS XTREME,F23,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS XTREME,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS XTREME,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS XTREME,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+Z490 AORUS XTREME,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS XTREME,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS XTREME,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS XTREME,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490 AORUS XTREME,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS XTREME,F23,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z490 AORUS XTREME,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z490 AORUS XTREME,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z490 AORUS XTREME,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z490 AORUS XTREME,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS XTREME,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS XTREME,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z490 AORUS XTREME,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+Z490 AORUS XTREME,F23,2,temperature,2,System 2,,System #2,,same
+Z490 AORUS XTREME,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+Z490 AORUS XTREME,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+Z490 AORUS XTREME,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+Z490 AORUS XTREME WF,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 AORUS XTREME WF,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 AORUS XTREME WF,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 AORUS XTREME WF,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 AORUS XTREME WF,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 AORUS XTREME WF,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 AORUS XTREME WF,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 AORUS XTREME WF,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS XTREME WF,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS XTREME WF,F23,1,temperature,0,System 1,,System #1,,same
+Z490 AORUS XTREME WF,F23,1,temperature,1,PCH,,PCH,,same
+Z490 AORUS XTREME WF,F23,1,temperature,2,CPU,,CPU,,same
+Z490 AORUS XTREME WF,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 AORUS XTREME WF,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 AORUS XTREME WF,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+Z490 AORUS XTREME WF,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 AORUS XTREME WF,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 AORUS XTREME WF,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 AORUS XTREME WF,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490 AORUS XTREME WF,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 AORUS XTREME WF,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z490 AORUS XTREME WF,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z490 AORUS XTREME WF,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z490 AORUS XTREME WF,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 AORUS XTREME WF,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 AORUS XTREME WF,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z490 AORUS XTREME WF,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+Z490 AORUS XTREME WF,F23,2,temperature,2,System 2,,System #2,,same
+Z490 AORUS XTREME WF,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+Z490 AORUS XTREME WF,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+Z490 AORUS XTREME WF,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+Z490 GAMING X,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 GAMING X,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 GAMING X,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 GAMING X,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 GAMING X,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 GAMING X,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 GAMING X,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 GAMING X,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 GAMING X,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 GAMING X,F23,1,temperature,0,System 1,,System #1,,same
+Z490 GAMING X,F23,1,temperature,1,PCH,,PCH,,same
+Z490 GAMING X,F23,1,temperature,2,CPU,,CPU,,same
+Z490 GAMING X,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 GAMING X,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 GAMING X,F23,1,temperature,5,System 2,,System #2,,same
+Z490 GAMING X,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 GAMING X,F23,1,fan,1,System Fan 1,,System Fan #1,,same
+Z490 GAMING X,F23,1,fan,2,System Fan 2,,System Fan #2,,same
+Z490 GAMING X,F23,1,fan,3,System FAN 3,,System Fan #3,,same
+Z490 GAMING X,F23,1,fan,4,System Fan 4,,System Fan #4,,same
+Z490 GAMING X AX,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 GAMING X AX,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 GAMING X AX,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 GAMING X AX,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 GAMING X AX,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 GAMING X AX,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 GAMING X AX,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 GAMING X AX,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 GAMING X AX,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 GAMING X AX,F23,1,temperature,0,System 1,,System #1,,same
+Z490 GAMING X AX,F23,1,temperature,1,PCH,,PCH,,same
+Z490 GAMING X AX,F23,1,temperature,2,CPU,,CPU,,same
+Z490 GAMING X AX,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 GAMING X AX,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 GAMING X AX,F23,1,temperature,5,System 2,,System #2,,same
+Z490 GAMING X AX,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 GAMING X AX,F23,1,fan,1,System Fan 1,,System Fan #1,,same
+Z490 GAMING X AX,F23,1,fan,2,System Fan 2,,System Fan #2,,same
+Z490 GAMING X AX,F23,1,fan,3,System FAN 3,,System Fan #3,,same
+Z490 GAMING X AX,F23,1,fan,4,System Fan 4,,System Fan #4,,same
+Z490 UD,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 UD,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 UD,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 UD,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 UD,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 UD,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 UD,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 UD,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 UD,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 UD,F23,1,temperature,0,System 1,,System #1,,same
+Z490 UD,F23,1,temperature,1,PCH,,PCH,,same
+Z490 UD,F23,1,temperature,2,CPU,,CPU,,same
+Z490 UD,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 UD,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 UD,F23,1,temperature,5,System 2,,System #2,,same
+Z490 UD,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 UD,F23,1,fan,1,System Fan 1,,System Fan #1,,same
+Z490 UD,F23,1,fan,2,System Fan 2,,System Fan #2,,same
+Z490 UD,F23,1,fan,3,System FAN 3,,System Fan #3,,same
+Z490 UD,F23,1,fan,4,System Fan 4,,System Fan #4,,same
+Z490 UD AC,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 UD AC,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 UD AC,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 UD AC,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 UD AC,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 UD AC,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 UD AC,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 UD AC,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 UD AC,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 UD AC,F23,1,temperature,0,System 1,,System #1,,same
+Z490 UD AC,F23,1,temperature,1,PCH,,PCH,,same
+Z490 UD AC,F23,1,temperature,2,CPU,,CPU,,same
+Z490 UD AC,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 UD AC,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 UD AC,F23,1,temperature,5,System 2,,System #2,,same
+Z490 UD AC,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 UD AC,F23,1,fan,1,System Fan 1,,System Fan #1,,same
+Z490 UD AC,F23,1,fan,2,System Fan 2,,System Fan #2,,same
+Z490 UD AC,F23,1,fan,3,System FAN 3,,System Fan #3,,same
+Z490 UD AC,F23,1,fan,4,System Fan 4,,System Fan #4,,same
+Z490 UD AC-Y1,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 UD AC-Y1,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 UD AC-Y1,F24,1,voltage,2,+12V,6,+12V,6,same
+Z490 UD AC-Y1,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 UD AC-Y1,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 UD AC-Y1,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 UD AC-Y1,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 UD AC-Y1,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 UD AC-Y1,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 UD AC-Y1,F24,1,temperature,0,System 1,,System #1,,same
+Z490 UD AC-Y1,F24,1,temperature,1,PCH,,PCH,,same
+Z490 UD AC-Y1,F24,1,temperature,2,CPU,,CPU,,same
+Z490 UD AC-Y1,F24,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 UD AC-Y1,F24,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 UD AC-Y1,F24,1,temperature,5,System 2,,System #2,,same
+Z490 UD AC-Y1,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 UD AC-Y1,F24,1,fan,1,System Fan 1,,System Fan #1,,same
+Z490 UD AC-Y1,F24,1,fan,2,System Fan 2,,System Fan #2,,same
+Z490 UD AC-Y1,F24,1,fan,3,System FAN 3,,System Fan #3,,same
+Z490 UD AC-Y1,F24,1,fan,4,System Fan 4,,System Fan #4,,same
+Z490 VISION D,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 VISION D,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 VISION D,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 VISION D,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 VISION D,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 VISION D,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 VISION D,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 VISION D,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 VISION D,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 VISION D,F23,1,temperature,0,System 1,,System #1,,same
+Z490 VISION D,F23,1,temperature,1,PCH,,PCH,,same
+Z490 VISION D,F23,1,temperature,2,CPU,,CPU,,same
+Z490 VISION D,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 VISION D,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 VISION D,F23,1,temperature,5,EC_TEMP1,,External #1,,same
+Z490 VISION D,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 VISION D,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 VISION D,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 VISION D,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490 VISION D,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490 VISION D,F23,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z490 VISION D,F23,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z490 VISION D,F23,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z490 VISION D,F23,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z490 VISION D,F23,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 VISION D,F23,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 VISION D,F23,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z490 VISION D,F23,2,temperature,1,EC_TEMP2,,External #2,,same
+Z490 VISION D,F23,2,temperature,2,System 2,,System #2,,same
+Z490 VISION D,F23,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+Z490 VISION D,F23,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+Z490 VISION D,F23,2,fan,2,System 4 Fan,,System Fan #4,,same
+Z490 VISION G,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490 VISION G,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490 VISION G,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490 VISION G,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490 VISION G,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490 VISION G,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490 VISION G,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490 VISION G,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490 VISION G,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490 VISION G,F23,1,temperature,0,System 1,,System #1,,same
+Z490 VISION G,F23,1,temperature,1,PCH,,PCH,,same
+Z490 VISION G,F23,1,temperature,2,CPU,,CPU,,same
+Z490 VISION G,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490 VISION G,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490 VISION G,F23,1,temperature,5,System 2,,System #2,,same
+Z490 VISION G,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490 VISION G,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490 VISION G,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490 VISION G,F23,1,fan,3,System FAN 3,,System Fan #3,,same
+Z490 VISION G,F23,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+Z490I AORUS ULTRA,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490I AORUS ULTRA,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490I AORUS ULTRA,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490I AORUS ULTRA,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490I AORUS ULTRA,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490I AORUS ULTRA,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490I AORUS ULTRA,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490I AORUS ULTRA,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490I AORUS ULTRA,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490I AORUS ULTRA,F23,1,temperature,0,System 1,,System #1,,same
+Z490I AORUS ULTRA,F23,1,temperature,1,PCH,,PCH,,same
+Z490I AORUS ULTRA,F23,1,temperature,2,CPU,,CPU,,same
+Z490I AORUS ULTRA,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490I AORUS ULTRA,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490I AORUS ULTRA,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490I AORUS ULTRA,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490I AORUS ULTRA,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490M,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490M,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490M,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490M,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490M,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490M,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490M,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490M,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490M,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490M,F23,1,temperature,0,System 1,,System #1,,same
+Z490M,F23,1,temperature,1,PCH,,PCH,,same
+Z490M,F23,1,temperature,2,CPU,,CPU,,same
+Z490M,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490M,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490M,F23,1,temperature,5,System 2,,System #2,,same
+Z490M,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490M,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490M,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490M,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z490M GAMING X,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z490M GAMING X,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z490M GAMING X,F23,1,voltage,2,+12V,6,+12V,6,same
+Z490M GAMING X,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z490M GAMING X,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z490M GAMING X,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z490M GAMING X,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z490M GAMING X,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z490M GAMING X,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z490M GAMING X,F23,1,temperature,0,System 1,,System #1,,same
+Z490M GAMING X,F23,1,temperature,1,PCH,,PCH,,same
+Z490M GAMING X,F23,1,temperature,2,CPU,,CPU,,same
+Z490M GAMING X,F23,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z490M GAMING X,F23,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z490M GAMING X,F23,1,temperature,5,System 2,,System #2,,same
+Z490M GAMING X,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Z490M GAMING X,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z490M GAMING X,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z490M GAMING X,F23,1,fan,3,System 3 Fan,,System Fan #3,,same
+Z590 AORUS ELITE,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 AORUS ELITE,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 AORUS ELITE,F8,1,voltage,2,+12V,6,+12V,6,same
+Z590 AORUS ELITE,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 AORUS ELITE,F8,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 AORUS ELITE,F8,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 AORUS ELITE,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 AORUS ELITE,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS ELITE,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS ELITE,F8,1,temperature,0,System 1,,System #1,,same
+Z590 AORUS ELITE,F8,1,temperature,1,PCH,,PCH,,same
+Z590 AORUS ELITE,F8,1,temperature,2,CPU,,CPU,,same
+Z590 AORUS ELITE,F8,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 AORUS ELITE,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 AORUS ELITE,F8,1,temperature,5,System 2,,System #2,,same
+Z590 AORUS ELITE,F8,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 AORUS ELITE,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 AORUS ELITE,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 AORUS ELITE,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 AORUS ELITE,F8,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 AORUS ELITE,F8,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+Z590 AORUS ELITE AX,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 AORUS ELITE AX,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 AORUS ELITE AX,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590 AORUS ELITE AX,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 AORUS ELITE AX,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 AORUS ELITE AX,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 AORUS ELITE AX,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 AORUS ELITE AX,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS ELITE AX,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS ELITE AX,F10,1,temperature,0,System 1,,System #1,,same
+Z590 AORUS ELITE AX,F10,1,temperature,1,PCH,,PCH,,same
+Z590 AORUS ELITE AX,F10,1,temperature,2,CPU,,CPU,,same
+Z590 AORUS ELITE AX,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 AORUS ELITE AX,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 AORUS ELITE AX,F10,1,temperature,5,System 2,,System #2,,same
+Z590 AORUS ELITE AX,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 AORUS ELITE AX,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 AORUS ELITE AX,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 AORUS ELITE AX,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 AORUS ELITE AX,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 AORUS ELITE AX,F10,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+Z590 AORUS MASTER,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 AORUS MASTER,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 AORUS MASTER,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590 AORUS MASTER,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 AORUS MASTER,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 AORUS MASTER,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 AORUS MASTER,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 AORUS MASTER,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS MASTER,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS MASTER,F10,1,temperature,0,System,,System,,same
+Z590 AORUS MASTER,F10,1,temperature,1,PCH,,PCH,,same
+Z590 AORUS MASTER,F10,1,temperature,2,CPU,,CPU,,same
+Z590 AORUS MASTER,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 AORUS MASTER,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 AORUS MASTER,F10,1,temperature,5,EC_TEMP1,,External #1,,same
+Z590 AORUS MASTER,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 AORUS MASTER,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 AORUS MASTER,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 AORUS MASTER,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 AORUS MASTER,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 AORUS MASTER,F10,2,voltage,2,PCH 1.8V,1,PCH +1.8V,1,same
+Z590 AORUS MASTER,F10,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z590 AORUS MASTER,F10,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z590 AORUS MASTER,F10,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS MASTER,F10,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS MASTER,F10,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z590 AORUS MASTER,F10,2,temperature,1,EC_TEMP2,,External #2,,same
+Z590 AORUS MASTER,F10,2,temperature,2,2nd System,,System #2,,same
+Z590 AORUS MASTER,F10,2,fan,0,SYS_FAN5,,System Fan #5,,same
+Z590 AORUS MASTER,F10,2,fan,1,SYS_FAN6,,System Fan #6,,same
+Z590 AORUS MASTER,F10,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z590 AORUS MASTER,F10,2,fan,3,SYS_FAN7,,,,"third chip, LHM doesn't read it"
+Z590 AORUS MASTER,F10,2,fan,4,SYS_FAN8,,,,"third chip, LHM doesn't read it"
+Z590 AORUS PRO AX,F11,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 AORUS PRO AX,F11,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 AORUS PRO AX,F11,1,voltage,2,+12V,6,+12V,6,same
+Z590 AORUS PRO AX,F11,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 AORUS PRO AX,F11,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 AORUS PRO AX,F11,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 AORUS PRO AX,F11,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 AORUS PRO AX,F11,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS PRO AX,F11,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS PRO AX,F11,1,temperature,0,System 1,,System #1,,same
+Z590 AORUS PRO AX,F11,1,temperature,1,PCH,,PCH,,same
+Z590 AORUS PRO AX,F11,1,temperature,2,CPU,,CPU,,same
+Z590 AORUS PRO AX,F11,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 AORUS PRO AX,F11,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 AORUS PRO AX,F11,1,temperature,5,EC_TEMP1,,External #1,,same
+Z590 AORUS PRO AX,F11,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 AORUS PRO AX,F11,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 AORUS PRO AX,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 AORUS PRO AX,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 AORUS PRO AX,F11,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 AORUS PRO AX,F11,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z590 AORUS PRO AX,F11,2,voltage,2,PCH 1.8V,1,PCH +1.8V,1,same
+Z590 AORUS PRO AX,F11,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z590 AORUS PRO AX,F11,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z590 AORUS PRO AX,F11,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS PRO AX,F11,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS PRO AX,F11,2,temperature,0,PCIEX4,,PCIe x4,,same
+Z590 AORUS PRO AX,F11,2,temperature,1,EC_TEMP2,,External #2,,same
+Z590 AORUS PRO AX,F11,2,temperature,2,System 2,,System #2,,same
+Z590 AORUS PRO AX,F11,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z590 AORUS PRO AX,F11,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z590 AORUS PRO AX,F11,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z590 AORUS TACHYON,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 AORUS TACHYON,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 AORUS TACHYON,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590 AORUS TACHYON,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 AORUS TACHYON,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 AORUS TACHYON,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 AORUS TACHYON,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 AORUS TACHYON,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS TACHYON,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS TACHYON,F10,1,temperature,0,System 1,,System #1,,same
+Z590 AORUS TACHYON,F10,1,temperature,1,PCH,,PCH,,same
+Z590 AORUS TACHYON,F10,1,temperature,2,CPU,,CPU,,same
+Z590 AORUS TACHYON,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 AORUS TACHYON,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 AORUS TACHYON,F10,1,temperature,5,EC_TEMP1,,External #1,,same
+Z590 AORUS TACHYON,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 AORUS TACHYON,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 AORUS TACHYON,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 AORUS TACHYON,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 AORUS TACHYON,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 AORUS TACHYON,F10,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z590 AORUS TACHYON,F10,2,voltage,2,PCH 1.8V,1,PCH +1.8V,1,same
+Z590 AORUS TACHYON,F10,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z590 AORUS TACHYON,F10,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z590 AORUS TACHYON,F10,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS TACHYON,F10,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS TACHYON,F10,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z590 AORUS TACHYON,F10,2,temperature,1,EC_TEMP2,,External #2,,same
+Z590 AORUS TACHYON,F10,2,temperature,2,System 2,,System #2,,same
+Z590 AORUS TACHYON,F10,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z590 AORUS TACHYON,F10,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z590 AORUS TACHYON,F10,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z590 AORUS ULTRA,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 AORUS ULTRA,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 AORUS ULTRA,F9,1,voltage,2,+12V,6,+12V,6,same
+Z590 AORUS ULTRA,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 AORUS ULTRA,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 AORUS ULTRA,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 AORUS ULTRA,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 AORUS ULTRA,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS ULTRA,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS ULTRA,F9,1,temperature,0,System,,System,,same
+Z590 AORUS ULTRA,F9,1,temperature,1,PCH,,PCH,,same
+Z590 AORUS ULTRA,F9,1,temperature,2,CPU,,CPU,,same
+Z590 AORUS ULTRA,F9,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 AORUS ULTRA,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 AORUS ULTRA,F9,1,temperature,5,EC_TEMP1,,External #1,,same
+Z590 AORUS ULTRA,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 AORUS ULTRA,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 AORUS ULTRA,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 AORUS ULTRA,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 AORUS ULTRA,F9,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 AORUS ULTRA,F9,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z590 AORUS ULTRA,F9,2,voltage,2,PCH 1.8V,1,PCH +1.8V,1,same
+Z590 AORUS ULTRA,F9,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z590 AORUS ULTRA,F9,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z590 AORUS ULTRA,F9,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS ULTRA,F9,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS ULTRA,F9,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z590 AORUS ULTRA,F9,2,temperature,1,EC_TEMP2,,External #2,,same
+Z590 AORUS ULTRA,F9,2,temperature,2,2nd System,,System #2,,same
+Z590 AORUS ULTRA,F9,2,fan,0,SYS_FAN5,,System Fan #5,,same
+Z590 AORUS ULTRA,F9,2,fan,1,SYS_FAN6,,System Fan #6,,same
+Z590 AORUS ULTRA,F9,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z590 AORUS XTREME,F14,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 AORUS XTREME,F14,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 AORUS XTREME,F14,1,voltage,2,+12V,6,+12V,6,same
+Z590 AORUS XTREME,F14,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 AORUS XTREME,F14,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 AORUS XTREME,F14,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 AORUS XTREME,F14,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 AORUS XTREME,F14,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS XTREME,F14,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS XTREME,F14,1,temperature,0,System 1,,System #1,,same
+Z590 AORUS XTREME,F14,1,temperature,1,PCH,,PCH,,same
+Z590 AORUS XTREME,F14,1,temperature,2,CPU,,CPU,,same
+Z590 AORUS XTREME,F14,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 AORUS XTREME,F14,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 AORUS XTREME,F14,1,temperature,5,EC_TEMP1,,External #1,,same
+Z590 AORUS XTREME,F14,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 AORUS XTREME,F14,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 AORUS XTREME,F14,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 AORUS XTREME,F14,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 AORUS XTREME,F14,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 AORUS XTREME,F14,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z590 AORUS XTREME,F14,2,voltage,2,PCH 1.8V,1,PCH +1.8V,1,same
+Z590 AORUS XTREME,F14,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z590 AORUS XTREME,F14,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z590 AORUS XTREME,F14,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 AORUS XTREME,F14,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 AORUS XTREME,F14,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z590 AORUS XTREME,F14,2,temperature,1,EC_TEMP2,,External #2,,same
+Z590 AORUS XTREME,F14,2,temperature,2,System 2,,System #2,,same
+Z590 AORUS XTREME,F14,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z590 AORUS XTREME,F14,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z590 AORUS XTREME,F14,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z590 AORUS XTREME,F14,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+Z590 AORUS XTREME,F14,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+Z590 D,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 D,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 D,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590 D,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 D,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 D,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 D,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 D,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 D,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 D,F10,1,temperature,0,System 1,,System #1,,same
+Z590 D,F10,1,temperature,1,PCH,,PCH,,same
+Z590 D,F10,1,temperature,2,CPU,,CPU,,same
+Z590 D,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 D,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 D,F10,1,temperature,5,System 2,,System #2,,same
+Z590 D,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 D,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 D,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 D,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 GAMING X,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 GAMING X,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 GAMING X,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590 GAMING X,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 GAMING X,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 GAMING X,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 GAMING X,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 GAMING X,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 GAMING X,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 GAMING X,F10,1,temperature,0,System 1,,System #1,,same
+Z590 GAMING X,F10,1,temperature,1,PCH,,PCH,,same
+Z590 GAMING X,F10,1,temperature,2,CPU,,CPU,,same
+Z590 GAMING X,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 GAMING X,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 GAMING X,F10,1,temperature,5,System 2,,System #2,,same
+Z590 GAMING X,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 GAMING X,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 GAMING X,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 GAMING X,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 GAMING X,F10,1,fan,4,SYS_FAN4,,System Fan #4,,same
+Z590 UD,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 UD,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 UD,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590 UD,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 UD,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 UD,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 UD,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 UD,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 UD,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 UD,F10,1,temperature,0,System 1,,System #1,,same
+Z590 UD,F10,1,temperature,1,PCH,,PCH,,same
+Z590 UD,F10,1,temperature,2,CPU,,CPU,,same
+Z590 UD,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 UD,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 UD,F10,1,temperature,5,System 2,,System #2,,same
+Z590 UD,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 UD,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 UD,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 UD,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 UD,F10,1,fan,4,SYS_FAN4,,System Fan #4,,same
+Z590 UD AC,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 UD AC,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 UD AC,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590 UD AC,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 UD AC,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 UD AC,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 UD AC,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 UD AC,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 UD AC,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 UD AC,F10,1,temperature,0,System 1,,System #1,,same
+Z590 UD AC,F10,1,temperature,1,PCH,,PCH,,same
+Z590 UD AC,F10,1,temperature,2,CPU,,CPU,,same
+Z590 UD AC,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 UD AC,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 UD AC,F10,1,temperature,5,System 2,,System #2,,same
+Z590 UD AC,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 UD AC,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 UD AC,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 UD AC,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 UD AC,F10,1,fan,4,SYS_FAN4,,System Fan #4,,same
+Z590 VISION D,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 VISION D,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 VISION D,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590 VISION D,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 VISION D,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 VISION D,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 VISION D,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 VISION D,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 VISION D,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 VISION D,F10,1,temperature,0,System 1,,System #1,,same
+Z590 VISION D,F10,1,temperature,1,PCH,,PCH,,same
+Z590 VISION D,F10,1,temperature,2,CPU,,CPU,,same
+Z590 VISION D,F10,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 VISION D,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 VISION D,F10,1,temperature,5,EC_TEMP1,,External #1,,same
+Z590 VISION D,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 VISION D,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 VISION D,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 VISION D,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 VISION D,F10,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 VISION D,F10,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z590 VISION D,F10,2,voltage,2,PCH 1.8V,1,PCH +1.8V,1,same
+Z590 VISION D,F10,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z590 VISION D,F10,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z590 VISION D,F10,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 VISION D,F10,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 VISION D,F10,2,temperature,0,PCIEX8,,PCIe x8,,same
+Z590 VISION D,F10,2,temperature,1,EC_TEMP2,,External #2,,same
+Z590 VISION D,F10,2,temperature,2,System 2,,System #2,,same
+Z590 VISION D,F10,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+Z590 VISION D,F10,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+Z590 VISION D,F10,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z590 VISION G,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590 VISION G,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590 VISION G,F9,1,voltage,2,+12V,6,+12V,6,same
+Z590 VISION G,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590 VISION G,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590 VISION G,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590 VISION G,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590 VISION G,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 VISION G,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 VISION G,F9,1,temperature,0,System 1,,System #1,,same
+Z590 VISION G,F9,1,temperature,1,PCH,,PCH,,same
+Z590 VISION G,F9,1,temperature,2,CPU,,CPU,,same
+Z590 VISION G,F9,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590 VISION G,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590 VISION G,F9,1,temperature,5,EC_TEMP1,,External #1,,same
+Z590 VISION G,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590 VISION G,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590 VISION G,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590 VISION G,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590 VISION G,F9,1,fan,4,CPU_OPT Fan,,CPU Optional Fan,,same
+Z590 VISION G,F9,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z590 VISION G,F9,2,voltage,2,PCH 1.8V,1,PCH +1.8V,1,same
+Z590 VISION G,F9,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z590 VISION G,F9,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+Z590 VISION G,F9,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590 VISION G,F9,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590 VISION G,F9,2,temperature,0,PCIEX4,,PCIe x4,,same
+Z590 VISION G,F9,2,temperature,1,EC_TEMP2,,External #2,,same
+Z590 VISION G,F9,2,temperature,2,System 2,,System #2,,same
+Z590 VISION G,F9,2,fan,2,SYS_FAN4,,System Fan #4,,same
+Z590I AORUS ULTRA,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590I AORUS ULTRA,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590I AORUS ULTRA,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590I AORUS ULTRA,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590I AORUS ULTRA,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590I AORUS ULTRA,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590I AORUS ULTRA,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590I AORUS ULTRA,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590I AORUS ULTRA,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590I AORUS ULTRA,F10,1,temperature,0,System 1,,System #1,,same
+Z590I AORUS ULTRA,F10,1,temperature,1,PCH,,PCH,,same
+Z590I AORUS ULTRA,F10,1,temperature,2,CPU,,CPU,,same
+Z590I AORUS ULTRA,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590I AORUS ULTRA,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590I AORUS ULTRA,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590I AORUS ULTRA,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590I AORUS ULTRA,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590I VISION D,F10,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590I VISION D,F10,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590I VISION D,F10,1,voltage,2,+12V,6,+12V,6,same
+Z590I VISION D,F10,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590I VISION D,F10,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590I VISION D,F10,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590I VISION D,F10,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590I VISION D,F10,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590I VISION D,F10,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590I VISION D,F10,1,temperature,0,System 1,,System #1,,same
+Z590I VISION D,F10,1,temperature,1,PCH,,PCH,,same
+Z590I VISION D,F10,1,temperature,2,CPU,,CPU,,same
+Z590I VISION D,F10,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590I VISION D,F10,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590I VISION D,F10,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590I VISION D,F10,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590I VISION D,F10,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590M,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590M,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590M,F9,1,voltage,2,+12V,6,+12V,6,same
+Z590M,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590M,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590M,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590M,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590M,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590M,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590M,F9,1,temperature,0,System 1,,System #1,,same
+Z590M,F9,1,temperature,1,PCH,,PCH,,same
+Z590M,F9,1,temperature,2,CPU,,CPU,,same
+Z590M,F9,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590M,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590M,F9,1,temperature,5,System 2,,System #2,,same
+Z590M,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590M,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590M,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590M,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same
+Z590M GAMING X,F9,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z590M GAMING X,F9,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z590M GAMING X,F9,1,voltage,2,+12V,6,+12V,6,same
+Z590M GAMING X,F9,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z590M GAMING X,F9,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z590M GAMING X,F9,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z590M GAMING X,F9,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z590M GAMING X,F9,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z590M GAMING X,F9,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z590M GAMING X,F9,1,temperature,0,System 1,,System #1,,same
+Z590M GAMING X,F9,1,temperature,1,PCH,,PCH,,same
+Z590M GAMING X,F9,1,temperature,2,CPU,,CPU,,same
+Z590M GAMING X,F9,1,temperature,3,PCIEX16,,PCIe x16,,same
+Z590M GAMING X,F9,1,temperature,4,VRM MOS,,VRM MOS,,same
+Z590M GAMING X,F9,1,temperature,5,System 2,,System #2,,same
+Z590M GAMING X,F9,1,fan,0,CPU_FAN,,CPU Fan,,same
+Z590M GAMING X,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
+Z590M GAMING X,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
+Z590M GAMING X,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same

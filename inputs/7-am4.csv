@@ -1,0 +1,1803 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+A320-DS3-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320-DS3-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320-DS3-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+A320-DS3-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320-DS3-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320-DS3-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320-DS3-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320-DS3-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320-DS3-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320-DS3-CF,F52,1,temperature,0,System 1,,System #1,,same
+A320-DS3-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+A320-DS3-CF,F52,1,temperature,2,CPU,,CPU,,same
+A320-DS3-CF,F52,1,temperature,3,PCIEX16,,PCIe x16,,same
+A320-DS3-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320-DS3-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320-DS3-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320-DS3-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320-DS3-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A320-DS3-CF,F52,1,fan,3,SYS_FAN3,,System Fan #3,,same
+A320M HD3-CF,F4,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320M HD3-CF,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320M HD3-CF,F4,1,voltage,2,+12V,6,+12V,6,same
+A320M HD3-CF,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320M HD3-CF,F4,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320M HD3-CF,F4,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320M HD3-CF,F4,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320M HD3-CF,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M HD3-CF,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M HD3-CF,F4,1,temperature,0,System 1,,System #1,,same
+A320M HD3-CF,F4,1,temperature,1,Chipset,,Chipset,,same
+A320M HD3-CF,F4,1,temperature,2,CPU,,CPU,,same
+A320M HD3-CF,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320M HD3-CF,F4,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320M HD3-CF,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320M HD3-CF,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320M HD3-CF,F4,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A320M-D2P-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320M-D2P-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320M-D2P-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+A320M-D2P-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320M-D2P-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320M-D2P-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320M-D2P-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320M-D2P-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M-D2P-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M-D2P-CF,F52,1,temperature,0,System 1,,System #1,,same
+A320M-D2P-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+A320M-D2P-CF,F52,1,temperature,2,CPU,,CPU,,same
+A320M-D2P-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320M-D2P-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320M-D2P-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320M-D2P-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320M-H-CF,F57,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320M-H-CF,F57,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320M-H-CF,F57,1,voltage,2,+12V,6,+12V,6,same
+A320M-H-CF,F57,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320M-H-CF,F57,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320M-H-CF,F57,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320M-H-CF,F57,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320M-H-CF,F57,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M-H-CF,F57,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M-H-CF,F57,1,temperature,0,System 1,,System #1,,same
+A320M-H-CF,F57,1,temperature,1,Chipset,,Chipset,,same
+A320M-H-CF,F57,1,temperature,2,CPU,,CPU,,same
+A320M-H-CF,F57,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320M-H-CF,F57,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320M-H-CF,F57,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320M-H-CF,F57,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320M-H-CF,FE,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320M-H-CF,FE,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320M-H-CF,FE,1,voltage,2,+12V,6,+12V,6,same
+A320M-H-CF,FE,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320M-H-CF,FE,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320M-H-CF,FE,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320M-H-CF,FE,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320M-H-CF,FE,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M-H-CF,FE,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M-H-CF,FE,1,temperature,0,System 1,,System #1,,same
+A320M-H-CF,FE,1,temperature,1,Chipset,,Chipset,,same
+A320M-H-CF,FE,1,temperature,2,CPU,,CPU,,same
+A320M-H-CF,FE,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320M-H-CF,FE,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320M-H-CF,FE,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320M-H-CF,FE,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320M-H-CF,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320M-H-CF,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320M-H-CF,F6,1,voltage,2,+12V,6,+12V,6,same
+A320M-H-CF,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320M-H-CF,F6,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320M-H-CF,F6,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320M-H-CF,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320M-H-CF,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M-H-CF,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M-H-CF,F6,1,temperature,0,System 1,,System #1,,same
+A320M-H-CF,F6,1,temperature,1,Chipset,,Chipset,,same
+A320M-H-CF,F6,1,temperature,2,CPU,,CPU,,same
+A320M-H-CF,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320M-H-CF,F6,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320M-H-CF,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320M-H-CF,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320M-HD2-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320M-HD2-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320M-HD2-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+A320M-HD2-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320M-HD2-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320M-HD2-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320M-HD2-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320M-HD2-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M-HD2-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M-HD2-CF,F52,1,temperature,0,System 1,,System #1,,same
+A320M-HD2-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+A320M-HD2-CF,F52,1,temperature,2,CPU,,CPU,,same
+A320M-HD2-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320M-HD2-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320M-HD2-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320M-HD2-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320M-HD2-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A320M-S2H V2-CF,F56,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320M-S2H V2-CF,F56,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320M-S2H V2-CF,F56,1,voltage,2,+12V,6,+12V,6,same
+A320M-S2H V2-CF,F56,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320M-S2H V2-CF,F56,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320M-S2H V2-CF,F56,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320M-S2H V2-CF,F56,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320M-S2H V2-CF,F56,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M-S2H V2-CF,F56,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M-S2H V2-CF,F56,1,temperature,0,System 1,,System #1,,same
+A320M-S2H V2-CF,F56,1,temperature,1,Chipset,,Chipset,,same
+A320M-S2H V2-CF,F56,1,temperature,2,CPU,,CPU,,same
+A320M-S2H V2-CF,F56,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320M-S2H V2-CF,F56,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320M-S2H V2-CF,F56,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320M-S2H V2-CF,F56,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320MA-M.2-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A320MA-M.2-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A320MA-M.2-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+A320MA-M.2-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+A320MA-M.2-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A320MA-M.2-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A320MA-M.2-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A320MA-M.2-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A320MA-M.2-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320MA-M.2-CF,F52,1,temperature,0,System 1,,System #1,,same
+A320MA-M.2-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+A320MA-M.2-CF,F52,1,temperature,2,CPU,,CPU,,same
+A320MA-M.2-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+A320MA-M.2-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+A320MA-M.2-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+A320MA-M.2-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A320MA-M.2-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520 AORUS ELITE,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520 AORUS ELITE,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520 AORUS ELITE,F21,1,voltage,2,+12V,6,+12V,6,same
+A520 AORUS ELITE,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520 AORUS ELITE,F21,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520 AORUS ELITE,F21,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520 AORUS ELITE,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520 AORUS ELITE,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520 AORUS ELITE,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520 AORUS ELITE,F21,1,temperature,0,System 1,,System #1,,same
+A520 AORUS ELITE,F21,1,temperature,1,System 2,,System #2,,same
+A520 AORUS ELITE,F21,1,temperature,2,CPU,,CPU,,same
+A520 AORUS ELITE,F21,1,temperature,3,PCIEX16,,PCIe x16,,same
+A520 AORUS ELITE,F21,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520 AORUS ELITE,F21,1,temperature,5,PCH,,PCH,,same
+A520 AORUS ELITE,F21,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520 AORUS ELITE,F21,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520 AORUS ELITE,F21,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520 AORUS ELITE,F21,1,fan,3,SYS_FAN3,,System Fan #3,,same
+A520 AORUS ELITE,F21,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+A520I AC,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520I AC,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520I AC,F22,1,voltage,2,+12V,6,+12V,6,same
+A520I AC,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520I AC,F22,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520I AC,F22,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520I AC,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520I AC,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520I AC,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520I AC,F22,1,temperature,0,System 1,,System #1,,same
+A520I AC,F22,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520I AC,F22,1,temperature,2,CPU,,CPU,,same
+A520I AC,F22,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520I AC,F22,1,temperature,5,PCH,,PCH,,same
+A520I AC,F22,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520I AC,F22,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520I AC,F22,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520M AORUS ELITE,F16,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M AORUS ELITE,F16,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M AORUS ELITE,F16,1,voltage,2,+12V,6,+12V,6,same
+A520M AORUS ELITE,F16,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M AORUS ELITE,F16,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M AORUS ELITE,F16,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M AORUS ELITE,F16,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M AORUS ELITE,F16,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M AORUS ELITE,F16,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M AORUS ELITE,F16,1,temperature,0,System 1,,System #1,,same
+A520M AORUS ELITE,F16,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M AORUS ELITE,F16,1,temperature,2,CPU,,CPU,,same
+A520M AORUS ELITE,F16,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M AORUS ELITE,F16,1,temperature,5,PCH,,PCH,,same
+A520M AORUS ELITE,F16,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M AORUS ELITE,F16,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M AORUS ELITE,F16,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520M DS3H,F19,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M DS3H,F19,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M DS3H,F19,1,voltage,2,+12V,6,+12V,6,same
+A520M DS3H,F19,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M DS3H,F19,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M DS3H,F19,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M DS3H,F19,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M DS3H,F19,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M DS3H,F19,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M DS3H,F19,1,temperature,0,System 1,,System #1,,same
+A520M DS3H,F19,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M DS3H,F19,1,temperature,2,CPU,,CPU,,same
+A520M DS3H,F19,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M DS3H,F19,1,temperature,5,PCH,,PCH,,same
+A520M DS3H,F19,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M DS3H,F19,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M DS3H,F19,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520M DS3H AC,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M DS3H AC,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M DS3H AC,F22,1,voltage,2,+12V,6,+12V,6,same
+A520M DS3H AC,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M DS3H AC,F22,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M DS3H AC,F22,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M DS3H AC,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M DS3H AC,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M DS3H AC,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M DS3H AC,F22,1,temperature,0,System 1,,System #1,,same
+A520M DS3H AC,F22,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M DS3H AC,F22,1,temperature,2,CPU,,CPU,,same
+A520M DS3H AC,F22,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M DS3H AC,F22,1,temperature,5,PCH,,PCH,,same
+A520M DS3H AC,F22,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M DS3H AC,F22,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M DS3H AC,F22,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520M DS3H V2,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M DS3H V2,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M DS3H V2,F6,1,voltage,2,+12V,6,+12V,6,same
+A520M DS3H V2,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M DS3H V2,F6,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M DS3H V2,F6,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M DS3H V2,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M DS3H V2,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M DS3H V2,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M DS3H V2,F6,1,temperature,0,System 1,,System #1,,same
+A520M DS3H V2,F6,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M DS3H V2,F6,1,temperature,2,CPU,,CPU,,same
+A520M DS3H V2,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M DS3H V2,F6,1,temperature,5,PCH,,PCH,,same
+A520M DS3H V2,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M DS3H V2,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M DS3H V2,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M DS3H V2,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M DS3H V2,FF,1,voltage,2,+12V,6,+12V,6,same
+A520M DS3H V2,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M DS3H V2,FF,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M DS3H V2,FF,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M DS3H V2,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M DS3H V2,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M DS3H V2,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M DS3H V2,FF,1,temperature,0,System 1,,System #1,,same
+A520M DS3H V2,FF,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M DS3H V2,FF,1,temperature,2,CPU,,CPU,,same
+A520M DS3H V2,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M DS3H V2,FF,1,temperature,5,PCH,,PCH,,same
+A520M DS3H V2,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M DS3H V2,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M DS3H V2,F2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M DS3H V2,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M DS3H V2,F2,1,voltage,2,+12V,6,+12V,6,same
+A520M DS3H V2,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M DS3H V2,F2,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+A520M DS3H V2,F2,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M DS3H V2,F2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M DS3H V2,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M DS3H V2,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M DS3H V2,F2,1,temperature,0,System 1,,System #1,,same
+A520M DS3H V2,F2,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M DS3H V2,F2,1,temperature,2,CPU,,CPU,,same
+A520M DS3H V2,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M DS3H V2,F2,1,temperature,5,PCH,,PCH,,same
+A520M DS3H V2,F2,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M DS3H V2,F2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M DS3H WIFI6E,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M DS3H WIFI6E,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M DS3H WIFI6E,F1,1,voltage,2,+12V,6,+12V,6,same
+A520M DS3H WIFI6E,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M DS3H WIFI6E,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+A520M DS3H WIFI6E,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M DS3H WIFI6E,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M DS3H WIFI6E,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M DS3H WIFI6E,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M DS3H WIFI6E,F1,1,temperature,0,System 1,,System #1,,same
+A520M DS3H WIFI6E,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M DS3H WIFI6E,F1,1,temperature,2,CPU,,CPU,,same
+A520M DS3H WIFI6E,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M DS3H WIFI6E,F1,1,temperature,5,PCH,,PCH,,same
+A520M DS3H WIFI6E,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M DS3H WIFI6E,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M DS3H WIFI6E,FA2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M DS3H WIFI6E,FA2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M DS3H WIFI6E,FA2,1,voltage,2,+12V,6,+12V,6,same
+A520M DS3H WIFI6E,FA2,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M DS3H WIFI6E,FA2,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+A520M DS3H WIFI6E,FA2,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M DS3H WIFI6E,FA2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M DS3H WIFI6E,FA2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M DS3H WIFI6E,FA2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M DS3H WIFI6E,FA2,1,temperature,0,System 1,,System #1,,same
+A520M DS3H WIFI6E,FA2,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M DS3H WIFI6E,FA2,1,temperature,2,CPU,,CPU,,same
+A520M DS3H WIFI6E,FA2,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M DS3H WIFI6E,FA2,1,temperature,5,PCH,,PCH,,same
+A520M DS3H WIFI6E,FA2,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M DS3H WIFI6E,FA2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M H,F18,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M H,F18,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M H,F18,1,voltage,2,+12V,6,+12V,6,same
+A520M H,F18,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M H,F18,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M H,F18,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M H,F18,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M H,F18,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M H,F18,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M H,F18,1,temperature,0,System 1,,System #1,,same
+A520M H,F18,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M H,F18,1,temperature,2,CPU,,CPU,,same
+A520M H,F18,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M H,F18,1,temperature,5,PCH,,PCH,,same
+A520M H,F18,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M H,F18,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M H,F18,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520M H ARGB,FA1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M H ARGB,FA1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M H ARGB,FA1,1,voltage,2,+12V,6,+12V,6,same
+A520M H ARGB,FA1,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M H ARGB,FA1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+A520M H ARGB,FA1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M H ARGB,FA1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M H ARGB,FA1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M H ARGB,FA1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M H ARGB,FA1,1,temperature,0,System 1,,System #1,,same
+A520M H ARGB,FA1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M H ARGB,FA1,1,temperature,2,CPU,,CPU,,same
+A520M H ARGB,FA1,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M H ARGB,FA1,1,temperature,5,PCH,,PCH,,same
+A520M H ARGB,FA1,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M H ARGB,FA1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M H ARGB,FA1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520M H ARGB,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M H ARGB,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M H ARGB,F1,1,voltage,2,+12V,6,+12V,6,same
+A520M H ARGB,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M H ARGB,F1,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M H ARGB,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M H ARGB,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M H ARGB,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M H ARGB,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M H ARGB,F1,1,temperature,0,System 1,,System #1,,same
+A520M H ARGB,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M H ARGB,F1,1,temperature,2,CPU,,CPU,,same
+A520M H ARGB,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M H ARGB,F1,1,temperature,5,PCH,,PCH,,same
+A520M H ARGB,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M H ARGB,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M H ARGB,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520M K,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M K,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M K,F5,1,voltage,2,+12V,6,+12V,6,same
+A520M K,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M K,F5,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M K,F5,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M K,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M K,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M K,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M K,F5,1,temperature,0,System 1,,System #1,,same
+A520M K,F5,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M K,F5,1,temperature,2,CPU,,CPU,,same
+A520M K,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M K,F5,1,temperature,5,PCH,,PCH,,same
+A520M K,F5,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M K,F5,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M K V2,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M K V2,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M K V2,F1,1,voltage,2,+12V,6,+12V,6,same
+A520M K V2,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M K V2,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+A520M K V2,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M K V2,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M K V2,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M K V2,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M K V2,F1,1,temperature,0,System 1,,System #1,,same
+A520M K V2,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M K V2,F1,1,temperature,2,CPU,,CPU,,same
+A520M K V2,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M K V2,F1,1,temperature,5,PCH,,PCH,,same
+A520M K V2,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M K V2,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M K V2,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M K V2,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M K V2,F6,1,voltage,2,+12V,6,+12V,6,same
+A520M K V2,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M K V2,F6,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M K V2,F6,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M K V2,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M K V2,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M K V2,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M K V2,F6,1,temperature,0,System 1,,System #1,,same
+A520M K V2,F6,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M K V2,F6,1,temperature,2,CPU,,CPU,,same
+A520M K V2,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M K V2,F6,1,temperature,5,PCH,,PCH,,same
+A520M K V2,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M K V2,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M K V2,FE,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M K V2,FE,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M K V2,FE,1,voltage,2,+12V,6,+12V,6,same
+A520M K V2,FE,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M K V2,FE,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M K V2,FE,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M K V2,FE,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M K V2,FE,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M K V2,FE,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M K V2,FE,1,temperature,0,System 1,,System #1,,same
+A520M K V2,FE,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M K V2,FE,1,temperature,2,CPU,,CPU,,same
+A520M K V2,FE,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M K V2,FE,1,temperature,5,PCH,,PCH,,same
+A520M K V2,FE,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M K V2,FE,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M S2H,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M S2H,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M S2H,F20,1,voltage,2,+12V,6,+12V,6,same
+A520M S2H,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M S2H,F20,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+A520M S2H,F20,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M S2H,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M S2H,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M S2H,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M S2H,F20,1,temperature,0,System 1,,System #1,,same
+A520M S2H,F20,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M S2H,F20,1,temperature,2,CPU,,CPU,,same
+A520M S2H,F20,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M S2H,F20,1,temperature,5,PCH,,PCH,,same
+A520M S2H,F20,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M S2H,F20,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M S2H,F20,1,fan,2,SYS_FAN2,,System Fan #2,,same
+A520M S2HP,F2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+A520M S2HP,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+A520M S2HP,F2,1,voltage,2,+12V,6,+12V,6,same
+A520M S2HP,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+A520M S2HP,F2,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+A520M S2HP,F2,1,voltage,5,CPU VDDP,1,VDDP,1,same
+A520M S2HP,F2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+A520M S2HP,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+A520M S2HP,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+A520M S2HP,F2,1,temperature,0,System 1,,System #1,,same
+A520M S2HP,F2,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+A520M S2HP,F2,1,temperature,2,CPU,,CPU,,same
+A520M S2HP,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+A520M S2HP,F2,1,temperature,5,PCH,,PCH,,same
+A520M S2HP,F2,1,fan,0,CPU_FAN,,CPU Fan,,same
+A520M S2HP,F2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+A520M S2HP,F2,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AB350-Gaming-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350-Gaming-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350-Gaming-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AB350-Gaming-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350-Gaming-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350-Gaming-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350-Gaming-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350-Gaming-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350-Gaming-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350-Gaming-CF,F52,1,temperature,0,System 1,,System #1,,same
+AB350-Gaming-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AB350-Gaming-CF,F52,1,temperature,2,CPU,,CPU,,same
+AB350-Gaming-CF,F52,1,temperature,3,PCIEX16,,PCIe x16,,same
+AB350-Gaming-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350-Gaming-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350-Gaming-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350-Gaming-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350-Gaming-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AB350-Gaming-CF,F52,1,fan,3,SYS_FAN3_PUMP,,System Fan #3 / Pump,,same
+AB350M-D3H-CF,F53,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350M-D3H-CF,F53,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350M-D3H-CF,F53,1,voltage,2,+12V,6,+12V,6,same
+AB350M-D3H-CF,F53,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350M-D3H-CF,F53,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350M-D3H-CF,F53,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350M-D3H-CF,F53,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350M-D3H-CF,F53,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-D3H-CF,F53,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-D3H-CF,F53,1,temperature,0,System 1,,System #1,,same
+AB350M-D3H-CF,F53,1,temperature,1,Chipset,,Chipset,,same
+AB350M-D3H-CF,F53,1,temperature,2,CPU,,CPU,,same
+AB350M-D3H-CF,F53,1,temperature,3,PCIEX16,,PCIe x16,,same
+AB350M-D3H-CF,F53,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350M-D3H-CF,F53,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350M-D3H-CF,F53,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350M-D3H-CF,F53,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350M-D3H-CF,F53,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AB350M-D3H-CF,F53,1,fan,3,SYS_FAN3,,System Fan #3,,same
+AB350M-D3V-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350M-D3V-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350M-D3V-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AB350M-D3V-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350M-D3V-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350M-D3V-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350M-D3V-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350M-D3V-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-D3V-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-D3V-CF,F52,1,temperature,0,System 1,,System #1,,same
+AB350M-D3V-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AB350M-D3V-CF,F52,1,temperature,2,CPU,,CPU,,same
+AB350M-D3V-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350M-D3V-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350M-D3V-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350M-D3V-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350M-DASH,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350M-DASH,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350M-DASH,F52,1,voltage,2,+12V,6,+12V,6,same
+AB350M-DASH,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350M-DASH,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350M-DASH,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350M-DASH,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350M-DASH,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-DASH,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-DASH,F52,1,temperature,0,System 1,,System #1,,same
+AB350M-DASH,F52,1,temperature,1,Chipset,,Chipset,,same
+AB350M-DASH,F52,1,temperature,2,CPU,,CPU,,same
+AB350M-DASH,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350M-DASH,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350M-DASH,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350M-DASH,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350M-DASH,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AB350M-DS2-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350M-DS2-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350M-DS2-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AB350M-DS2-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350M-DS2-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350M-DS2-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350M-DS2-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350M-DS2-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-DS2-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-DS2-CF,F52,1,temperature,0,System 1,,System #1,,same
+AB350M-DS2-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AB350M-DS2-CF,F52,1,temperature,2,CPU,,CPU,,same
+AB350M-DS2-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350M-DS2-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350M-DS2-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350M-DS2-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350M-DS3H V2-CF,F53,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350M-DS3H V2-CF,F53,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350M-DS3H V2-CF,F53,1,voltage,2,+12V,6,+12V,6,same
+AB350M-DS3H V2-CF,F53,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350M-DS3H V2-CF,F53,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350M-DS3H V2-CF,F53,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350M-DS3H V2-CF,F53,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350M-DS3H V2-CF,F53,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-DS3H V2-CF,F53,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-DS3H V2-CF,F53,1,temperature,0,System 1,,System #1,,same
+AB350M-DS3H V2-CF,F53,1,temperature,1,Chipset,,Chipset,,same
+AB350M-DS3H V2-CF,F53,1,temperature,2,CPU,,CPU,,same
+AB350M-DS3H V2-CF,F53,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350M-DS3H V2-CF,F53,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350M-DS3H V2-CF,F53,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350M-DS3H V2-CF,F53,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350M-DS3H-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350M-DS3H-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350M-DS3H-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AB350M-DS3H-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350M-DS3H-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350M-DS3H-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350M-DS3H-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350M-DS3H-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-DS3H-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-DS3H-CF,F52,1,temperature,0,System 1,,System #1,,same
+AB350M-DS3H-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AB350M-DS3H-CF,F52,1,temperature,2,CPU,,CPU,,same
+AB350M-DS3H-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350M-DS3H-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350M-DS3H-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350M-DS3H-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350M-Gaming 3-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350M-Gaming 3-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350M-Gaming 3-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AB350M-Gaming 3-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350M-Gaming 3-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350M-Gaming 3-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350M-Gaming 3-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350M-Gaming 3-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-Gaming 3-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-Gaming 3-CF,F52,1,temperature,0,System 1,,System #1,,same
+AB350M-Gaming 3-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AB350M-Gaming 3-CF,F52,1,temperature,2,CPU,,CPU,,same
+AB350M-Gaming 3-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350M-Gaming 3-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350M-Gaming 3-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350M-Gaming 3-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350M-Gaming 3-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AB350M-HD3-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350M-HD3-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350M-HD3-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AB350M-HD3-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350M-HD3-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350M-HD3-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350M-HD3-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350M-HD3-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350M-HD3-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350M-HD3-CF,F52,1,temperature,0,System 1,,System #1,,same
+AB350M-HD3-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AB350M-HD3-CF,F52,1,temperature,2,CPU,,CPU,,same
+AB350M-HD3-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350M-HD3-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350M-HD3-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350M-HD3-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AB350N-Gaming WIFI-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AB350N-Gaming WIFI-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AB350N-Gaming WIFI-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AB350N-Gaming WIFI-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AB350N-Gaming WIFI-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AB350N-Gaming WIFI-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AB350N-Gaming WIFI-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AB350N-Gaming WIFI-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AB350N-Gaming WIFI-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AB350N-Gaming WIFI-CF,F52,1,temperature,0,System 1,,System #1,,same
+AB350N-Gaming WIFI-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AB350N-Gaming WIFI-CF,F52,1,temperature,2,CPU,,CPU,,same
+AB350N-Gaming WIFI-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AB350N-Gaming WIFI-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AB350N-Gaming WIFI-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AB350N-Gaming WIFI-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AX370-Gaming 3-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AX370-Gaming 3-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AX370-Gaming 3-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AX370-Gaming 3-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AX370-Gaming 3-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AX370-Gaming 3-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AX370-Gaming 3-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AX370-Gaming 3-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AX370-Gaming 3-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AX370-Gaming 3-CF,F52,1,temperature,0,System 1,,System #1,,same
+AX370-Gaming 3-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AX370-Gaming 3-CF,F52,1,temperature,2,CPU,,CPU,,same
+AX370-Gaming 3-CF,F52,1,temperature,3,PCIEX16,,PCIe x16,,same
+AX370-Gaming 3-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AX370-Gaming 3-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AX370-Gaming 3-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AX370-Gaming 3-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AX370-Gaming 3-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AX370-Gaming 3-CF,F52,1,fan,3,SYS_FAN3_PUMP,,System Fan #3 / Pump,,same
+AX370-Gaming 3-CF,F52,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+AX370-Gaming K3,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AX370-Gaming K3,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AX370-Gaming K3,F52,1,voltage,2,+12V,6,+12V,6,same
+AX370-Gaming K3,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AX370-Gaming K3,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AX370-Gaming K3,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AX370-Gaming K3,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AX370-Gaming K3,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AX370-Gaming K3,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AX370-Gaming K3,F52,1,temperature,0,System 1,,System #1,,same
+AX370-Gaming K3,F52,1,temperature,1,Chipset,,Chipset,,same
+AX370-Gaming K3,F52,1,temperature,2,CPU,,CPU,,same
+AX370-Gaming K3,F52,1,temperature,3,PCIEX16,,PCIe x16,,same
+AX370-Gaming K3,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AX370-Gaming K3,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AX370-Gaming K3,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AX370-Gaming K3,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AX370-Gaming K3,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AX370-Gaming K3,F52,1,fan,3,SYS_FAN3_PUMP,,System Fan #3 / Pump,,same
+AX370-Gaming K3,F52,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+AX370-Gaming K5-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AX370-Gaming K5-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AX370-Gaming K5-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AX370-Gaming K5-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AX370-Gaming K5-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AX370-Gaming K5-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AX370-Gaming K5-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AX370-Gaming K5-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AX370-Gaming K5-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AX370-Gaming K5-CF,F52,1,temperature,0,System 1,,System #1,,same
+AX370-Gaming K5-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AX370-Gaming K5-CF,F52,1,temperature,2,CPU,,CPU,,same
+AX370-Gaming K5-CF,F52,1,temperature,3,PCIEX16,,PCIe x16,,same
+AX370-Gaming K5-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AX370-Gaming K5-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AX370-Gaming K5-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AX370-Gaming K5-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AX370-Gaming K5-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AX370-Gaming K5-CF,F52,1,fan,3,SYS_FAN3_PUMP,,System Fan #3 / Pump,,same
+AX370-Gaming K5-CF,F52,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+AX370-Gaming-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AX370-Gaming-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AX370-Gaming-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AX370-Gaming-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AX370-Gaming-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AX370-Gaming-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AX370-Gaming-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AX370-Gaming-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AX370-Gaming-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AX370-Gaming-CF,F52,1,temperature,0,System 1,,System #1,,same
+AX370-Gaming-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AX370-Gaming-CF,F52,1,temperature,2,CPU,,CPU,,same
+AX370-Gaming-CF,F52,1,temperature,3,PCIEX16,,PCIe x16,,same
+AX370-Gaming-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AX370-Gaming-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AX370-Gaming-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AX370-Gaming-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AX370-Gaming-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+AX370-Gaming-CF,F52,1,fan,3,SYS_FAN3_PUMP,,System Fan #3 / Pump,,same
+AX370M-DS3H-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AX370M-DS3H-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AX370M-DS3H-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AX370M-DS3H-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AX370M-DS3H-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AX370M-DS3H-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AX370M-DS3H-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AX370M-DS3H-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AX370M-DS3H-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AX370M-DS3H-CF,F52,1,temperature,0,System 1,,System #1,,same
+AX370M-DS3H-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AX370M-DS3H-CF,F52,1,temperature,2,CPU,,CPU,,same
+AX370M-DS3H-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AX370M-DS3H-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AX370M-DS3H-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AX370M-DS3H-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AX370M-Gaming 3-CF,F52,1,voltage,0,CPU Vcore,1,Vcore,1,same
+AX370M-Gaming 3-CF,F52,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+AX370M-Gaming 3-CF,F52,1,voltage,2,+12V,6,+12V,6,same
+AX370M-Gaming 3-CF,F52,1,voltage,3,+5V,2.5,+5V,2.5,same
+AX370M-Gaming 3-CF,F52,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+AX370M-Gaming 3-CF,F52,1,voltage,5,CPU VDDP,1,VDDP,1,same
+AX370M-Gaming 3-CF,F52,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+AX370M-Gaming 3-CF,F52,1,voltage,7,,,+3V Standby,2,supply inside the chip
+AX370M-Gaming 3-CF,F52,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+AX370M-Gaming 3-CF,F52,1,temperature,0,System 1,,System #1,,same
+AX370M-Gaming 3-CF,F52,1,temperature,1,Chipset,,Chipset,,same
+AX370M-Gaming 3-CF,F52,1,temperature,2,CPU,,CPU,,same
+AX370M-Gaming 3-CF,F52,1,temperature,4,VRM MOS,,VRM MOS,,same
+AX370M-Gaming 3-CF,F52,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+AX370M-Gaming 3-CF,F52,1,fan,0,CPU_FAN,,CPU Fan,,same
+AX370M-Gaming 3-CF,F52,1,fan,1,SYS_FAN1,,System Fan #1,,same
+AX370M-Gaming 3-CF,F52,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B450 AORUS M,F66,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B450 AORUS M,F66,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B450 AORUS M,F66,1,voltage,2,+12V,6,+12V,6,same
+B450 AORUS M,F66,1,voltage,3,+5V,2.5,+5V,2.5,same
+B450 AORUS M,F66,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B450 AORUS M,F66,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B450 AORUS M,F66,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B450 AORUS M,F66,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B450 AORUS M,F66,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450 AORUS M,F66,1,temperature,0,System 1,,System #1,,same
+B450 AORUS M,F66,1,temperature,1,Chipset,,Chipset,,same
+B450 AORUS M,F66,1,temperature,2,CPU,,CPU,,same
+B450 AORUS M,F66,1,temperature,4,VRM MOS,,VRM MOS,,same
+B450 AORUS M,F66,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+B450 AORUS M,F66,1,fan,0,CPU_FAN,,CPU Fan,,same
+B450 AORUS M,F66,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B450 AORUS M,F66,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B450 AORUS PRO WIFI-CF,F65,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B450 AORUS PRO WIFI-CF,F65,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B450 AORUS PRO WIFI-CF,F65,1,voltage,2,+12V,6,+12V,6,same
+B450 AORUS PRO WIFI-CF,F65,1,voltage,3,+5V,2.5,+5V,2.5,same
+B450 AORUS PRO WIFI-CF,F65,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B450 AORUS PRO WIFI-CF,F65,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B450 AORUS PRO WIFI-CF,F65,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B450 AORUS PRO WIFI-CF,F65,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B450 AORUS PRO WIFI-CF,F65,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450 AORUS PRO WIFI-CF,F65,1,temperature,0,System 1,,System #1,,same
+B450 AORUS PRO WIFI-CF,F65,1,temperature,1,Chipset,,Chipset,,same
+B450 AORUS PRO WIFI-CF,F65,1,temperature,2,CPU,,CPU,,same
+B450 AORUS PRO WIFI-CF,F65,1,temperature,3,PCIEX16,,PCIe x16,,same
+B450 AORUS PRO WIFI-CF,F65,1,temperature,4,VRM MOS,,VRM MOS,,same
+B450 AORUS PRO WIFI-CF,F65,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+B450 AORUS PRO WIFI-CF,F65,1,fan,0,CPU_FAN,,CPU Fan,,same
+B450 AORUS PRO WIFI-CF,F65,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B450 AORUS PRO WIFI-CF,F65,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B450 AORUS PRO WIFI-CF,F65,1,fan,3,SYS_FAN3_PUMP,,System Fan #3 / Pump,,same
+B450 AORUS PRO WIFI-CF,F65,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B450 AORUS PRO-CF,F65,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B450 AORUS PRO-CF,F65,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B450 AORUS PRO-CF,F65,1,voltage,2,+12V,6,+12V,6,same
+B450 AORUS PRO-CF,F65,1,voltage,3,+5V,2.5,+5V,2.5,same
+B450 AORUS PRO-CF,F65,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B450 AORUS PRO-CF,F65,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B450 AORUS PRO-CF,F65,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B450 AORUS PRO-CF,F65,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B450 AORUS PRO-CF,F65,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450 AORUS PRO-CF,F65,1,temperature,0,System 1,,System #1,,same
+B450 AORUS PRO-CF,F65,1,temperature,1,Chipset,,Chipset,,same
+B450 AORUS PRO-CF,F65,1,temperature,2,CPU,,CPU,,same
+B450 AORUS PRO-CF,F65,1,temperature,3,PCIEX16,,PCIe x16,,same
+B450 AORUS PRO-CF,F65,1,temperature,4,VRM MOS,,VRM MOS,,same
+B450 AORUS PRO-CF,F65,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+B450 AORUS PRO-CF,F65,1,fan,0,CPU_FAN,,CPU Fan,,same
+B450 AORUS PRO-CF,F65,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B450 AORUS PRO-CF,F65,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B450 AORUS PRO-CF,F65,1,fan,3,SYS_FAN3_PUMP,,System Fan #3 / Pump,,same
+B450 AORUS PRO-CF,F65,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,2,+12V,6,+12V,6,same
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,3,+5V,2.5,+5V,2.5,same
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B450 I AORUS PRO WIFI-CF,F65,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450 I AORUS PRO WIFI-CF,F65,1,temperature,0,System 1,,System #1,,same
+B450 I AORUS PRO WIFI-CF,F65,1,temperature,1,Chipset,,Chipset,,same
+B450 I AORUS PRO WIFI-CF,F65,1,temperature,2,CPU,,CPU,,same
+B450 I AORUS PRO WIFI-CF,F65,1,temperature,4,VRM MOS,,VRM MOS,,same
+B450 I AORUS PRO WIFI-CF,F65,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+B450 I AORUS PRO WIFI-CF,F65,1,fan,0,CPU_FAN,,CPU Fan,,same
+B450 I AORUS PRO WIFI-CF,F65,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B450M D3HP,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B450M D3HP,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B450M D3HP,F1,1,voltage,2,+12V,6,+12V,6,same
+B450M D3HP,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B450M D3HP,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B450M D3HP,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B450M D3HP,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B450M D3HP,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B450M D3HP,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450M D3HP,F1,1,temperature,0,System 1,,System #1,,same
+B450M D3HP,F1,1,temperature,1,Chipset,,Chipset,,same
+B450M D3HP,F1,1,temperature,2,CPU,,CPU,,same
+B450M D3HP,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B450M D3HP,F1,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+B450M D3HP,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B450M D3HP,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B450M D3HP,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B450M D3HP WIFI6E,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B450M D3HP WIFI6E,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B450M D3HP WIFI6E,F1,1,voltage,2,+12V,6,+12V,6,same
+B450M D3HP WIFI6E,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B450M D3HP WIFI6E,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B450M D3HP WIFI6E,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B450M D3HP WIFI6E,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B450M D3HP WIFI6E,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B450M D3HP WIFI6E,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450M D3HP WIFI6E,F1,1,temperature,0,System 1,,System #1,,same
+B450M D3HP WIFI6E,F1,1,temperature,1,Chipset,,Chipset,,same
+B450M D3HP WIFI6E,F1,1,temperature,2,CPU,,CPU,,same
+B450M D3HP WIFI6E,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B450M D3HP WIFI6E,F1,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+B450M D3HP WIFI6E,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B450M D3HP WIFI6E,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B450M D3HP WIFI6E,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B450M DS3H V3-CF,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B450M DS3H V3-CF,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B450M DS3H V3-CF,F3,1,voltage,2,+12V,6,+12V,6,same
+B450M DS3H V3-CF,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+B450M DS3H V3-CF,F3,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B450M DS3H V3-CF,F3,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B450M DS3H V3-CF,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B450M DS3H V3-CF,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B450M DS3H V3-CF,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450M DS3H V3-CF,F3,1,temperature,0,System 1,,System #1,,same
+B450M DS3H V3-CF,F3,1,temperature,1,Chipset,,Chipset,,same
+B450M DS3H V3-CF,F3,1,temperature,2,CPU,,CPU,,same
+B450M DS3H V3-CF,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+B450M DS3H V3-CF,F3,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+B450M DS3H V3-CF,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+B450M DS3H V3-CF,F3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B450M H ARGB,F2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B450M H ARGB,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B450M H ARGB,F2,1,voltage,2,+12V,6,+12V,6,same
+B450M H ARGB,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+B450M H ARGB,F2,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B450M H ARGB,F2,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B450M H ARGB,F2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B450M H ARGB,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B450M H ARGB,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450M H ARGB,F2,1,temperature,0,System 1,,System #1,,same
+B450M H ARGB,F2,1,temperature,1,PCH,,PCH,,same
+B450M H ARGB,F2,1,temperature,2,CPU,,CPU,,same
+B450M H ARGB,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+B450M H ARGB,F2,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+B450M H ARGB,F2,1,fan,0,CPU_FAN,,CPU Fan,,same
+B450M H ARGB,F2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B450M H ARGB,F2,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 AORUS ELITE WIFI7,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550 AORUS ELITE WIFI7,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550 AORUS ELITE WIFI7,F1,1,voltage,2,+12V,6,+12V,6,same
+B550 AORUS ELITE WIFI7,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550 AORUS ELITE WIFI7,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550 AORUS ELITE WIFI7,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550 AORUS ELITE WIFI7,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550 AORUS ELITE WIFI7,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 AORUS ELITE WIFI7,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 AORUS ELITE WIFI7,F1,1,temperature,0,System 1,,System #1,,same
+B550 AORUS ELITE WIFI7,F1,1,temperature,1,System 2,,System #2,,same
+B550 AORUS ELITE WIFI7,F1,1,temperature,2,CPU,,CPU,,same
+B550 AORUS ELITE WIFI7,F1,1,temperature,3,PCIEX16,,PCIe x16,,same
+B550 AORUS ELITE WIFI7,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550 AORUS ELITE WIFI7,F1,1,temperature,5,PCH,,PCH,,same
+B550 AORUS ELITE WIFI7,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550 AORUS ELITE WIFI7,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550 AORUS ELITE WIFI7,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 AORUS ELITE WIFI7,F1,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B550 AORUS ELITE WIFI7,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550 EAGLE,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550 EAGLE,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550 EAGLE,F3,1,voltage,2,+12V,6,+12V,6,same
+B550 EAGLE,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550 EAGLE,F3,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550 EAGLE,F3,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550 EAGLE,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550 EAGLE,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 EAGLE,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 EAGLE,F3,1,temperature,0,System 1,,System #1,,same
+B550 EAGLE,F3,1,temperature,1,System 2,,System #2,,same
+B550 EAGLE,F3,1,temperature,2,CPU,,CPU,,same
+B550 EAGLE,F3,1,temperature,3,PCIEX16,,PCIe x16,,same
+B550 EAGLE,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550 EAGLE,F3,1,temperature,5,PCH,,PCH,,same
+B550 EAGLE,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550 EAGLE,F3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550 EAGLE,F3,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 EAGLE,F3,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B550 EAGLE,F3,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550 EAGLE WIFI6,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550 EAGLE WIFI6,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550 EAGLE WIFI6,F3,1,voltage,2,+12V,6,+12V,6,same
+B550 EAGLE WIFI6,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550 EAGLE WIFI6,F3,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550 EAGLE WIFI6,F3,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550 EAGLE WIFI6,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550 EAGLE WIFI6,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 EAGLE WIFI6,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 EAGLE WIFI6,F3,1,temperature,0,System 1,,System #1,,same
+B550 EAGLE WIFI6,F3,1,temperature,1,System 2,,System #2,,same
+B550 EAGLE WIFI6,F3,1,temperature,2,CPU,,CPU,,same
+B550 EAGLE WIFI6,F3,1,temperature,3,PCIEX16,,PCIe x16,,same
+B550 EAGLE WIFI6,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550 EAGLE WIFI6,F3,1,temperature,5,PCH,,PCH,,same
+B550 EAGLE WIFI6,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550 EAGLE WIFI6,F3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550 EAGLE WIFI6,F3,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 EAGLE WIFI6,F3,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B550 EAGLE WIFI6,F3,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550 UD WIFI6E,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550 UD WIFI6E,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550 UD WIFI6E,F1,1,voltage,2,+12V,6,+12V,6,same
+B550 UD WIFI6E,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550 UD WIFI6E,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550 UD WIFI6E,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550 UD WIFI6E,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550 UD WIFI6E,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 UD WIFI6E,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 UD WIFI6E,F1,1,temperature,0,System 1,,System #1,,same
+B550 UD WIFI6E,F1,1,temperature,1,System 2,,System #2,,same
+B550 UD WIFI6E,F1,1,temperature,2,CPU,,CPU,,same
+B550 UD WIFI6E,F1,1,temperature,3,PCIEX16,,PCIe x16,,same
+B550 UD WIFI6E,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550 UD WIFI6E,F1,1,temperature,5,PCH,,PCH,,same
+B550 UD WIFI6E,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550 UD WIFI6E,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550 UD WIFI6E,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 UD WIFI6E,F1,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B550 UD WIFI6E,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550 X EAGLE,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550 X EAGLE,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550 X EAGLE,F1,1,voltage,2,+12V,6,+12V,6,same
+B550 X EAGLE,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550 X EAGLE,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550 X EAGLE,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550 X EAGLE,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550 X EAGLE,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 X EAGLE,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 X EAGLE,F1,1,temperature,0,System 1,,System #1,,same
+B550 X EAGLE,F1,1,temperature,1,System 2,,System #2,,same
+B550 X EAGLE,F1,1,temperature,2,CPU,,CPU,,same
+B550 X EAGLE,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550 X EAGLE,F1,1,temperature,5,PCH,,PCH,,same
+B550 X EAGLE,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550 X EAGLE,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550 X EAGLE,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 X EAGLE,F1,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B550 X EAGLE,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550 X EAGLE,F1,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+B550 X EAGLE WIFI6E,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550 X EAGLE WIFI6E,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550 X EAGLE WIFI6E,F1,1,voltage,2,+12V,6,+12V,6,same
+B550 X EAGLE WIFI6E,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550 X EAGLE WIFI6E,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550 X EAGLE WIFI6E,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550 X EAGLE WIFI6E,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550 X EAGLE WIFI6E,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 X EAGLE WIFI6E,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 X EAGLE WIFI6E,F1,1,temperature,0,System 1,,System #1,,same
+B550 X EAGLE WIFI6E,F1,1,temperature,1,System 2,,System #2,,same
+B550 X EAGLE WIFI6E,F1,1,temperature,2,CPU,,CPU,,same
+B550 X EAGLE WIFI6E,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550 X EAGLE WIFI6E,F1,1,temperature,5,PCH,,PCH,,same
+B550 X EAGLE WIFI6E,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550 X EAGLE WIFI6E,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550 X EAGLE WIFI6E,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 X EAGLE WIFI6E,F1,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B550 X EAGLE WIFI6E,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550 X EAGLE WIFI6E,F1,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+B550 X GAMING,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550 X GAMING,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550 X GAMING,F1,1,voltage,2,+12V,6,+12V,6,same
+B550 X GAMING,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550 X GAMING,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550 X GAMING,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550 X GAMING,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550 X GAMING,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 X GAMING,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 X GAMING,F1,1,temperature,0,System 1,,System #1,,same
+B550 X GAMING,F1,1,temperature,1,System 2,,System #2,,same
+B550 X GAMING,F1,1,temperature,2,CPU,,CPU,,same
+B550 X GAMING,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550 X GAMING,F1,1,temperature,5,PCH,,PCH,,same
+B550 X GAMING,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550 X GAMING,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550 X GAMING,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 X GAMING,F1,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B550 X GAMING,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550 X GAMING,F1,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+B550 X GAMING WIFI7,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550 X GAMING WIFI7,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550 X GAMING WIFI7,F1,1,voltage,2,+12V,6,+12V,6,same
+B550 X GAMING WIFI7,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550 X GAMING WIFI7,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550 X GAMING WIFI7,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550 X GAMING WIFI7,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550 X GAMING WIFI7,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 X GAMING WIFI7,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 X GAMING WIFI7,F1,1,temperature,0,System 1,,System #1,,same
+B550 X GAMING WIFI7,F1,1,temperature,1,System 2,,System #2,,same
+B550 X GAMING WIFI7,F1,1,temperature,2,CPU,,CPU,,same
+B550 X GAMING WIFI7,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550 X GAMING WIFI7,F1,1,temperature,5,PCH,,PCH,,same
+B550 X GAMING WIFI7,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550 X GAMING WIFI7,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550 X GAMING WIFI7,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550 X GAMING WIFI7,F1,1,fan,3,SYS_FAN3,,System Fan #3,,same
+B550 X GAMING WIFI7,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550 X GAMING WIFI7,F1,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+B550M AORUS ELITE AX,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M AORUS ELITE AX,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M AORUS ELITE AX,F7,1,voltage,2,+12V,6,+12V,6,same
+B550M AORUS ELITE AX,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M AORUS ELITE AX,F7,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550M AORUS ELITE AX,F7,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M AORUS ELITE AX,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M AORUS ELITE AX,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M AORUS ELITE AX,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M AORUS ELITE AX,F7,1,temperature,0,System 1,,System #1,,same
+B550M AORUS ELITE AX,F7,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M AORUS ELITE AX,F7,1,temperature,2,CPU,,CPU,,same
+B550M AORUS ELITE AX,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M AORUS ELITE AX,F7,1,temperature,5,PCH,,PCH,,same
+B550M AORUS ELITE AX,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M AORUS ELITE AX,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M AORUS ELITE AX,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M DS3H AC R2,FA1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M DS3H AC R2,FA1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M DS3H AC R2,FA1,1,voltage,2,+12V,6,+12V,6,same
+B550M DS3H AC R2,FA1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M DS3H AC R2,FA1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M DS3H AC R2,FA1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M DS3H AC R2,FA1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M DS3H AC R2,FA1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M DS3H AC R2,FA1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M DS3H AC R2,FA1,1,temperature,0,System 1,,System #1,,same
+B550M DS3H AC R2,FA1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M DS3H AC R2,FA1,1,temperature,2,CPU,,CPU,,same
+B550M DS3H AC R2,FA1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M DS3H AC R2,FA1,1,temperature,5,PCH,,PCH,,same
+B550M DS3H AC R2,FA1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M DS3H AC R2,FA1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M DS3H AC R2,FA1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M DS3H AC R2,FA1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550M DS3H AC R2,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M DS3H AC R2,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M DS3H AC R2,F3,1,voltage,2,+12V,6,+12V,6,same
+B550M DS3H AC R2,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M DS3H AC R2,F3,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550M DS3H AC R2,F3,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M DS3H AC R2,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M DS3H AC R2,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M DS3H AC R2,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M DS3H AC R2,F3,1,temperature,0,System 1,,System #1,,same
+B550M DS3H AC R2,F3,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M DS3H AC R2,F3,1,temperature,2,CPU,,CPU,,same
+B550M DS3H AC R2,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M DS3H AC R2,F3,1,temperature,5,PCH,,PCH,,same
+B550M DS3H AC R2,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M DS3H AC R2,F3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M DS3H AC R2,F3,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M DS3H AC R2,F3,1,fan,4,,,CPU Optional Fan,,not in the BIOS table
+B550M DS3H R2,FA1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M DS3H R2,FA1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M DS3H R2,FA1,1,voltage,2,+12V,6,+12V,6,same
+B550M DS3H R2,FA1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M DS3H R2,FA1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M DS3H R2,FA1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M DS3H R2,FA1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M DS3H R2,FA1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M DS3H R2,FA1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M DS3H R2,FA1,1,temperature,0,System 1,,System #1,,same
+B550M DS3H R2,FA1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M DS3H R2,FA1,1,temperature,2,CPU,,CPU,,same
+B550M DS3H R2,FA1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M DS3H R2,FA1,1,temperature,5,PCH,,PCH,,same
+B550M DS3H R2,FA1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M DS3H R2,FA1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M DS3H R2,FA1,1,fan,2,SYS_FAN2_PUMP,,System Fan #2,,same
+B550M DS3H R2,FA1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550M DS3H R2,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M DS3H R2,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M DS3H R2,F3,1,voltage,2,+12V,6,+12V,6,same
+B550M DS3H R2,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M DS3H R2,F3,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550M DS3H R2,F3,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M DS3H R2,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M DS3H R2,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M DS3H R2,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M DS3H R2,F3,1,temperature,0,System 1,,System #1,,same
+B550M DS3H R2,F3,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M DS3H R2,F3,1,temperature,2,CPU,,CPU,,same
+B550M DS3H R2,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M DS3H R2,F3,1,temperature,5,PCH,,PCH,,same
+B550M DS3H R2,F3,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M DS3H R2,F3,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M DS3H R2,F3,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M DS3H R2,F3,1,fan,4,,,CPU Optional Fan,,not in the BIOS table
+B550M GAMING X,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M GAMING X,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M GAMING X,F1,1,voltage,2,+12V,6,+12V,6,same
+B550M GAMING X,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M GAMING X,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M GAMING X,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M GAMING X,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M GAMING X,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M GAMING X,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M GAMING X,F1,1,temperature,0,System 1,,System #1,,same
+B550M GAMING X,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M GAMING X,F1,1,temperature,2,CPU,,CPU,,same
+B550M GAMING X,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M GAMING X,F1,1,temperature,5,PCH,,PCH,,same
+B550M GAMING X,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M GAMING X,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M GAMING X,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M GAMING X,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550M GAMING X WIFI6,FA1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M GAMING X WIFI6,FA1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M GAMING X WIFI6,FA1,1,voltage,2,+12V,6,+12V,6,same
+B550M GAMING X WIFI6,FA1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M GAMING X WIFI6,FA1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M GAMING X WIFI6,FA1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M GAMING X WIFI6,FA1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M GAMING X WIFI6,FA1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M GAMING X WIFI6,FA1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M GAMING X WIFI6,FA1,1,temperature,0,System 1,,System #1,,same
+B550M GAMING X WIFI6,FA1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M GAMING X WIFI6,FA1,1,temperature,2,CPU,,CPU,,same
+B550M GAMING X WIFI6,FA1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M GAMING X WIFI6,FA1,1,temperature,5,PCH,,PCH,,same
+B550M GAMING X WIFI6,FA1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M GAMING X WIFI6,FA1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M GAMING X WIFI6,FA1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M GAMING X WIFI6,FA1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550M GAMING X WIFI6,F4,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M GAMING X WIFI6,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M GAMING X WIFI6,F4,1,voltage,2,+12V,6,+12V,6,same
+B550M GAMING X WIFI6,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M GAMING X WIFI6,F4,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550M GAMING X WIFI6,F4,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M GAMING X WIFI6,F4,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M GAMING X WIFI6,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M GAMING X WIFI6,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M GAMING X WIFI6,F4,1,temperature,0,System 1,,System #1,,same
+B550M GAMING X WIFI6,F4,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M GAMING X WIFI6,F4,1,temperature,2,CPU,,CPU,,same
+B550M GAMING X WIFI6,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M GAMING X WIFI6,F4,1,temperature,5,PCH,,PCH,,same
+B550M GAMING X WIFI6,F4,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M GAMING X WIFI6,F4,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M GAMING X WIFI6,F4,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M GAMING X WIFI6,F4,1,fan,4,,,CPU Optional Fan,,not in the BIOS table
+B550M H ARGB,FA1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M H ARGB,FA1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M H ARGB,FA1,1,voltage,2,+12V,6,+12V,6,same
+B550M H ARGB,FA1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M H ARGB,FA1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M H ARGB,FA1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M H ARGB,FA1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M H ARGB,FA1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M H ARGB,FA1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M H ARGB,FA1,1,temperature,0,System 1,,System #1,,same
+B550M H ARGB,FA1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M H ARGB,FA1,1,temperature,2,CPU,,CPU,,same
+B550M H ARGB,FA1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M H ARGB,FA1,1,temperature,5,PCH,,PCH,,same
+B550M H ARGB,FA1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M H ARGB,FA1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M H ARGB,FA1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M H ARGB,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M H ARGB,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M H ARGB,F1,1,voltage,2,+12V,6,+12V,6,same
+B550M H ARGB,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M H ARGB,F1,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550M H ARGB,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M H ARGB,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M H ARGB,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M H ARGB,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M H ARGB,F1,1,temperature,0,System 1,,System #1,,same
+B550M H ARGB,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M H ARGB,F1,1,temperature,2,CPU,,CPU,,same
+B550M H ARGB,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M H ARGB,F1,1,temperature,5,PCH,,PCH,,same
+B550M H ARGB,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M H ARGB,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M H ARGB,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
+B550M K,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M K,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M K,F1,1,voltage,2,+12V,6,+12V,6,same
+B550M K,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M K,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M K,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M K,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M K,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M K,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M K,F1,1,temperature,0,System 1,,System #1,,same
+B550M K,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M K,F1,1,temperature,2,CPU,,CPU,,same
+B550M K,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M K,F1,1,temperature,5,PCH,,PCH,,same
+B550M K,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M K,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M K,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M K,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M K,F7,1,voltage,2,+12V,6,+12V,6,same
+B550M K,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M K,F7,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550M K,F7,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M K,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M K,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M K,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M K,F7,1,temperature,0,System 1,,System #1,,same
+B550M K,F7,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M K,F7,1,temperature,2,CPU,,CPU,,same
+B550M K,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M K,F7,1,temperature,5,PCH,,PCH,,same
+B550M K,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M K,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M K,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M K,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M K,FF,1,voltage,2,+12V,6,+12V,6,same
+B550M K,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M K,FF,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+B550M K,FF,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M K,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M K,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M K,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M K,FF,1,temperature,0,System 1,,System #1,,same
+B550M K,FF,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M K,FF,1,temperature,2,CPU,,CPU,,same
+B550M K,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M K,FF,1,temperature,5,PCH,,PCH,,same
+B550M K,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M K,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M K WIFI6E,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M K WIFI6E,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M K WIFI6E,F1,1,voltage,2,+12V,6,+12V,6,same
+B550M K WIFI6E,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M K WIFI6E,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M K WIFI6E,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M K WIFI6E,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M K WIFI6E,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M K WIFI6E,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M K WIFI6E,F1,1,temperature,0,System 1,,System #1,,same
+B550M K WIFI6E,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M K WIFI6E,F1,1,temperature,2,CPU,,CPU,,same
+B550M K WIFI6E,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M K WIFI6E,F1,1,temperature,5,PCH,,PCH,,same
+B550M K WIFI6E,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M K WIFI6E,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M K WIFI6E,FA2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M K WIFI6E,FA2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M K WIFI6E,FA2,1,voltage,2,+12V,6,+12V,6,same
+B550M K WIFI6E,FA2,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M K WIFI6E,FA2,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M K WIFI6E,FA2,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M K WIFI6E,FA2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M K WIFI6E,FA2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M K WIFI6E,FA2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M K WIFI6E,FA2,1,temperature,0,System 1,,System #1,,same
+B550M K WIFI6E,FA2,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M K WIFI6E,FA2,1,temperature,2,CPU,,CPU,,same
+B550M K WIFI6E,FA2,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M K WIFI6E,FA2,1,temperature,5,PCH,,PCH,,same
+B550M K WIFI6E,FA2,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M K WIFI6E,FA2,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M X AORUS ELITE,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M X AORUS ELITE,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M X AORUS ELITE,F1,1,voltage,2,+12V,6,+12V,6,same
+B550M X AORUS ELITE,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M X AORUS ELITE,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M X AORUS ELITE,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M X AORUS ELITE,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M X AORUS ELITE,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M X AORUS ELITE,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M X AORUS ELITE,F1,1,temperature,0,System 1,,System #1,,same
+B550M X AORUS ELITE,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M X AORUS ELITE,F1,1,temperature,2,CPU,,CPU,,same
+B550M X AORUS ELITE,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M X AORUS ELITE,F1,1,temperature,5,PCH,,PCH,,same
+B550M X AORUS ELITE,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M X AORUS ELITE,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M X AORUS ELITE,F1,1,fan,2,SYS_FAN2_PUMP,,System Fan #2 / Pump,,same
+B550M X AORUS ELITE,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+B550M X AORUS ELITE WIFI7,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B550M X AORUS ELITE WIFI7,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B550M X AORUS ELITE WIFI7,F1,1,voltage,2,+12V,6,+12V,6,same
+B550M X AORUS ELITE WIFI7,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B550M X AORUS ELITE WIFI7,F1,1,voltage,4,CPU VCORE SOC,1,Vcore SoC,1,same
+B550M X AORUS ELITE WIFI7,F1,1,voltage,5,CPU VDDP,1,VDDP,1,same
+B550M X AORUS ELITE WIFI7,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B550M X AORUS ELITE WIFI7,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B550M X AORUS ELITE WIFI7,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550M X AORUS ELITE WIFI7,F1,1,temperature,0,System 1,,System #1,,same
+B550M X AORUS ELITE WIFI7,F1,1,temperature,1,VSOC MOS,,VSoC MOS,,same
+B550M X AORUS ELITE WIFI7,F1,1,temperature,2,CPU,,CPU,,same
+B550M X AORUS ELITE WIFI7,F1,1,temperature,4,VRM MOS,,VRM MOS,,same
+B550M X AORUS ELITE WIFI7,F1,1,temperature,5,PCH,,PCH,,same
+B550M X AORUS ELITE WIFI7,F1,1,fan,0,CPU_FAN,,CPU Fan,,same
+B550M X AORUS ELITE WIFI7,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
+B550M X AORUS ELITE WIFI7,F1,1,fan,2,SYS_FAN2_PUMP,,System Fan #2 / Pump,,same
+B550M X AORUS ELITE WIFI7,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,2,+12V,6,+12V,6,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,3,+5V,2.5,+5V,2.5,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X470 AORUS GAMING 5 WIFI-CF,F64,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X470 AORUS GAMING 5 WIFI-CF,F64,1,temperature,0,System 1,,System #1,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,temperature,1,Chipset,,Chipset,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,temperature,2,CPU,,CPU,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,temperature,3,PCIEX16,,PCIe x16,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,temperature,4,VRM MOS,,VRM MOS,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,fan,0,CPU_FAN,,CPU Fan,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X470 AORUS GAMING 5 WIFI-CF,F64,2,temperature,0,PCIEX8,,PCIe x8,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,temperature,1,EC_TEMP,,External,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,temperature,2,System 2,,System #2,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,2,+12V,6,+12V,6,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,3,+5V,2.5,+5V,2.5,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,temperature,0,System 1,,System #1,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,temperature,1,Chipset,,Chipset,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,temperature,2,CPU,,CPU,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,temperature,3,PCIEX16,,PCIe x16,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,temperature,4,VRM MOS,,VRM MOS,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,temperature,5,EC_TEMP1,,External #1,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,fan,0,CPU_FAN,,CPU Fan,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,5,CHIPSET CORE 2.5V,1.649,Chipset Core +2.5V,1.649,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,temperature,0,PCIEX8,,PCIe x8,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,temperature,1,EC_TEMP2,,External #2,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,temperature,2,System 2,,System #2,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,2,+12V,6,+12V,6,same
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,3,+5V,2.5,+5V,2.5,same
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X470 AORUS ULTRA GAMING-CF,F64,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X470 AORUS ULTRA GAMING-CF,F64,1,temperature,0,System 1,,System #1,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,temperature,1,Chipset,,Chipset,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,temperature,2,CPU,,CPU,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,temperature,3,PCIEX16,,PCIe x16,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,temperature,4,VRM MOS,,VRM MOS,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,temperature,5,VSOC MOS,,VSoC MOS,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,fan,0,CPU_FAN,,CPU Fan,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X470 AORUS ULTRA GAMING-CF,F64,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X470 AORUS ULTRA GAMING-CF,F64,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+X470 AORUS ULTRA GAMING-CF,F64,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X470 AORUS ULTRA GAMING-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X470 AORUS ULTRA GAMING-CF,F64,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+X470 AORUS ULTRA GAMING-CF,F64,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X470 AORUS ULTRA GAMING-CF,F64,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X470 AORUS ULTRA GAMING-CF,F64,2,temperature,0,PCIEX8,,PCIe x8,,same
+X470 AORUS ULTRA GAMING-CF,F64,2,temperature,1,EC_TEMP,,External,,same
+X470 AORUS ULTRA GAMING-CF,F64,2,temperature,2,System 2,,System #2,,same
+X470 AORUS ULTRA GAMING-CF,F64,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X470 AORUS ULTRA GAMING-CF,F64,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X470 AORUS ULTRA GAMING-CF,F64,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X570 AORUS ELITE,F39,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570 AORUS ELITE,F39,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570 AORUS ELITE,F39,1,voltage,2,+12V,6,+12V,6,same
+X570 AORUS ELITE,F39,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570 AORUS ELITE,F39,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570 AORUS ELITE,F39,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570 AORUS ELITE,F39,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570 AORUS ELITE,F39,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 AORUS ELITE,F39,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 AORUS ELITE,F39,1,temperature,0,System 1,,System #1,,same
+X570 AORUS ELITE,F39,1,temperature,1,System 2,,System #2,,same
+X570 AORUS ELITE,F39,1,temperature,2,CPU,,CPU,,same
+X570 AORUS ELITE,F39,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570 AORUS ELITE,F39,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570 AORUS ELITE,F39,1,temperature,5,PCH,,PCH,,same
+X570 AORUS ELITE,F39,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570 AORUS ELITE,F39,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570 AORUS ELITE,F39,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570 AORUS ELITE,F39,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+X570 AORUS ELITE,F39,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570 AORUS ELITE WIFI,F39,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570 AORUS ELITE WIFI,F39,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570 AORUS ELITE WIFI,F39,1,voltage,2,+12V,6,+12V,6,same
+X570 AORUS ELITE WIFI,F39,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570 AORUS ELITE WIFI,F39,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570 AORUS ELITE WIFI,F39,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570 AORUS ELITE WIFI,F39,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570 AORUS ELITE WIFI,F39,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 AORUS ELITE WIFI,F39,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 AORUS ELITE WIFI,F39,1,temperature,0,System 1,,System #1,,same
+X570 AORUS ELITE WIFI,F39,1,temperature,1,System 2,,System #2,,same
+X570 AORUS ELITE WIFI,F39,1,temperature,2,CPU,,CPU,,same
+X570 AORUS ELITE WIFI,F39,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570 AORUS ELITE WIFI,F39,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570 AORUS ELITE WIFI,F39,1,temperature,5,PCH,,PCH,,same
+X570 AORUS ELITE WIFI,F39,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570 AORUS ELITE WIFI,F39,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570 AORUS ELITE WIFI,F39,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570 AORUS ELITE WIFI,F39,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+X570 AORUS ELITE WIFI,F39,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570 AORUS PRO WIFI,F38,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570 AORUS PRO WIFI,F38,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570 AORUS PRO WIFI,F38,1,voltage,2,+12V,6,+12V,6,same
+X570 AORUS PRO WIFI,F38,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570 AORUS PRO WIFI,F38,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570 AORUS PRO WIFI,F38,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570 AORUS PRO WIFI,F38,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570 AORUS PRO WIFI,F38,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 AORUS PRO WIFI,F38,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 AORUS PRO WIFI,F38,1,temperature,0,System 1,,System #1,,same
+X570 AORUS PRO WIFI,F38,1,temperature,1,EC_TEMP1,,External #1,,same
+X570 AORUS PRO WIFI,F38,1,temperature,2,CPU,,CPU,,same
+X570 AORUS PRO WIFI,F38,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570 AORUS PRO WIFI,F38,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570 AORUS PRO WIFI,F38,1,temperature,5,PCH,,PCH,,same
+X570 AORUS PRO WIFI,F38,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570 AORUS PRO WIFI,F38,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570 AORUS PRO WIFI,F38,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570 AORUS PRO WIFI,F38,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+X570 AORUS PRO WIFI,F38,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570 AORUS PRO WIFI,F38,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+X570 AORUS PRO WIFI,F38,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X570 AORUS PRO WIFI,F38,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X570 AORUS PRO WIFI,F38,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570 AORUS PRO WIFI,F38,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 AORUS PRO WIFI,F38,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 AORUS PRO WIFI,F38,2,temperature,0,PCIEX8,,PCIe x8,,same
+X570 AORUS PRO WIFI,F38,2,temperature,1,EC_TEMP2,,External #2,,same
+X570 AORUS PRO WIFI,F38,2,temperature,2,System 2,,System #2,,same
+X570 AORUS PRO WIFI,F38,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X570 AORUS PRO WIFI,F38,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X570 AORUS PRO WIFI,F38,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X570 AORUS XTREME,F38,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570 AORUS XTREME,F38,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570 AORUS XTREME,F38,1,voltage,2,+12V,6,+12V,6,same
+X570 AORUS XTREME,F38,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570 AORUS XTREME,F38,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570 AORUS XTREME,F38,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570 AORUS XTREME,F38,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570 AORUS XTREME,F38,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 AORUS XTREME,F38,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 AORUS XTREME,F38,1,temperature,0,System 1,,System #1,,same
+X570 AORUS XTREME,F38,1,temperature,1,EC_TEMP1,,External #1,,same
+X570 AORUS XTREME,F38,1,temperature,2,CPU,,CPU,,same
+X570 AORUS XTREME,F38,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570 AORUS XTREME,F38,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570 AORUS XTREME,F38,1,temperature,5,Chipset,,PCH,,"same, older words"
+X570 AORUS XTREME,F38,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570 AORUS XTREME,F38,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570 AORUS XTREME,F38,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570 AORUS XTREME,F38,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570 AORUS XTREME,F38,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570 AORUS XTREME,F38,2,voltage,1,DDRVtt A/B,1,Voltage #2,1,only numbered
+X570 AORUS XTREME,F38,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X570 AORUS XTREME,F38,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X570 AORUS XTREME,F38,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570 AORUS XTREME,F38,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 AORUS XTREME,F38,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 AORUS XTREME,F38,2,temperature,0,PCIEX8,,PCIe x8,,same
+X570 AORUS XTREME,F38,2,temperature,1,EC_TEMP2,,External #2,,same
+X570 AORUS XTREME,F38,2,temperature,2,System 2,,System #2,,same
+X570 AORUS XTREME,F38,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X570 AORUS XTREME,F38,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X570 AORUS XTREME,F38,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X570 AORUS XTREME,FF,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570 AORUS XTREME,FF,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570 AORUS XTREME,FF,1,voltage,2,+12V,6,+12V,6,same
+X570 AORUS XTREME,FF,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570 AORUS XTREME,FF,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570 AORUS XTREME,FF,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570 AORUS XTREME,FF,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570 AORUS XTREME,FF,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 AORUS XTREME,FF,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 AORUS XTREME,FF,1,temperature,0,System 1,,System #1,,same
+X570 AORUS XTREME,FF,1,temperature,1,EC_TEMP1,,External #1,,same
+X570 AORUS XTREME,FF,1,temperature,2,CPU,,CPU,,same
+X570 AORUS XTREME,FF,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570 AORUS XTREME,FF,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570 AORUS XTREME,FF,1,temperature,5,PCH,,PCH,,same
+X570 AORUS XTREME,FF,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570 AORUS XTREME,FF,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570 AORUS XTREME,FF,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570 AORUS XTREME,FF,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570 AORUS XTREME,FF,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570 AORUS XTREME,FF,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X570 AORUS XTREME,FF,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X570 AORUS XTREME,FF,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570 AORUS XTREME,FF,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 AORUS XTREME,FF,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 AORUS XTREME,FF,2,temperature,0,PCIEX8,,PCIe x8,,same
+X570 AORUS XTREME,FF,2,temperature,1,EC_TEMP2,,External #2,,same
+X570 AORUS XTREME,FF,2,temperature,2,System 2,,System #2,,same
+X570 AORUS XTREME,FF,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X570 AORUS XTREME,FF,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X570 AORUS XTREME,FF,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X570 I AORUS PRO WIFI,F38,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570 I AORUS PRO WIFI,F38,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570 I AORUS PRO WIFI,F38,1,voltage,2,+12V,6,+12V,6,same
+X570 I AORUS PRO WIFI,F38,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570 I AORUS PRO WIFI,F38,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570 I AORUS PRO WIFI,F38,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570 I AORUS PRO WIFI,F38,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570 I AORUS PRO WIFI,F38,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 I AORUS PRO WIFI,F38,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 I AORUS PRO WIFI,F38,1,temperature,0,System 1,,System #1,,same
+X570 I AORUS PRO WIFI,F38,1,temperature,2,CPU,,CPU,,same
+X570 I AORUS PRO WIFI,F38,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570 I AORUS PRO WIFI,F38,1,temperature,5,PCH,,PCH,,same
+X570 I AORUS PRO WIFI,F38,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570 I AORUS PRO WIFI,F38,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570 I AORUS PRO WIFI,F38,1,fan,2,SYS_FAN2,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+X570 UD,F39,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570 UD,F39,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570 UD,F39,1,voltage,2,+12V,6,+12V,6,same
+X570 UD,F39,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570 UD,F39,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570 UD,F39,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570 UD,F39,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570 UD,F39,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570 UD,F39,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570 UD,F39,1,temperature,0,System 1,,System #1,,same
+X570 UD,F39,1,temperature,1,System 2,,System #2,,same
+X570 UD,F39,1,temperature,2,CPU,,CPU,,same
+X570 UD,F39,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570 UD,F39,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570 UD,F39,1,temperature,5,PCH,,PCH,,same
+X570 UD,F39,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570 UD,F39,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570 UD,F39,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570 UD,F39,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+X570 UD,F39,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570S AERO G,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570S AERO G,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570S AERO G,F6,1,voltage,2,+12V,6,+12V,6,same
+X570S AERO G,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570S AERO G,F6,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570S AERO G,F6,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570S AERO G,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570S AERO G,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S AERO G,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S AERO G,F6,1,temperature,0,System 1,,System #1,,same
+X570S AERO G,F6,1,temperature,1,EC_TEMP1,,External #1,,same
+X570S AERO G,F6,1,temperature,2,CPU,,CPU,,same
+X570S AERO G,F6,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570S AERO G,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570S AERO G,F6,1,temperature,5,PCH,,PCH,,same
+X570S AERO G,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570S AERO G,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570S AERO G,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570S AERO G,F6,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570S AERO G,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570S AERO G,F6,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X570S AERO G,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X570S AERO G,F6,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570S AERO G,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S AERO G,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S AERO G,F6,2,temperature,0,PCIEX8,,PCIe x8,,same
+X570S AERO G,F6,2,temperature,1,EC_TEMP2,,External #2,,same
+X570S AERO G,F6,2,temperature,2,System 2,,System #2,,same
+X570S AERO G,F6,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X570S AERO G,F6,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X570S AERO G,F6,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X570S AORUS ELITE,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570S AORUS ELITE,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570S AORUS ELITE,F8,1,voltage,2,+12V,6,+12V,6,same
+X570S AORUS ELITE,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570S AORUS ELITE,F8,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570S AORUS ELITE,F8,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570S AORUS ELITE,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570S AORUS ELITE,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S AORUS ELITE,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S AORUS ELITE,F8,1,temperature,0,System 1,,System #1,,same
+X570S AORUS ELITE,F8,1,temperature,1,System 2,,System #2,,same
+X570S AORUS ELITE,F8,1,temperature,2,CPU,,CPU,,same
+X570S AORUS ELITE,F8,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570S AORUS ELITE,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570S AORUS ELITE,F8,1,temperature,5,PCH,,PCH,,same
+X570S AORUS ELITE,F8,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570S AORUS ELITE,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570S AORUS ELITE,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570S AORUS ELITE,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570S AORUS ELITE,F8,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570S AORUS ELITE,F8,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+X570S AORUS ELITE AX,F8,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570S AORUS ELITE AX,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570S AORUS ELITE AX,F8,1,voltage,2,+12V,6,+12V,6,same
+X570S AORUS ELITE AX,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570S AORUS ELITE AX,F8,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570S AORUS ELITE AX,F8,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570S AORUS ELITE AX,F8,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570S AORUS ELITE AX,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S AORUS ELITE AX,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S AORUS ELITE AX,F8,1,temperature,0,System 1,,System #1,,same
+X570S AORUS ELITE AX,F8,1,temperature,1,System 2,,System #2,,same
+X570S AORUS ELITE AX,F8,1,temperature,2,CPU,,CPU,,same
+X570S AORUS ELITE AX,F8,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570S AORUS ELITE AX,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570S AORUS ELITE AX,F8,1,temperature,5,PCH,,PCH,,same
+X570S AORUS ELITE AX,F8,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570S AORUS ELITE AX,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570S AORUS ELITE AX,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570S AORUS ELITE AX,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570S AORUS ELITE AX,F8,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570S AORUS ELITE AX,F8,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+X570S AORUS MASTER,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570S AORUS MASTER,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570S AORUS MASTER,F7,1,voltage,2,+12V,6,+12V,6,same
+X570S AORUS MASTER,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570S AORUS MASTER,F7,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570S AORUS MASTER,F7,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570S AORUS MASTER,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570S AORUS MASTER,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S AORUS MASTER,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S AORUS MASTER,F7,1,temperature,0,System 1,,System #1,,same
+X570S AORUS MASTER,F7,1,temperature,1,EC_TEMP1,,External #1,,same
+X570S AORUS MASTER,F7,1,temperature,2,CPU,,CPU,,same
+X570S AORUS MASTER,F7,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570S AORUS MASTER,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570S AORUS MASTER,F7,1,temperature,5,PCH,,PCH,,same
+X570S AORUS MASTER,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570S AORUS MASTER,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570S AORUS MASTER,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570S AORUS MASTER,F7,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570S AORUS MASTER,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570S AORUS MASTER,F7,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X570S AORUS MASTER,F7,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X570S AORUS MASTER,F7,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570S AORUS MASTER,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S AORUS MASTER,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S AORUS MASTER,F7,2,temperature,0,PCIEX8,,PCIe x8,,same
+X570S AORUS MASTER,F7,2,temperature,1,EC_TEMP2,,External #2,,same
+X570S AORUS MASTER,F7,2,temperature,2,System 2,,System #2,,same
+X570S AORUS MASTER,F7,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X570S AORUS MASTER,F7,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X570S AORUS MASTER,F7,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X570S AORUS MASTER,F7,2,fan,3,SYS_FAN7_PUMP,,,,"third chip, LHM doesn't read it"
+X570S AORUS MASTER,F7,2,fan,4,SYS_FAN8_PUMP,,,,"third chip, LHM doesn't read it"
+X570S AORUS PRO AX,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570S AORUS PRO AX,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570S AORUS PRO AX,F7,1,voltage,2,+12V,6,+12V,6,same
+X570S AORUS PRO AX,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570S AORUS PRO AX,F7,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570S AORUS PRO AX,F7,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570S AORUS PRO AX,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570S AORUS PRO AX,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S AORUS PRO AX,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S AORUS PRO AX,F7,1,temperature,0,System 1,,System #1,,same
+X570S AORUS PRO AX,F7,1,temperature,1,EC_TEMP1,,External #1,,same
+X570S AORUS PRO AX,F7,1,temperature,2,CPU,,CPU,,same
+X570S AORUS PRO AX,F7,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570S AORUS PRO AX,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570S AORUS PRO AX,F7,1,temperature,5,PCH,,PCH,,same
+X570S AORUS PRO AX,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570S AORUS PRO AX,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570S AORUS PRO AX,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570S AORUS PRO AX,F7,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570S AORUS PRO AX,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570S AORUS PRO AX,F7,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
+X570S AORUS PRO AX,F7,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X570S AORUS PRO AX,F7,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570S AORUS PRO AX,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S AORUS PRO AX,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S AORUS PRO AX,F7,2,temperature,0,PCIEX8,,PCIe x8,,same
+X570S AORUS PRO AX,F7,2,temperature,1,EC_TEMP2,,External #2,,same
+X570S AORUS PRO AX,F7,2,temperature,2,System 2,,System #2,,same
+X570S AORUS PRO AX,F7,2,fan,0,SYS_FAN5_PUMP,,System Fan #5 / Pump,,same
+X570S AORUS PRO AX,F7,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+X570S AORUS PRO AX,F7,2,fan,2,SYS_FAN4,,System Fan #4,,same
+X570S GAMING X,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570S GAMING X,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570S GAMING X,F7,1,voltage,2,+12V,6,+12V,6,same
+X570S GAMING X,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570S GAMING X,F7,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570S GAMING X,F7,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570S GAMING X,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570S GAMING X,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S GAMING X,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S GAMING X,F7,1,temperature,0,System 1,,System #1,,same
+X570S GAMING X,F7,1,temperature,1,System 2,,System #2,,same
+X570S GAMING X,F7,1,temperature,2,CPU,,CPU,,same
+X570S GAMING X,F7,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570S GAMING X,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570S GAMING X,F7,1,temperature,5,PCH,,PCH,,same
+X570S GAMING X,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570S GAMING X,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570S GAMING X,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570S GAMING X,F7,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570S GAMING X,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570S GAMING X,F7,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same
+X570S I AORUS PRO AX,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570S I AORUS PRO AX,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570S I AORUS PRO AX,F6,1,voltage,2,+12V,6,+12V,6,same
+X570S I AORUS PRO AX,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570S I AORUS PRO AX,F6,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570S I AORUS PRO AX,F6,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570S I AORUS PRO AX,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570S I AORUS PRO AX,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S I AORUS PRO AX,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S I AORUS PRO AX,F6,1,temperature,0,System 1,,System #1,,same
+X570S I AORUS PRO AX,F6,1,temperature,2,CPU,,CPU,,same
+X570S I AORUS PRO AX,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570S I AORUS PRO AX,F6,1,temperature,5,PCH,,PCH,,same
+X570S I AORUS PRO AX,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570S I AORUS PRO AX,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570S I AORUS PRO AX,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570S UD,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X570S UD,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X570S UD,F7,1,voltage,2,+12V,6,+12V,6,same
+X570S UD,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+X570S UD,F7,1,voltage,4,VCORE SOC,1,Vcore SoC,1,same
+X570S UD,F7,1,voltage,5,CPU VDDP,1,VDDP,1,same
+X570S UD,F7,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X570S UD,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X570S UD,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X570S UD,F7,1,temperature,0,System 1,,System #1,,same
+X570S UD,F7,1,temperature,1,System 2,,System #2,,same
+X570S UD,F7,1,temperature,2,CPU,,CPU,,same
+X570S UD,F7,1,temperature,3,PCIEX16,,PCIe x16,,same
+X570S UD,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+X570S UD,F7,1,temperature,5,PCH,,PCH,,same
+X570S UD,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+X570S UD,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+X570S UD,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+X570S UD,F7,1,fan,3,SYS_FAN3,,System Fan #3,,same
+X570S UD,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+X570S UD,F7,1,fan,5,SYS_FAN4_PUMP,,System Fan #4 / Pump,,same

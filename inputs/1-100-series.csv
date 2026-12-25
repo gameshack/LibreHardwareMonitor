@@ -1,0 +1,1481 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+B150-HD3 DDR3-CF,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150-HD3 DDR3-CF,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150-HD3 DDR3-CF,F3,1,voltage,2,+12V,6,+12V,6,same
+B150-HD3 DDR3-CF,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150-HD3 DDR3-CF,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150-HD3 DDR3-CF,F3,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150-HD3 DDR3-CF,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150-HD3 DDR3-CF,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150-HD3 DDR3-CF,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150-HD3 DDR3-CF,F3,1,temperature,0,System,,System,,same
+B150-HD3 DDR3-CF,F3,1,temperature,2,CPU,,CPU,,same
+B150-HD3 DDR3-CF,F3,1,fan,0,CPU Fan,,CPU Fan,,same
+B150-HD3 DDR3-CF,F3,1,fan,1,1st System Fan,,System Fan #1,,same
+B150-HD3 DDR3-CF,F3,1,fan,2,2nd System Fan,,System Fan #2,,same
+B150-HD3-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150-HD3-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150-HD3-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+B150-HD3-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150-HD3-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150-HD3-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150-HD3-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150-HD3-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150-HD3-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150-HD3-CF,F22,1,temperature,0,System,,System,,same
+B150-HD3-CF,F22,1,temperature,2,CPU,,CPU,,same
+B150-HD3-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+B150-HD3-CF,F22,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150-HD3-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+B150-HD3P-CF,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150-HD3P-CF,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150-HD3P-CF,F23,1,voltage,2,+12V,6,+12V,6,same
+B150-HD3P-CF,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150-HD3P-CF,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150-HD3P-CF,F23,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150-HD3P-CF,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150-HD3P-CF,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150-HD3P-CF,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150-HD3P-CF,F23,1,temperature,0,System,,System,,same
+B150-HD3P-CF,F23,1,temperature,2,CPU,,CPU,,same
+B150-HD3P-CF,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+B150-HD3P-CF,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150-HD3P-CF,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+B150M-D2V DDR3-CF,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-D2V DDR3-CF,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-D2V DDR3-CF,F6,1,voltage,2,+12V,6,+12V,6,same
+B150M-D2V DDR3-CF,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-D2V DDR3-CF,F6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-D2V DDR3-CF,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150M-D2V DDR3-CF,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-D2V DDR3-CF,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-D2V DDR3-CF,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-D2V DDR3-CF,F6,1,temperature,0,System,,System,,same
+B150M-D2V DDR3-CF,F6,1,temperature,2,CPU,,CPU,,same
+B150M-D2V DDR3-CF,F6,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-D2V DDR3-CF,F6,1,fan,1,1st System Fan,,System Fan #1,,same
+B150M-D2V-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-D2V-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-D2V-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+B150M-D2V-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-D2V-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-D2V-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150M-D2V-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-D2V-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-D2V-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-D2V-CF,F21,1,temperature,0,System,,System,,same
+B150M-D2V-CF,F21,1,temperature,2,CPU,,CPU,,same
+B150M-D2V-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-D2V-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150M-D2VX-SI-CF,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-D2VX-SI-CF,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-D2VX-SI-CF,F20,1,voltage,2,+12V,6,+12V,6,same
+B150M-D2VX-SI-CF,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-D2VX-SI-CF,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-D2VX-SI-CF,F20,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150M-D2VX-SI-CF,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-D2VX-SI-CF,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-D2VX-SI-CF,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-D2VX-SI-CF,F20,1,temperature,0,System,,System,,same
+B150M-D2VX-SI-CF,F20,1,temperature,2,CPU,,CPU,,same
+B150M-D2VX-SI-CF,F20,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-D2VX-SI-CF,F20,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150M-D3H DDR3-CF,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-D3H DDR3-CF,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-D3H DDR3-CF,F6,1,voltage,2,+12V,6,+12V,6,same
+B150M-D3H DDR3-CF,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-D3H DDR3-CF,F6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-D3H DDR3-CF,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150M-D3H DDR3-CF,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-D3H DDR3-CF,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-D3H DDR3-CF,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-D3H DDR3-CF,F6,1,temperature,0,System,,System,,same
+B150M-D3H DDR3-CF,F6,1,temperature,2,CPU,,CPU,,same
+B150M-D3H DDR3-CF,F6,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-D3H DDR3-CF,F6,1,fan,1,1st System Fan,,System Fan #1,,same
+B150M-D3H DDR3-CF,F6,1,fan,2,2nd System Fan,,System Fan #2,,same
+B150M-D3H DDR3-CF,F6,1,fan,4,3rd System Fan,,System Fan #3,,same
+B150M-D3H-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-D3H-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-D3H-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+B150M-D3H-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-D3H-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-D3H-CF,F24,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150M-D3H-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-D3H-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-D3H-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-D3H-CF,F24,1,temperature,0,System,,System,,same
+B150M-D3H-CF,F24,1,temperature,2,CPU,,CPU,,same
+B150M-D3H-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-D3H-CF,F24,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150M-D3H-CF,F24,1,fan,2,System 2 Fan,,System Fan #2,,same
+B150M-D3H-CF,F24,1,fan,4,System 3 Fan,,System Fan #3,,same
+B150M-D3V DDR3-CF,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-D3V DDR3-CF,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-D3V DDR3-CF,F5,1,voltage,2,+12V,6,+12V,6,same
+B150M-D3V DDR3-CF,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-D3V DDR3-CF,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-D3V DDR3-CF,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150M-D3V DDR3-CF,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-D3V DDR3-CF,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-D3V DDR3-CF,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-D3V DDR3-CF,F5,1,temperature,0,System,,System,,same
+B150M-D3V DDR3-CF,F5,1,temperature,2,CPU,,CPU,,same
+B150M-D3V DDR3-CF,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-D3V DDR3-CF,F5,1,fan,1,1st System Fan,,System Fan #1,,same
+B150M-D3V-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-D3V-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-D3V-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+B150M-D3V-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-D3V-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-D3V-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150M-D3V-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-D3V-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-D3V-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-D3V-CF,F21,1,temperature,0,System,,System,,same
+B150M-D3V-CF,F21,1,temperature,2,CPU,,CPU,,same
+B150M-D3V-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-D3V-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150M-DS3H DDR3-CF,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-DS3H DDR3-CF,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-DS3H DDR3-CF,F20,1,voltage,2,+12V,6,+12V,6,same
+B150M-DS3H DDR3-CF,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-DS3H DDR3-CF,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-DS3H DDR3-CF,F20,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150M-DS3H DDR3-CF,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-DS3H DDR3-CF,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-DS3H DDR3-CF,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-DS3H DDR3-CF,F20,1,temperature,0,System,,System,,same
+B150M-DS3H DDR3-CF,F20,1,temperature,2,CPU,,CPU,,same
+B150M-DS3H DDR3-CF,F20,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-DS3H DDR3-CF,F20,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150M-DS3H-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-DS3H-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-DS3H-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+B150M-DS3H-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-DS3H-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-DS3H-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150M-DS3H-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-DS3H-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-DS3H-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-DS3H-CF,F21,1,temperature,0,System,,System,,same
+B150M-DS3H-CF,F21,1,temperature,2,CPU,,CPU,,same
+B150M-DS3H-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-DS3H-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150M-DS3P-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-DS3P-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-DS3P-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+B150M-DS3P-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-DS3P-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-DS3P-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150M-DS3P-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-DS3P-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-DS3P-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-DS3P-CF,F21,1,temperature,0,System,,System,,same
+B150M-DS3P-CF,F21,1,temperature,2,CPU,,CPU,,same
+B150M-DS3P-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-DS3P-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150M-Gaming 3-CF,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-Gaming 3-CF,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-Gaming 3-CF,F1,1,voltage,2,+12V,6,+12V,6,same
+B150M-Gaming 3-CF,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-Gaming 3-CF,F1,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-Gaming 3-CF,F1,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150M-Gaming 3-CF,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-Gaming 3-CF,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-Gaming 3-CF,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-Gaming 3-CF,F1,1,temperature,0,System,,System,,same
+B150M-Gaming 3-CF,F1,1,temperature,2,CPU,,CPU,,same
+B150M-Gaming 3-CF,F1,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-Gaming 3-CF,F1,1,fan,1,1st System Fan,,System Fan #1,,same
+B150M-Gaming 3-CF,F1,1,fan,2,2nd System Fan,,System Fan #2,,same
+B150M-Gaming 3-CF,F1,1,fan,4,3rd System Fan,,System Fan #3,,same
+B150M-Gaming-CF,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-Gaming-CF,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-Gaming-CF,F1,1,voltage,2,+12V,6,+12V,6,same
+B150M-Gaming-CF,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-Gaming-CF,F1,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-Gaming-CF,F1,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150M-Gaming-CF,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-Gaming-CF,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-Gaming-CF,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-Gaming-CF,F1,1,temperature,0,System,,System,,same
+B150M-Gaming-CF,F1,1,temperature,2,CPU,,CPU,,same
+B150M-Gaming-CF,F1,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-Gaming-CF,F1,1,fan,1,1st System Fan,,System Fan #1,,same
+B150M-HD3 DDR3-CF,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-HD3 DDR3-CF,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-HD3 DDR3-CF,F5,1,voltage,2,+12V,6,+12V,6,same
+B150M-HD3 DDR3-CF,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-HD3 DDR3-CF,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-HD3 DDR3-CF,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150M-HD3 DDR3-CF,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-HD3 DDR3-CF,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-HD3 DDR3-CF,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-HD3 DDR3-CF,F5,1,temperature,0,System,,System,,same
+B150M-HD3 DDR3-CF,F5,1,temperature,2,CPU,,CPU,,same
+B150M-HD3 DDR3-CF,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-HD3 DDR3-CF,F5,1,fan,1,System Fan,,System Fan,,same
+B150M-HD3-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150M-HD3-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150M-HD3-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+B150M-HD3-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150M-HD3-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150M-HD3-CF,F21,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150M-HD3-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150M-HD3-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150M-HD3-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150M-HD3-CF,F21,1,temperature,0,System,,System,,same
+B150M-HD3-CF,F21,1,temperature,2,CPU,,CPU,,same
+B150M-HD3-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+B150M-HD3-CF,F21,1,fan,1,System Fan,,System Fan,,same
+B150N Phoenix-CF,F2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150N Phoenix-CF,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150N Phoenix-CF,F2,1,voltage,2,+12V,6,+12V,6,same
+B150N Phoenix-CF,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150N Phoenix-CF,F2,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150N Phoenix-CF,F2,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150N Phoenix-CF,F2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150N Phoenix-CF,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150N Phoenix-CF,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150N Phoenix-CF,F2,1,temperature,0,System,,System,,same
+B150N Phoenix-CF,F2,1,temperature,2,CPU,,CPU,,same
+B150N Phoenix-CF,F2,1,fan,0,CPU Fan,,CPU Fan,,same
+B150N Phoenix-CF,F2,1,fan,1,1st System Fan,,System Fan #1,,same
+B150N Phoenix-CF,F2,1,fan,2,2nd System Fan,,System Fan #2,,same
+B150N Phoenix-WIFI-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150N Phoenix-WIFI-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150N Phoenix-WIFI-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+B150N Phoenix-WIFI-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150N Phoenix-WIFI-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150N Phoenix-WIFI-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+B150N Phoenix-WIFI-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150N Phoenix-WIFI-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150N Phoenix-WIFI-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150N Phoenix-WIFI-CF,F21,1,temperature,0,System,,System,,same
+B150N Phoenix-WIFI-CF,F21,1,temperature,2,CPU,,CPU,,same
+B150N Phoenix-WIFI-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+B150N Phoenix-WIFI-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150N Phoenix-WIFI-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+B150N-GSM-CF,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+B150N-GSM-CF,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+B150N-GSM-CF,F23,1,voltage,2,+12V,6,+12V,6,same
+B150N-GSM-CF,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+B150N-GSM-CF,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+B150N-GSM-CF,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+B150N-GSM-CF,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+B150N-GSM-CF,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+B150N-GSM-CF,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+B150N-GSM-CF,F23,1,temperature,0,System,,System,,same
+B150N-GSM-CF,F23,1,temperature,2,CPU,,CPU,,same
+B150N-GSM-CF,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+B150N-GSM-CF,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+B150N-GSM-CF,F23,1,fan,2,System 2 Fan,,System Fan #2,,same
+G1.SNIPER B7-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+G1.SNIPER B7-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+G1.SNIPER B7-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+G1.SNIPER B7-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+G1.SNIPER B7-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+G1.SNIPER B7-CF,F21,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+G1.SNIPER B7-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+G1.SNIPER B7-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+G1.SNIPER B7-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+G1.SNIPER B7-CF,F21,1,temperature,0,System,,System,,same
+G1.SNIPER B7-CF,F21,1,temperature,2,CPU,,CPU,,same
+G1.SNIPER B7-CF,F21,1,fan,1,CPU Fan,,CPU Fan,,same
+G1.SNIPER B7-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+G1.SNIPER B7-CF,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+G1.SNIPER B7-CF,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+G1.SNIPER M7-CF,F4,1,voltage,0,CPU Vcore,1,Vcore,1,same
+G1.SNIPER M7-CF,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+G1.SNIPER M7-CF,F4,1,voltage,2,+12V,6,+12V,6,same
+G1.SNIPER M7-CF,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+G1.SNIPER M7-CF,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+G1.SNIPER M7-CF,F4,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+G1.SNIPER M7-CF,F4,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+G1.SNIPER M7-CF,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+G1.SNIPER M7-CF,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+G1.SNIPER M7-CF,F4,1,temperature,0,System,,System,,same
+G1.SNIPER M7-CF,F4,1,temperature,2,CPU,,CPU,,same
+G1.SNIPER M7-CF,F4,1,fan,1,CPU Fan,,CPU Fan,,same
+G1.SNIPER M7-CF,F4,1,fan,2,2nd System Fan,,System Fan #2,,same
+G1.SNIPER M7-CF,F4,1,fan,3,1st System Fan,,System Fan #1,,same
+G1.SNIPER M7-CF,F4,1,fan,4,3rd System Fan,,System Fan #3,,same
+G1.Sniper Z170-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+G1.Sniper Z170-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+G1.Sniper Z170-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+G1.Sniper Z170-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+G1.Sniper Z170-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+G1.Sniper Z170-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+G1.Sniper Z170-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+G1.Sniper Z170-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+G1.Sniper Z170-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+G1.Sniper Z170-CF,F21,1,temperature,0,System,,System,,same
+G1.Sniper Z170-CF,F21,1,temperature,2,CPU,,CPU,,same
+G1.Sniper Z170-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+G1.Sniper Z170-CF,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+G1.Sniper Z170-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+G1.Sniper Z170-CF,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+G1.Sniper Z170-CF,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+GA-H110M-DS2-CF,FA,1,voltage,0,CPU Vcore,1,Vcore,1,same
+GA-H110M-DS2-CF,FA,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+GA-H110M-DS2-CF,FA,1,voltage,2,+12V,6,+12V,6,same
+GA-H110M-DS2-CF,FA,1,voltage,3,+5V,2.5,+5V,2.5,same
+GA-H110M-DS2-CF,FA,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+GA-H110M-DS2-CF,FA,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+GA-H110M-DS2-CF,FA,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+GA-H110M-DS2-CF,FA,1,voltage,7,,,+3V Standby,2,supply inside the chip
+GA-H110M-DS2-CF,FA,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+GA-H110M-DS2-CF,FA,1,temperature,0,System,,System,,same
+GA-H110M-DS2-CF,FA,1,temperature,2,CPU,,CPU,,same
+GA-H110M-DS2-CF,FA,1,fan,0,CPU Fan,,CPU Fan,,same
+GA-H110M-DS2-CF,FA,1,fan,1,System Fan,,System Fan,,same
+GA-H110M-H-CF,FA,1,voltage,0,CPU Vcore,1,Vcore,1,same
+GA-H110M-H-CF,FA,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+GA-H110M-H-CF,FA,1,voltage,2,+12V,6,+12V,6,same
+GA-H110M-H-CF,FA,1,voltage,3,+5V,2.5,+5V,2.5,same
+GA-H110M-H-CF,FA,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+GA-H110M-H-CF,FA,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+GA-H110M-H-CF,FA,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+GA-H110M-H-CF,FA,1,voltage,7,,,+3V Standby,2,supply inside the chip
+GA-H110M-H-CF,FA,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+GA-H110M-H-CF,FA,1,temperature,0,System,,System,,same
+GA-H110M-H-CF,FA,1,temperature,2,CPU,,CPU,,same
+GA-H110M-H-CF,FA,1,fan,0,CPU Fan,,CPU Fan,,same
+GA-H110M-H-CF,FA,1,fan,1,System Fan,,System Fan,,same
+H110-D3-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110-D3-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110-D3-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110-D3-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110-D3-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110-D3-CF,F24,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H110-D3-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110-D3-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110-D3-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110-D3-CF,F24,1,temperature,0,System,,System,,same
+H110-D3-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110-D3-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110-D3-CF,F24,1,fan,1,System 1 Fan,,System Fan #1,,same
+H110-D3-CF,F24,1,fan,2,System 2 Fan,,System Fan #2,,same
+H110-D3A-CF,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110-D3A-CF,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110-D3A-CF,F25,1,voltage,2,+12V,6,+12V,6,same
+H110-D3A-CF,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110-D3A-CF,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110-D3A-CF,F25,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H110-D3A-CF,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110-D3A-CF,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110-D3A-CF,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110-D3A-CF,F25,1,temperature,0,System,,System,,same
+H110-D3A-CF,F25,1,temperature,2,CPU,,CPU,,same
+H110-D3A-CF,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H110-D3A-CF,F25,1,fan,1,System 1 Fan,,System Fan #1,,same
+H110-D3A-CF,F25,1,fan,2,System 2 Fan,,System Fan #2,,same
+H110M-A-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-A-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-A-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-A-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-A-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-A-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-A-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-A-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-A-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-A-CF,F24,1,temperature,0,System,,System,,same
+H110M-A-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-A-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-A-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110M-D3H R2-CF,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-D3H R2-CF,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-D3H R2-CF,F23,1,voltage,2,+12V,6,+12V,6,same
+H110M-D3H R2-CF,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-D3H R2-CF,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-D3H R2-CF,F23,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H110M-D3H R2-CF,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-D3H R2-CF,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-D3H R2-CF,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-D3H R2-CF,F23,1,temperature,0,System,,System,,same
+H110M-D3H R2-CF,F23,1,temperature,2,CPU,,CPU,,same
+H110M-D3H R2-CF,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-D3H R2-CF,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+H110M-D3H-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-D3H-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-D3H-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+H110M-D3H-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-D3H-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-D3H-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H110M-D3H-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-D3H-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-D3H-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-D3H-CF,F21,1,temperature,0,System,,System,,same
+H110M-D3H-CF,F21,1,temperature,2,CPU,,CPU,,same
+H110M-D3H-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-D3H-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+H110M-DS2 DDR3-CF,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-DS2 DDR3-CF,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-DS2 DDR3-CF,F5,1,voltage,2,+12V,6,+12V,6,same
+H110M-DS2 DDR3-CF,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-DS2 DDR3-CF,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-DS2 DDR3-CF,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-DS2 DDR3-CF,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-DS2 DDR3-CF,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-DS2 DDR3-CF,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-DS2 DDR3-CF,F5,1,temperature,0,System,,System,,same
+H110M-DS2 DDR3-CF,F5,1,temperature,2,CPU,,CPU,,same
+H110M-DS2 DDR3-CF,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-DS2 DDR3-CF,F5,1,fan,1,System Fan,,System Fan,,same
+H110M-DS2-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-DS2-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-DS2-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-DS2-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-DS2-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-DS2-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-DS2-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-DS2-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-DS2-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-DS2-CF,F24,1,temperature,0,System,,System,,same
+H110M-DS2-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-DS2-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-DS2-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110M-DS2-CF,F1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-DS2-CF,F1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-DS2-CF,F1,1,voltage,2,+12V,6,+12V,6,same
+H110M-DS2-CF,F1,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-DS2-CF,F1,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-DS2-CF,F1,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-DS2-CF,F1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-DS2-CF,F1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-DS2-CF,F1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-DS2-CF,F1,1,temperature,0,System,,System,,same
+H110M-DS2-CF,F1,1,temperature,2,CPU,,CPU,,same
+H110M-DS2-CF,F1,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-DS2-CF,F1,1,fan,1,System Fan,,System Fan,,same
+H110M-DS2V DDR3-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-DS2V DDR3-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-DS2V DDR3-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+H110M-DS2V DDR3-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-DS2V DDR3-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-DS2V DDR3-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H110M-DS2V DDR3-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-DS2V DDR3-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-DS2V DDR3-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-DS2V DDR3-CF,F21,1,temperature,0,System,,System,,same
+H110M-DS2V DDR3-CF,F21,1,temperature,2,CPU,,CPU,,same
+H110M-DS2V DDR3-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-DS2V DDR3-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+H110M-DS2V DDR3-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+H110M-DS2V-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-DS2V-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-DS2V-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-DS2V-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-DS2V-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-DS2V-CF,F24,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H110M-DS2V-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-DS2V-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-DS2V-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-DS2V-CF,F24,1,temperature,0,System,,System,,same
+H110M-DS2V-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-DS2V-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-DS2V-CF,F24,1,fan,1,System 1 Fan,,System Fan #1,,same
+H110M-DS2V-CF,F24,1,fan,2,System 2 Fan,,System Fan #2,,same
+H110M-Gaming3-CF,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-Gaming3-CF,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-Gaming3-CF,F25,1,voltage,2,+12V,6,+12V,6,same
+H110M-Gaming3-CF,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-Gaming3-CF,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-Gaming3-CF,F25,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H110M-Gaming3-CF,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-Gaming3-CF,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-Gaming3-CF,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-Gaming3-CF,F25,1,temperature,0,System,,System,,same
+H110M-Gaming3-CF,F25,1,temperature,2,CPU,,CPU,,same
+H110M-Gaming3-CF,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-Gaming3-CF,F25,1,fan,1,System 1 Fan,,System Fan #1,,same
+H110M-H DDR3-CF,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-H DDR3-CF,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-H DDR3-CF,F20,1,voltage,2,+12V,6,+12V,6,same
+H110M-H DDR3-CF,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-H DDR3-CF,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-H DDR3-CF,F20,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-H DDR3-CF,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-H DDR3-CF,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-H DDR3-CF,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-H DDR3-CF,F20,1,temperature,0,System,,System,,same
+H110M-H DDR3-CF,F20,1,temperature,2,CPU,,CPU,,same
+H110M-H DDR3-CF,F20,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-H DDR3-CF,F20,1,fan,1,System Fan,,System Fan,,same
+H110M-H-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-H-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-H-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-H-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-H-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-H-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-H-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-H-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-H-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-H-CF,F24,1,temperature,0,System,,System,,same
+H110M-H-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-H-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-H-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110M-HD2-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-HD2-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-HD2-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-HD2-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-HD2-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-HD2-CF,F24,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H110M-HD2-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-HD2-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-HD2-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-HD2-CF,F24,1,temperature,0,System,,System,,same
+H110M-HD2-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-HD2-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-HD2-CF,F24,1,fan,1,System 1 Fan,,System Fan #1,,same
+H110M-HD3 DDR3-CF,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-HD3 DDR3-CF,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-HD3 DDR3-CF,F5,1,voltage,2,+12V,6,+12V,6,same
+H110M-HD3 DDR3-CF,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-HD3 DDR3-CF,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-HD3 DDR3-CF,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-HD3 DDR3-CF,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-HD3 DDR3-CF,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-HD3 DDR3-CF,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-HD3 DDR3-CF,F5,1,temperature,0,System,,System,,same
+H110M-HD3 DDR3-CF,F5,1,temperature,2,CPU,,CPU,,same
+H110M-HD3 DDR3-CF,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-HD3 DDR3-CF,F5,1,fan,1,1st System Fan,,System Fan #1,,same
+H110M-M2-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-M2-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-M2-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-M2-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-M2-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-M2-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-M2-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-M2-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-M2-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-M2-CF,F24,1,temperature,0,System,,System,,same
+H110M-M2-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-M2-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-M2-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110M-M2-CF,FA1,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-M2-CF,FA1,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-M2-CF,FA1,1,voltage,2,+12V,6,+12V,6,same
+H110M-M2-CF,FA1,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-M2-CF,FA1,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-M2-CF,FA1,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-M2-CF,FA1,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-M2-CF,FA1,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-M2-CF,FA1,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-M2-CF,FA1,1,temperature,0,System,,System,,same
+H110M-M2-CF,FA1,1,temperature,2,CPU,,CPU,,same
+H110M-M2-CF,FA1,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-M2-CF,FA1,1,fan,1,System Fan,,System Fan,,same
+H110M-S2 DDR3-CF,F4,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2 DDR3-CF,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2 DDR3-CF,F4,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2 DDR3-CF,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2 DDR3-CF,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2 DDR3-CF,F4,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2 DDR3-CF,F4,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2 DDR3-CF,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2 DDR3-CF,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2 DDR3-CF,F4,1,temperature,0,System,,System,,same
+H110M-S2 DDR3-CF,F4,1,temperature,2,CPU,,CPU,,same
+H110M-S2 DDR3-CF,F4,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2 DDR3-CF,F4,1,fan,1,1st System Fan,,System Fan #1,,same
+H110M-S2-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2-CF,F24,1,temperature,0,System,,System,,same
+H110M-S2-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-S2-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110M-S2H DDR3-CF,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2H DDR3-CF,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2H DDR3-CF,F20,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2H DDR3-CF,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2H DDR3-CF,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2H DDR3-CF,F20,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2H DDR3-CF,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2H DDR3-CF,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2H DDR3-CF,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2H DDR3-CF,F20,1,temperature,0,System,,System,,same
+H110M-S2H DDR3-CF,F20,1,temperature,2,CPU,,CPU,,same
+H110M-S2H DDR3-CF,F20,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2H DDR3-CF,F20,1,fan,1,System Fan,,System Fan,,same
+H110M-S2H-CF,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2H-CF,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2H-CF,F25,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2H-CF,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2H-CF,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2H-CF,F25,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2H-CF,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2H-CF,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2H-CF,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2H-CF,F25,1,temperature,0,System,,System,,same
+H110M-S2H-CF,F25,1,temperature,2,CPU,,CPU,,same
+H110M-S2H-CF,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2H-CF,F25,1,fan,1,System Fan,,System Fan,,same
+H110M-S2HP-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2HP-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2HP-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2HP-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2HP-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2HP-CF,F21,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2HP-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2HP-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2HP-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2HP-CF,F21,1,temperature,0,System,,System,,same
+H110M-S2HP-CF,F21,1,temperature,2,CPU,,CPU,,same
+H110M-S2HP-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2HP-CF,F21,1,fan,1,System Fan,,System Fan,,same
+H110M-S2PH,FA2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2PH,FA2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2PH,FA2,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2PH,FA2,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2PH,FA2,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2PH,FA2,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2PH,FA2,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2PH,FA2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2PH,FA2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2PH,FA2,1,temperature,0,System,,System,,same
+H110M-S2PH,FA2,1,temperature,2,CPU,,CPU,,same
+H110M-S2PH,FA2,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2PH,FA2,1,fan,1,System Fan,,System Fan,,same
+H110M-S2PH DDR3-CF,F4,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2PH DDR3-CF,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2PH DDR3-CF,F4,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2PH DDR3-CF,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2PH DDR3-CF,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2PH DDR3-CF,F4,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2PH DDR3-CF,F4,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2PH DDR3-CF,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2PH DDR3-CF,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2PH DDR3-CF,F4,1,temperature,0,System,,System,,same
+H110M-S2PH DDR3-CF,F4,1,temperature,2,CPU,,CPU,,same
+H110M-S2PH DDR3-CF,F4,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2PH DDR3-CF,F4,1,fan,1,System Fan,,System Fan,,same
+H110M-S2PH-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2PH-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2PH-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2PH-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2PH-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2PH-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2PH-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2PH-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2PH-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2PH-CF,F24,1,temperature,0,System,,System,,same
+H110M-S2PH-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-S2PH-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2PH-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110M-S2PT-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2PT-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2PT-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2PT-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2PT-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2PT-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2PT-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2PT-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2PT-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2PT-CF,F24,1,temperature,0,System,,System,,same
+H110M-S2PT-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-S2PT-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2PT-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110M-S2PV DDR3-CF,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2PV DDR3-CF,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2PV DDR3-CF,F5,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2PV DDR3-CF,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2PV DDR3-CF,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2PV DDR3-CF,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2PV DDR3-CF,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2PV DDR3-CF,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2PV DDR3-CF,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2PV DDR3-CF,F5,1,temperature,0,System,,System,,same
+H110M-S2PV DDR3-CF,F5,1,temperature,2,CPU,,CPU,,same
+H110M-S2PV DDR3-CF,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2PV DDR3-CF,F5,1,fan,1,System Fan,,System Fan,,same
+H110M-S2PV-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2PV-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2PV-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2PV-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2PV-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2PV-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2PV-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2PV-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2PV-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2PV-CF,F24,1,temperature,0,System,,System,,same
+H110M-S2PV-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-S2PV-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2PV-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110M-S2V DDR3-CF,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2V DDR3-CF,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2V DDR3-CF,F20,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2V DDR3-CF,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2V DDR3-CF,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2V DDR3-CF,F20,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2V DDR3-CF,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2V DDR3-CF,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2V DDR3-CF,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2V DDR3-CF,F20,1,temperature,0,System,,System,,same
+H110M-S2V DDR3-CF,F20,1,temperature,2,CPU,,CPU,,same
+H110M-S2V DDR3-CF,F20,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2V DDR3-CF,F20,1,fan,1,System Fan,,System Fan,,same
+H110M-S2V-CF,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-S2V-CF,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-S2V-CF,F25,1,voltage,2,+12V,6,+12V,6,same
+H110M-S2V-CF,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-S2V-CF,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-S2V-CF,F25,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-S2V-CF,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-S2V-CF,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-S2V-CF,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-S2V-CF,F25,1,temperature,0,System,,System,,same
+H110M-S2V-CF,F25,1,temperature,2,CPU,,CPU,,same
+H110M-S2V-CF,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-S2V-CF,F25,1,fan,1,System Fan,,System Fan,,same
+H110M-WW-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110M-WW-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110M-WW-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110M-WW-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110M-WW-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110M-WW-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110M-WW-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110M-WW-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110M-WW-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110M-WW-CF,F24,1,temperature,0,System,,System,,same
+H110M-WW-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110M-WW-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110M-WW-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110MSTX-HD3,F25,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110MSTX-HD3,F25,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110MSTX-HD3,F25,1,voltage,2,+12V,6,+12V,6,same
+H110MSTX-HD3,F25,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110MSTX-HD3,F25,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110MSTX-HD3,F25,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110MSTX-HD3,F25,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110MSTX-HD3,F25,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110MSTX-HD3,F25,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110MSTX-HD3,F25,1,temperature,0,System,,System,,same
+H110MSTX-HD3,F25,1,temperature,2,CPU,,CPU,,same
+H110MSTX-HD3,F25,1,fan,0,CPU Fan,,CPU Fan,,same
+H110MSTX-HD3,F25,1,fan,1,System Fan,,System Fan,,same
+H110N-CF,F24,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110N-CF,F24,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110N-CF,F24,1,voltage,2,+12V,6,+12V,6,same
+H110N-CF,F24,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110N-CF,F24,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110N-CF,F24,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110N-CF,F24,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110N-CF,F24,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110N-CF,F24,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110N-CF,F24,1,temperature,0,System,,System,,same
+H110N-CF,F24,1,temperature,2,CPU,,CPU,,same
+H110N-CF,F24,1,fan,0,CPU Fan,,CPU Fan,,same
+H110N-CF,F24,1,fan,1,System Fan,,System Fan,,same
+H110TN-E,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110TN-E,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110TN-E,F21,1,voltage,2,+12V,6,+12V,6,same
+H110TN-E,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110TN-E,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110TN-E,F21,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110TN-E,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110TN-E,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110TN-E,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110TN-E,F21,1,temperature,0,System,,System,,same
+H110TN-E,F21,1,temperature,2,CPU,,CPU,,same
+H110TN-E,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+H110TN-E,F21,1,fan,1,System Fan,,System Fan,,same
+H110TN-M-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H110TN-M-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H110TN-M-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+H110TN-M-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+H110TN-M-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H110TN-M-CF,F22,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H110TN-M-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H110TN-M-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H110TN-M-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H110TN-M-CF,F22,1,temperature,0,System,,System,,same
+H110TN-M-CF,F22,1,temperature,2,CPU,,CPU,,same
+H110TN-M-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+H110TN-M-CF,F22,1,fan,1,System Fan,,System Fan,,same
+H170-D3H-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170-D3H-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170-D3H-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+H170-D3H-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170-D3H-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170-D3H-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H170-D3H-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170-D3H-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170-D3H-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170-D3H-CF,F22,1,temperature,0,System,,System,,same
+H170-D3H-CF,F22,1,temperature,2,CPU,,CPU,,same
+H170-D3H-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+H170-D3H-CF,F22,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+H170-D3H-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+H170-D3H-CF,F22,1,fan,3,System 1 Fan,,System Fan #1,,same
+H170-D3H-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+H170-D3HP-CF,F4,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170-D3HP-CF,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170-D3HP-CF,F4,1,voltage,2,+12V,6,+12V,6,same
+H170-D3HP-CF,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170-D3HP-CF,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170-D3HP-CF,F4,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H170-D3HP-CF,F4,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170-D3HP-CF,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170-D3HP-CF,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170-D3HP-CF,F4,1,temperature,0,System,,System,,same
+H170-D3HP-CF,F4,1,temperature,2,CPU,,CPU,,same
+H170-D3HP-CF,F4,1,fan,0,CPU Fan,,CPU Fan,,same
+H170-D3HP-CF,F4,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+H170-D3HP-CF,F4,1,fan,2,2nd System Fan,,System Fan #2,,same
+H170-D3HP-CF,F4,1,fan,3,1st System Fan,,System Fan #1,,same
+H170-D3HP-CF,F4,1,fan,4,3rd System Fan,,System Fan #3,,same
+H170-Designare-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170-Designare-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170-Designare-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+H170-Designare-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170-Designare-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170-Designare-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H170-Designare-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170-Designare-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170-Designare-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170-Designare-CF,F22,1,temperature,0,System,,System,,same
+H170-Designare-CF,F22,1,temperature,2,CPU,,CPU,,same
+H170-Designare-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+H170-Designare-CF,F22,1,fan,1,System 1 Fan,,System Fan #1,,same
+H170-Designare-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+H170-Gaming 3,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170-Gaming 3,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170-Gaming 3,F21,1,voltage,2,+12V,6,+12V,6,same
+H170-Gaming 3,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170-Gaming 3,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170-Gaming 3,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H170-Gaming 3,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170-Gaming 3,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170-Gaming 3,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170-Gaming 3,F21,1,temperature,0,System,,System,,same
+H170-Gaming 3,F21,1,temperature,1,PCH,,PCH,,same
+H170-Gaming 3,F21,1,temperature,2,CPU,,CPU,,same
+H170-Gaming 3,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+H170-Gaming 3,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+H170-Gaming 3,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+H170-Gaming 3,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+H170-Gaming 3,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+H170-HD3 DDR3-CF,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170-HD3 DDR3-CF,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170-HD3 DDR3-CF,F20,1,voltage,2,+12V,6,+12V,6,same
+H170-HD3 DDR3-CF,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170-HD3 DDR3-CF,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170-HD3 DDR3-CF,F20,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H170-HD3 DDR3-CF,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170-HD3 DDR3-CF,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170-HD3 DDR3-CF,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170-HD3 DDR3-CF,F20,1,temperature,0,System,,System,,same
+H170-HD3 DDR3-CF,F20,1,temperature,2,CPU,,CPU,,same
+H170-HD3 DDR3-CF,F20,1,fan,0,CPU Fan,,CPU Fan,,same
+H170-HD3 DDR3-CF,F20,1,fan,1,System 1 Fan,,System Fan #1,,same
+H170-HD3 DDR3-CF,F20,1,fan,2,System 2 Fan,,System Fan #2,,same
+H170-HD3-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170-HD3-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170-HD3-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+H170-HD3-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170-HD3-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170-HD3-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H170-HD3-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170-HD3-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170-HD3-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170-HD3-CF,F21,1,temperature,0,System,,System,,same
+H170-HD3-CF,F21,1,temperature,2,CPU,,CPU,,same
+H170-HD3-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+H170-HD3-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+H170-HD3-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+H170M-D3H-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170M-D3H-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170M-D3H-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+H170M-D3H-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170M-D3H-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170M-D3H-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H170M-D3H-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170M-D3H-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170M-D3H-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170M-D3H-CF,F22,1,temperature,0,System,,System,,same
+H170M-D3H-CF,F22,1,temperature,2,CPU,,CPU,,same
+H170M-D3H-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+H170M-D3H-CF,F22,1,fan,1,System 1 Fan,,System Fan #1,,same
+H170M-D3H-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+H170M-D3H-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+H170M-D3H-GSM-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170M-D3H-GSM-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170M-D3H-GSM-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+H170M-D3H-GSM-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170M-D3H-GSM-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170M-D3H-GSM-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H170M-D3H-GSM-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170M-D3H-GSM-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170M-D3H-GSM-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170M-D3H-GSM-CF,F22,1,temperature,0,System,,System,,same
+H170M-D3H-GSM-CF,F22,1,temperature,2,CPU,,CPU,,same
+H170M-D3H-GSM-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+H170M-D3H-GSM-CF,F22,1,fan,1,System 1 Fan,,System Fan #1,,same
+H170M-D3H-GSM-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+H170M-D3H-GSM-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+H170M-DS3H-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170M-DS3H-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170M-DS3H-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+H170M-DS3H-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170M-DS3H-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170M-DS3H-CF,F21,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+H170M-DS3H-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170M-DS3H-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170M-DS3H-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170M-DS3H-CF,F21,1,temperature,0,System,,System,,same
+H170M-DS3H-CF,F21,1,temperature,2,CPU,,CPU,,same
+H170M-DS3H-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+H170M-DS3H-CF,F21,1,fan,1,System Fan,,System Fan,,same
+H170M-HD3 DDR3-CF,F4,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170M-HD3 DDR3-CF,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170M-HD3 DDR3-CF,F4,1,voltage,2,+12V,6,+12V,6,same
+H170M-HD3 DDR3-CF,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170M-HD3 DDR3-CF,F4,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170M-HD3 DDR3-CF,F4,1,voltage,5,CPU System Agent,1,CPU System Agent,1,same
+H170M-HD3 DDR3-CF,F4,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170M-HD3 DDR3-CF,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170M-HD3 DDR3-CF,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170M-HD3 DDR3-CF,F4,1,temperature,0,System,,System,,same
+H170M-HD3 DDR3-CF,F4,1,temperature,2,CPU,,CPU,,same
+H170M-HD3 DDR3-CF,F4,1,fan,0,CPU Fan,,CPU Fan,,same
+H170M-HD3 DDR3-CF,F4,1,fan,1,1st System Fan,,System Fan #1,,same
+H170M-HD3 DDR3-CF,F4,1,fan,2,2nd System Fan,,System Fan #2,,same
+H170M-HD3 DDR3-CF,F4,1,fan,4,3rd System Fan,,System Fan #3,,same
+H170N-WIFI-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+H170N-WIFI-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+H170N-WIFI-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+H170N-WIFI-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+H170N-WIFI-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+H170N-WIFI-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+H170N-WIFI-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+H170N-WIFI-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+H170N-WIFI-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+H170N-WIFI-CF,F21,1,temperature,0,System,,System,,same
+H170N-WIFI-CF,F21,1,temperature,2,CPU,,CPU,,same
+H170N-WIFI-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+H170N-WIFI-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+P110-D3-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+P110-D3-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+P110-D3-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+P110-D3-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+P110-D3-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+P110-D3-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+P110-D3-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+P110-D3-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+P110-D3-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+P110-D3-CF,F22,1,temperature,0,System,,System,,same
+P110-D3-CF,F22,1,temperature,2,CPU,,CPU,,same
+P110-D3-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+P110-D3-CF,F22,1,fan,1,System 1 Fan,,System Fan #1,,same
+P110-D3-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+Q170M-MK,F23,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Q170M-MK,F23,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Q170M-MK,F23,1,voltage,2,+12V,6,+12V,6,same
+Q170M-MK,F23,1,voltage,3,+5V,2.5,+5V,2.5,same
+Q170M-MK,F23,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Q170M-MK,F23,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Q170M-MK,F23,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Q170M-MK,F23,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Q170M-MK,F23,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Q170M-MK,F23,1,temperature,0,System,,System,,same
+Q170M-MK,F23,1,temperature,2,CPU,,CPU,,same
+Q170M-MK,F23,1,fan,0,CPU Fan,,CPU Fan,,same
+Q170M-MK,F23,1,fan,1,System 1 Fan,,System Fan #1,,same
+X150-PLUS WS-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X150-PLUS WS-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X150-PLUS WS-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+X150-PLUS WS-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+X150-PLUS WS-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+X150-PLUS WS-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+X150-PLUS WS-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X150-PLUS WS-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X150-PLUS WS-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X150-PLUS WS-CF,F22,1,temperature,0,System,,System,,same
+X150-PLUS WS-CF,F22,1,temperature,2,CPU,,CPU,,same
+X150-PLUS WS-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+X150-PLUS WS-CF,F22,1,fan,1,System 1 Fan,,System Fan #1,,same
+X150-PLUS WS-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+X150-PRO ECC-CF,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X150-PRO ECC-CF,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X150-PRO ECC-CF,F20,1,voltage,2,+12V,6,+12V,6,same
+X150-PRO ECC-CF,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+X150-PRO ECC-CF,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+X150-PRO ECC-CF,F20,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+X150-PRO ECC-CF,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X150-PRO ECC-CF,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X150-PRO ECC-CF,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X150-PRO ECC-CF,F20,1,temperature,0,System,,System,,same
+X150-PRO ECC-CF,F20,1,temperature,2,CPU,,CPU,,same
+X150-PRO ECC-CF,F20,1,fan,1,CPU Fan,,CPU Fan,,same
+X150-PRO ECC-CF,F20,1,fan,2,System 2 Fan,,System Fan #2,,same
+X150-PRO ECC-CF,F20,1,fan,3,System 1 Fan,,System Fan #1,,same
+X150-PRO ECC-CF,F20,1,fan,4,System 3 Fan,,System Fan #3,,same
+X150M-PLUS WS-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X150M-PLUS WS-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X150M-PLUS WS-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+X150M-PLUS WS-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+X150M-PLUS WS-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+X150M-PLUS WS-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+X150M-PLUS WS-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X150M-PLUS WS-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X150M-PLUS WS-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X150M-PLUS WS-CF,F21,1,temperature,0,System,,System,,same
+X150M-PLUS WS-CF,F21,1,temperature,2,CPU,,CPU,,same
+X150M-PLUS WS-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+X150M-PLUS WS-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+X150M-PRO ECC-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X150M-PRO ECC-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X150M-PRO ECC-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+X150M-PRO ECC-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+X150M-PRO ECC-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+X150M-PRO ECC-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+X150M-PRO ECC-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X150M-PRO ECC-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X150M-PRO ECC-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X150M-PRO ECC-CF,F21,1,temperature,0,System,,System,,same
+X150M-PRO ECC-CF,F21,1,temperature,2,CPU,,CPU,,same
+X150M-PRO ECC-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+X150M-PRO ECC-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+X150M-PRO ECC-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+X150M-PRO ECC-CF,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+X170-Extreme ECC,F20,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X170-Extreme ECC,F20,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X170-Extreme ECC,F20,1,voltage,2,+12V,6,+12V,6,same
+X170-Extreme ECC,F20,1,voltage,3,+5V,2.5,+5V,2.5,same
+X170-Extreme ECC,F20,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+X170-Extreme ECC,F20,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+X170-Extreme ECC,F20,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+X170-Extreme ECC,F20,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X170-Extreme ECC,F20,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X170-Extreme ECC,F20,1,temperature,0,System,,System,,same
+X170-Extreme ECC,F20,1,temperature,1,PCH,,PCH,,same
+X170-Extreme ECC,F20,1,temperature,2,CPU,,CPU,,same
+X170-Extreme ECC,F20,1,fan,0,CPU Fan,,CPU Fan,,same
+X170-Extreme ECC,F20,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+X170-Extreme ECC,F20,1,fan,2,System 2 Fan,,System Fan #2,,same
+X170-Extreme ECC,F20,1,fan,3,System 1 Fan,,System Fan #1,,same
+X170-Extreme ECC,F20,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170-D3H-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170-D3H-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170-D3H-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170-D3H-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170-D3H-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170-D3H-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170-D3H-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170-D3H-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170-D3H-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170-D3H-CF,F21,1,temperature,0,System,,System,,same
+Z170-D3H-CF,F21,1,temperature,2,CPU,,CPU,,same
+Z170-D3H-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170-D3H-CF,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170-D3H-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170-D3H-CF,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170-D3H-CF,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170-Gaming K3-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170-Gaming K3-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170-Gaming K3-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+Z170-Gaming K3-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170-Gaming K3-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170-Gaming K3-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170-Gaming K3-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170-Gaming K3-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170-Gaming K3-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170-Gaming K3-CF,F22,1,temperature,0,System,,System,,same
+Z170-Gaming K3-CF,F22,1,temperature,2,CPU,,CPU,,same
+Z170-Gaming K3-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170-Gaming K3-CF,F22,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170-Gaming K3-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170-Gaming K3-CF,F22,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170-Gaming K3-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170-HD3 DDR3-CF,F5,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170-HD3 DDR3-CF,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170-HD3 DDR3-CF,F5,1,voltage,2,+12V,6,+12V,6,same
+Z170-HD3 DDR3-CF,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170-HD3 DDR3-CF,F5,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170-HD3 DDR3-CF,F5,1,voltage,5,CPU System Agent,1,CPU System Agent,1,same
+Z170-HD3 DDR3-CF,F5,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170-HD3 DDR3-CF,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170-HD3 DDR3-CF,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170-HD3 DDR3-CF,F5,1,temperature,0,System,,System,,same
+Z170-HD3 DDR3-CF,F5,1,temperature,2,CPU,,CPU,,same
+Z170-HD3 DDR3-CF,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170-HD3 DDR3-CF,F5,1,fan,1,1st System Fan,,System Fan #1,,same
+Z170-HD3 DDR3-CF,F5,1,fan,2,2nd System Fan,,System Fan #2,,same
+Z170-HD3-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170-HD3-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170-HD3-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170-HD3-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170-HD3-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170-HD3-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170-HD3-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170-HD3-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170-HD3-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170-HD3-CF,F21,1,temperature,0,System,,System,,same
+Z170-HD3-CF,F21,1,temperature,2,CPU,,CPU,,same
+Z170-HD3-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170-HD3-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z170-HD3-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170-HD3P-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170-HD3P-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170-HD3P-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170-HD3P-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170-HD3P-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170-HD3P-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170-HD3P-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170-HD3P-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170-HD3P-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170-HD3P-CF,F21,1,temperature,0,System,,System,,same
+Z170-HD3P-CF,F21,1,temperature,2,CPU,,CPU,,same
+Z170-HD3P-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170-HD3P-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z170-HD3P-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170M-D3H DDR3-CF,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170M-D3H DDR3-CF,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170M-D3H DDR3-CF,F3,1,voltage,2,+12V,6,+12V,6,same
+Z170M-D3H DDR3-CF,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170M-D3H DDR3-CF,F3,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170M-D3H DDR3-CF,F3,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z170M-D3H DDR3-CF,F3,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170M-D3H DDR3-CF,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170M-D3H DDR3-CF,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170M-D3H DDR3-CF,F3,1,temperature,0,System,,System,,same
+Z170M-D3H DDR3-CF,F3,1,temperature,2,CPU,,CPU,,same
+Z170M-D3H DDR3-CF,F3,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170M-D3H DDR3-CF,F3,1,fan,1,1st System Fan,,System Fan #1,,same
+Z170M-D3H DDR3-CF,F3,1,fan,2,2nd System Fan,,System Fan #2,,same
+Z170M-D3H DDR3-CF,F3,1,fan,4,3rd System Fan,,System Fan #3,,same
+Z170M-D3H-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170M-D3H-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170M-D3H-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170M-D3H-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170M-D3H-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170M-D3H-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170M-D3H-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170M-D3H-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170M-D3H-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170M-D3H-CF,F21,1,temperature,0,System,,System,,same
+Z170M-D3H-CF,F21,1,temperature,2,CPU,,CPU,,same
+Z170M-D3H-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170M-D3H-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z170M-D3H-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170M-D3H-CF,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170M-HERO-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170M-HERO-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170M-HERO-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170M-HERO-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170M-HERO-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170M-HERO-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170M-HERO-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170M-HERO-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170M-HERO-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170M-HERO-CF,F21,1,temperature,0,System,,System,,same
+Z170M-HERO-CF,F21,1,temperature,2,CPU,,CPU,,same
+Z170M-HERO-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170M-HERO-CF,F21,1,fan,1,System 1 Fan,,System Fan #1,,same
+Z170M-HERO-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170M-HERO-CF,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170MX-Gaming 5,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170MX-Gaming 5,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170MX-Gaming 5,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170MX-Gaming 5,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170MX-Gaming 5,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170MX-Gaming 5,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170MX-Gaming 5,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170MX-Gaming 5,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170MX-Gaming 5,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170MX-Gaming 5,F21,1,temperature,0,System,,System,,same
+Z170MX-Gaming 5,F21,1,temperature,2,CPU,,CPU,,same
+Z170MX-Gaming 5,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170MX-Gaming 5,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170MX-Gaming 5,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170MX-Gaming 5,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170MX-Gaming 5,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170N-Gaming 5,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170N-Gaming 5,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170N-Gaming 5,F22,1,voltage,2,+12V,6,+12V,6,same
+Z170N-Gaming 5,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170N-Gaming 5,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170N-Gaming 5,F22,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z170N-Gaming 5,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170N-Gaming 5,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170N-Gaming 5,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170N-Gaming 5,F22,1,temperature,0,System,,System,,same
+Z170N-Gaming 5,F22,1,temperature,2,CPU,,CPU,,same
+Z170N-Gaming 5,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170N-Gaming 5,F22,1,fan,1,System Fan,,System Fan,,same
+Z170X-Designare-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-Designare-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-Designare-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+Z170X-Designare-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-Designare-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-Designare-CF,F22,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z170X-Designare-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-Designare-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Designare-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Designare-CF,F22,1,temperature,0,System,,System,,same
+Z170X-Designare-CF,F22,1,temperature,1,PCH,,PCH,,same
+Z170X-Designare-CF,F22,1,temperature,2,CPU,,CPU,,same
+Z170X-Designare-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-Designare-CF,F22,1,fan,1,CPU OPT/Pump Fan,,CPU Optional Fan,,same
+Z170X-Designare-CF,F22,1,fan,2,2nd System Fan/Pump,,System Fan #2 / Pump,,same
+Z170X-Designare-CF,F22,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-Designare-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-Designare-CF,F22,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z170X-Designare-CF,F22,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z170X-Designare-CF,F22,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z170X-Designare-CF,F22,2,voltage,5,DDRVpp A/B,1,DDR VPP A/B,1,same
+Z170X-Designare-CF,F22,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Designare-CF,F22,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Gaming 3,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-Gaming 3,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-Gaming 3,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170X-Gaming 3,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-Gaming 3,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-Gaming 3,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-Gaming 3,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-Gaming 3,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Gaming 3,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Gaming 3,F21,1,temperature,0,System,,System,,same
+Z170X-Gaming 3,F21,1,temperature,1,PCH,,PCH,,same
+Z170X-Gaming 3,F21,1,temperature,2,CPU,,CPU,,same
+Z170X-Gaming 3,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-Gaming 3,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-Gaming 3,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170X-Gaming 3,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-Gaming 3,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-Gaming 5,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-Gaming 5,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-Gaming 5,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170X-Gaming 5,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-Gaming 5,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-Gaming 5,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-Gaming 5,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-Gaming 5,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Gaming 5,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Gaming 5,F21,1,temperature,0,System,,System,,same
+Z170X-Gaming 5,F21,1,temperature,1,PCH,,PCH,,same
+Z170X-Gaming 5,F21,1,temperature,2,CPU,,CPU,,same
+Z170X-Gaming 5,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-Gaming 5,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-Gaming 5,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170X-Gaming 5,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-Gaming 5,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-Gaming 6,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-Gaming 6,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-Gaming 6,F22,1,voltage,2,+12V,6,+12V,6,same
+Z170X-Gaming 6,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-Gaming 6,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-Gaming 6,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-Gaming 6,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-Gaming 6,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Gaming 6,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Gaming 6,F22,1,temperature,0,System,,System,,same
+Z170X-Gaming 6,F22,1,temperature,1,PCH,,PCH,,same
+Z170X-Gaming 6,F22,1,temperature,2,CPU,,CPU,,same
+Z170X-Gaming 6,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-Gaming 6,F22,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-Gaming 6,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170X-Gaming 6,F22,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-Gaming 6,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-Gaming 7,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-Gaming 7,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-Gaming 7,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170X-Gaming 7,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-Gaming 7,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-Gaming 7,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-Gaming 7,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-Gaming 7,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Gaming 7,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Gaming 7,F21,1,temperature,0,System,,System,,same
+Z170X-Gaming 7,F21,1,temperature,1,PCH,,PCH,,same
+Z170X-Gaming 7,F21,1,temperature,2,CPU,,CPU,,same
+Z170X-Gaming 7,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-Gaming 7,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-Gaming 7,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170X-Gaming 7,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-Gaming 7,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-Gaming GT,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-Gaming GT,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-Gaming GT,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170X-Gaming GT,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-Gaming GT,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-Gaming GT,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-Gaming GT,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-Gaming GT,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Gaming GT,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Gaming GT,F21,1,temperature,0,2nd System,,System #2,,same
+Z170X-Gaming GT,F21,1,temperature,1,PCH,,PCH,,same
+Z170X-Gaming GT,F21,1,fan,0,System 2 Fan,,System Fan #2,,same
+Z170X-Gaming GT,F21,1,fan,1,System 3 Fan,,System Fan #3,,same
+Z170X-Gaming GT,F21,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z170X-Gaming GT,F21,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z170X-Gaming GT,F21,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z170X-Gaming GT,F21,2,voltage,5,DDRVpp A/B,1,DDR VPP A/B,1,same
+Z170X-Gaming GT,F21,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Gaming GT,F21,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Gaming GT,F21,2,temperature,0,CPU,,CPU,,same
+Z170X-Gaming GT,F21,2,temperature,1,2nd System,,System #2,,same
+Z170X-Gaming GT,F21,2,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-Gaming GT,F21,2,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-Gaming GT,F21,2,fan,2,System 1 Fan,,System Fan #1,,same
+Z170X-GamingG1,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-GamingG1,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-GamingG1,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170X-GamingG1,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-GamingG1,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-GamingG1,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-GamingG1,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-GamingG1,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-GamingG1,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-GamingG1,F21,1,temperature,0,2nd System,,System #2,,same
+Z170X-GamingG1,F21,1,temperature,1,PCH,,PCH,,same
+Z170X-GamingG1,F21,1,fan,0,System 2 Fan,,System Fan #2,,same
+Z170X-GamingG1,F21,1,fan,1,System 3 Fan,,System Fan #3,,same
+Z170X-GamingG1,F21,1,fan,2,System 4 Fan,,System Fan #4,,same
+Z170X-GamingG1,F21,1,fan,3,System 5 Fan,,System Fan #5,,same
+Z170X-GamingG1,F21,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
+Z170X-GamingG1,F21,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z170X-GamingG1,F21,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z170X-GamingG1,F21,2,voltage,5,DDRVpp A/B,1,DDR VPP A/B,1,same
+Z170X-GamingG1,F21,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-GamingG1,F21,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-GamingG1,F21,2,temperature,0,CPU,,CPU,,same
+Z170X-GamingG1,F21,2,temperature,1,2nd System,,System #2,,same
+Z170X-GamingG1,F21,2,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-GamingG1,F21,2,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-GamingG1,F21,2,fan,2,System 1 Fan,,System Fan #1,,same
+Z170X-SOC Force-CF,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-SOC Force-CF,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-SOC Force-CF,F6,1,voltage,2,+12V,6,+12V,6,same
+Z170X-SOC Force-CF,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-SOC Force-CF,F6,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-SOC Force-CF,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z170X-SOC Force-CF,F6,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-SOC Force-CF,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-SOC Force-CF,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-SOC Force-CF,F6,1,temperature,0,2nd System,,System #2,,same
+Z170X-SOC Force-CF,F6,1,temperature,1,PCH,,PCH,,same
+Z170X-SOC Force-CF,F6,1,fan,0,2nd System Fan,,System Fan #2,,same
+Z170X-SOC Force-CF,F6,1,fan,1,3rd System Fan,,System Fan #3,,same
+Z170X-SOC Force-CF,F6,1,fan,2,4th System Fan,,System Fan #4,,same
+Z170X-SOC Force-CF,F6,2,voltage,1,DDRVTT Channel A/B Voltage,1,DDR VTT A/B,1,same
+Z170X-SOC Force-CF,F6,2,voltage,2,PCH Core,1,PCH Core,1,same
+Z170X-SOC Force-CF,F6,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+Z170X-SOC Force-CF,F6,2,voltage,5,DDRVPP Channel A/B Voltage,1,DDR VPP A/B,1,same
+Z170X-SOC Force-CF,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-SOC Force-CF,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-SOC Force-CF,F6,2,temperature,0,CPU,,CPU,,same
+Z170X-SOC Force-CF,F6,2,temperature,1,2nd System,,System #2,,same
+Z170X-SOC Force-CF,F6,2,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-SOC Force-CF,F6,2,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-SOC Force-CF,F6,2,fan,2,1st System Fan,,System Fan #1,,same
+Z170X-UD3 Ultra-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-UD3 Ultra-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-UD3 Ultra-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+Z170X-UD3 Ultra-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-UD3 Ultra-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-UD3 Ultra-CF,F22,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z170X-UD3 Ultra-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-UD3 Ultra-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-UD3 Ultra-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-UD3 Ultra-CF,F22,1,temperature,0,System,,System,,same
+Z170X-UD3 Ultra-CF,F22,1,temperature,1,PCH,,PCH,,same
+Z170X-UD3 Ultra-CF,F22,1,temperature,2,CPU,,CPU,,same
+Z170X-UD3 Ultra-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-UD3 Ultra-CF,F22,1,fan,1,CPU OPT/Pump Fan,,CPU Optional Fan,,same
+Z170X-UD3 Ultra-CF,F22,1,fan,2,2nd System Fan/Pump,,System Fan #2 / Pump,,same
+Z170X-UD3 Ultra-CF,F22,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-UD3 Ultra-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-UD3-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-UD3-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-UD3-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+Z170X-UD3-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-UD3-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-UD3-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-UD3-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-UD3-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-UD3-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-UD3-CF,F22,1,temperature,0,System,,System,,same
+Z170X-UD3-CF,F22,1,temperature,2,CPU,,CPU,,same
+Z170X-UD3-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-UD3-CF,F22,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-UD3-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170X-UD3-CF,F22,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-UD3-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-UD5 TH-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-UD5 TH-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-UD5 TH-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170X-UD5 TH-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-UD5 TH-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-UD5 TH-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-UD5 TH-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-UD5 TH-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-UD5 TH-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-UD5 TH-CF,F21,1,temperature,0,System,,System,,same
+Z170X-UD5 TH-CF,F21,1,temperature,1,PCH,,PCH,,same
+Z170X-UD5 TH-CF,F21,1,temperature,2,CPU,,CPU,,same
+Z170X-UD5 TH-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-UD5 TH-CF,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-UD5 TH-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170X-UD5 TH-CF,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-UD5 TH-CF,F21,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-UD5-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-UD5-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-UD5-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+Z170X-UD5-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-UD5-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-UD5-CF,F22,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170X-UD5-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-UD5-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-UD5-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-UD5-CF,F22,1,temperature,0,System,,System,,same
+Z170X-UD5-CF,F22,1,temperature,1,PCH,,PCH,,same
+Z170X-UD5-CF,F22,1,temperature,2,CPU,,CPU,,same
+Z170X-UD5-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-UD5-CF,F22,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170X-UD5-CF,F22,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170X-UD5-CF,F22,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-UD5-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170X-Ultra Gaming-CF,F22,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170X-Ultra Gaming-CF,F22,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170X-Ultra Gaming-CF,F22,1,voltage,2,+12V,6,+12V,6,same
+Z170X-Ultra Gaming-CF,F22,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170X-Ultra Gaming-CF,F22,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170X-Ultra Gaming-CF,F22,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+Z170X-Ultra Gaming-CF,F22,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170X-Ultra Gaming-CF,F22,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170X-Ultra Gaming-CF,F22,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170X-Ultra Gaming-CF,F22,1,temperature,0,System,,System,,same
+Z170X-Ultra Gaming-CF,F22,1,temperature,1,PCH,,PCH,,same
+Z170X-Ultra Gaming-CF,F22,1,temperature,2,CPU,,CPU,,same
+Z170X-Ultra Gaming-CF,F22,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170X-Ultra Gaming-CF,F22,1,fan,1,CPU OPT/Pump Fan,,CPU Optional Fan,,same
+Z170X-Ultra Gaming-CF,F22,1,fan,2,2nd System Fan/Pump,,System Fan #2 / Pump,,same
+Z170X-Ultra Gaming-CF,F22,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170X-Ultra Gaming-CF,F22,1,fan,4,System 3 Fan,,System Fan #3,,same
+Z170XP-SLI-CF,F21,1,voltage,0,CPU Vcore,1,Vcore,1,same
+Z170XP-SLI-CF,F21,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+Z170XP-SLI-CF,F21,1,voltage,2,+12V,6,+12V,6,same
+Z170XP-SLI-CF,F21,1,voltage,3,+5V,2.5,+5V,2.5,same
+Z170XP-SLI-CF,F21,1,voltage,4,CPU VAXG,1,iGPU VAXG,1,same
+Z170XP-SLI-CF,F21,1,voltage,5,CPU VRIN,1,CPU System Agent,1,on purpose: CPUs of the 100 series have no VRIN; owners read 1.07 to 1.31 V
+Z170XP-SLI-CF,F21,1,voltage,6,DRAM Voltage,1,DIMM,1,same
+Z170XP-SLI-CF,F21,1,voltage,7,,,+3V Standby,2,supply inside the chip
+Z170XP-SLI-CF,F21,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z170XP-SLI-CF,F21,1,temperature,0,System,,System,,same
+Z170XP-SLI-CF,F21,1,temperature,2,CPU,,CPU,,same
+Z170XP-SLI-CF,F21,1,fan,0,CPU Fan,,CPU Fan,,same
+Z170XP-SLI-CF,F21,1,fan,1,CPU OPT Fan,,CPU Optional Fan,,same
+Z170XP-SLI-CF,F21,1,fan,2,System 2 Fan,,System Fan #2,,same
+Z170XP-SLI-CF,F21,1,fan,3,System 1 Fan,,System Fan #1,,same
+Z170XP-SLI-CF,F21,1,fan,4,System 3 Fan,,System Fan #3,,same

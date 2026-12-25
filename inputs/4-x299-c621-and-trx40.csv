@@ -1,0 +1,633 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+C621 AORUS XTREME,F2,1,voltage,0,Internal CPU Vcore,1,Vcore,1,same
+C621 AORUS XTREME,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+C621 AORUS XTREME,F2,1,voltage,2,+12V,6,+12V,6,same
+C621 AORUS XTREME,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+C621 AORUS XTREME,F2,1,voltage,4,DRAM Channel D/E/F Voltage,1,DIMM D/E/F,1,same
+C621 AORUS XTREME,F2,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+C621 AORUS XTREME,F2,1,voltage,6,DRAM Voltage,1,DIMM A/B/C,1,same
+C621 AORUS XTREME,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+C621 AORUS XTREME,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+C621 AORUS XTREME,F2,1,temperature,0,System 1,,System #1,,same
+C621 AORUS XTREME,F2,1,temperature,1,PCH,,PCH,,same
+C621 AORUS XTREME,F2,1,temperature,2,CPU,,CPU,,same
+C621 AORUS XTREME,F2,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+C621 AORUS XTREME,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+C621 AORUS XTREME,F2,1,temperature,5,EC_TEMP1,,External #1,,same
+C621 AORUS XTREME,F2,1,fan,0,CPU Fan,,CPU Fan,,same
+C621 AORUS XTREME,F2,1,fan,1,System 1 Fan,,System Fan #1,,same
+C621 AORUS XTREME,F2,1,fan,2,System 2 Fan,,System Fan #2,,same
+C621 AORUS XTREME,F2,1,fan,3,System 3 Fan,,System Fan #3,,same
+C621 AORUS XTREME,F2,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+C621 AORUS XTREME,F2,2,voltage,2,PCH Core,1,PCH Core,1,same
+C621 AORUS XTREME,F2,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+C621 AORUS XTREME,F2,2,voltage,5,DDRVpp A/B/C,1.649,DDR VPP A/B/C,1.649,same
+C621 AORUS XTREME,F2,2,voltage,7,,,+3V Standby,2,supply inside the chip
+C621 AORUS XTREME,F2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+C621 AORUS XTREME,F2,2,voltage,18,DDRVpp D/E/F,1,,,not an input that LHM reads
+C621 AORUS XTREME,F2,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+C621 AORUS XTREME,F2,2,temperature,1,EC_TEMP2,,External #2,,same
+C621 AORUS XTREME,F2,2,temperature,2,System 2,,System #2,,same
+C621 AORUS XTREME,F2,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+C621 AORUS XTREME,F2,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+C621 AORUS XTREME,F2,2,fan,2,System 4 Fan,,System Fan #4,,same
+TRX40 AORUS MASTER,F7,1,voltage,0,CPU Vcore,1,Vcore,1,same
+TRX40 AORUS MASTER,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX40 AORUS MASTER,F7,1,voltage,2,+12V,6,+12V,6,same
+TRX40 AORUS MASTER,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX40 AORUS MASTER,F7,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+TRX40 AORUS MASTER,F7,1,voltage,5,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX40 AORUS MASTER,F7,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+TRX40 AORUS MASTER,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS MASTER,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS MASTER,F7,1,temperature,0,System 1,,System #1,,same
+TRX40 AORUS MASTER,F7,1,temperature,1,PCH,,PCH,,same
+TRX40 AORUS MASTER,F7,1,temperature,2,CPU,,CPU,,same
+TRX40 AORUS MASTER,F7,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX40 AORUS MASTER,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX40 AORUS MASTER,F7,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX40 AORUS MASTER,F7,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX40 AORUS MASTER,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
+TRX40 AORUS MASTER,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX40 AORUS MASTER,F7,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+TRX40 AORUS MASTER,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX40 AORUS MASTER,F7,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
+TRX40 AORUS MASTER,F7,2,voltage,2,Chipset Core,1,Chipset Core,1,same
+TRX40 AORUS MASTER,F7,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS MASTER,F7,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
+TRX40 AORUS MASTER,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS MASTER,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS MASTER,F7,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX40 AORUS MASTER,F7,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX40 AORUS MASTER,F7,2,temperature,2,System 2,,System #2,,same
+TRX40 AORUS MASTER,F7,2,fan,0,SYS_FAN5A_PUMP,,System Fan #5A / Pump,,same
+TRX40 AORUS MASTER,F7,2,fan,1,SYS_FAN6A_PUMP,,System Fan #6A / Pump,,same
+TRX40 AORUS MASTER,F7,2,fan,2,MOS_FAN,,MOS Fan,,same
+TRX40 AORUS MASTER,FD,1,voltage,0,CPU Vcore,1,Vcore,1,same
+TRX40 AORUS MASTER,FD,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX40 AORUS MASTER,FD,1,voltage,2,+12V,6,+12V,6,same
+TRX40 AORUS MASTER,FD,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX40 AORUS MASTER,FD,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+TRX40 AORUS MASTER,FD,1,voltage,5,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX40 AORUS MASTER,FD,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+TRX40 AORUS MASTER,FD,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS MASTER,FD,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS MASTER,FD,1,temperature,0,System 1,,System #1,,same
+TRX40 AORUS MASTER,FD,1,temperature,1,PCH,,PCH,,same
+TRX40 AORUS MASTER,FD,1,temperature,2,CPU,,CPU,,same
+TRX40 AORUS MASTER,FD,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX40 AORUS MASTER,FD,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX40 AORUS MASTER,FD,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX40 AORUS MASTER,FD,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX40 AORUS MASTER,FD,1,fan,1,SYS_FAN1,,System Fan #1,,same
+TRX40 AORUS MASTER,FD,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX40 AORUS MASTER,FD,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+TRX40 AORUS MASTER,FD,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX40 AORUS MASTER,FD,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
+TRX40 AORUS MASTER,FD,2,voltage,2,Chipset Core,1,Chipset Core,1,same
+TRX40 AORUS MASTER,FD,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS MASTER,FD,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
+TRX40 AORUS MASTER,FD,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS MASTER,FD,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS MASTER,FD,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX40 AORUS MASTER,FD,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX40 AORUS MASTER,FD,2,temperature,2,System 2,,System #2,,same
+TRX40 AORUS MASTER,FD,2,fan,0,SYS_FAN5A_PUMP,,System Fan #5A / Pump,,same
+TRX40 AORUS MASTER,FD,2,fan,1,SYS_FAN6A_PUMP,,System Fan #6A / Pump,,same
+TRX40 AORUS MASTER,FD,2,fan,2,MOS_FAN,,MOS Fan,,same
+TRX40 AORUS PRO WIFI,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+TRX40 AORUS PRO WIFI,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX40 AORUS PRO WIFI,F6,1,voltage,2,+12V,6,+12V,6,same
+TRX40 AORUS PRO WIFI,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX40 AORUS PRO WIFI,F6,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+TRX40 AORUS PRO WIFI,F6,1,voltage,5,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX40 AORUS PRO WIFI,F6,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+TRX40 AORUS PRO WIFI,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS PRO WIFI,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS PRO WIFI,F6,1,temperature,0,System 1,,System #1,,same
+TRX40 AORUS PRO WIFI,F6,1,temperature,1,PCH,,PCH,,same
+TRX40 AORUS PRO WIFI,F6,1,temperature,2,CPU,,CPU,,same
+TRX40 AORUS PRO WIFI,F6,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX40 AORUS PRO WIFI,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX40 AORUS PRO WIFI,F6,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX40 AORUS PRO WIFI,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX40 AORUS PRO WIFI,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+TRX40 AORUS PRO WIFI,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX40 AORUS PRO WIFI,F6,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+TRX40 AORUS PRO WIFI,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX40 AORUS PRO WIFI,F6,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
+TRX40 AORUS PRO WIFI,F6,2,voltage,2,Chipset Core,1,Chipset Core,1,same
+TRX40 AORUS PRO WIFI,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS PRO WIFI,F6,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
+TRX40 AORUS PRO WIFI,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS PRO WIFI,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS PRO WIFI,F6,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX40 AORUS PRO WIFI,F6,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX40 AORUS PRO WIFI,F6,2,temperature,2,System 2,,System #2,,same
+TRX40 AORUS PRO WIFI,F6,2,fan,0,SYS_FAN5A_PUMP,,System Fan #5A / Pump,,same
+TRX40 AORUS PRO WIFI,F6,2,fan,1,SYS_FAN6A_PUMP,,System Fan #6A / Pump,,same
+TRX40 AORUS PRO WIFI,F6,2,fan,2,MOS_FAN,,MOS Fan,,same
+TRX40 AORUS XTREME,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+TRX40 AORUS XTREME,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX40 AORUS XTREME,F6,1,voltage,2,+12V,6,+12V,6,same
+TRX40 AORUS XTREME,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX40 AORUS XTREME,F6,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+TRX40 AORUS XTREME,F6,1,voltage,5,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX40 AORUS XTREME,F6,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+TRX40 AORUS XTREME,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS XTREME,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS XTREME,F6,1,temperature,0,System 1,,System #1,,same
+TRX40 AORUS XTREME,F6,1,temperature,1,PCH,,PCH,,same
+TRX40 AORUS XTREME,F6,1,temperature,2,CPU,,CPU,,same
+TRX40 AORUS XTREME,F6,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX40 AORUS XTREME,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX40 AORUS XTREME,F6,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX40 AORUS XTREME,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX40 AORUS XTREME,F6,1,fan,1,MOS_FAN,,MOS Fan,,same
+TRX40 AORUS XTREME,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX40 AORUS XTREME,F6,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+TRX40 AORUS XTREME,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX40 AORUS XTREME,F6,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
+TRX40 AORUS XTREME,F6,2,voltage,2,Chipset Core,1,Chipset Core,1,same
+TRX40 AORUS XTREME,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS XTREME,F6,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
+TRX40 AORUS XTREME,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS XTREME,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS XTREME,F6,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX40 AORUS XTREME,F6,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX40 AORUS XTREME,F6,2,temperature,2,System 2,,System #2,,same
+TRX40 AORUS XTREME,F6,2,fan,0,SYS_FAN5A_PUMP,,System Fan #5A / Pump,,same
+TRX40 AORUS XTREME,F6,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+TRX40 AORUS XTREME,F6,2,fan,2,SYS_FAN4,,System Fan #4,,same
+TRX40 AORUS XTREME,FD,1,voltage,0,CPU Vcore,1,Vcore,1,same
+TRX40 AORUS XTREME,FD,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX40 AORUS XTREME,FD,1,voltage,2,+12V,6,+12V,6,same
+TRX40 AORUS XTREME,FD,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX40 AORUS XTREME,FD,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+TRX40 AORUS XTREME,FD,1,voltage,5,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX40 AORUS XTREME,FD,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+TRX40 AORUS XTREME,FD,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS XTREME,FD,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS XTREME,FD,1,temperature,0,System 1,,System #1,,same
+TRX40 AORUS XTREME,FD,1,temperature,1,PCH,,PCH,,same
+TRX40 AORUS XTREME,FD,1,temperature,2,CPU,,CPU,,same
+TRX40 AORUS XTREME,FD,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX40 AORUS XTREME,FD,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX40 AORUS XTREME,FD,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX40 AORUS XTREME,FD,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX40 AORUS XTREME,FD,1,fan,1,MOS_FAN,,MOS Fan,,same
+TRX40 AORUS XTREME,FD,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX40 AORUS XTREME,FD,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+TRX40 AORUS XTREME,FD,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX40 AORUS XTREME,FD,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
+TRX40 AORUS XTREME,FD,2,voltage,2,Chipset Core,1,Chipset Core,1,same
+TRX40 AORUS XTREME,FD,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS XTREME,FD,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
+TRX40 AORUS XTREME,FD,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 AORUS XTREME,FD,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 AORUS XTREME,FD,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX40 AORUS XTREME,FD,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX40 AORUS XTREME,FD,2,temperature,2,System 2,,System #2,,same
+TRX40 AORUS XTREME,FD,2,fan,0,SYS_FAN5A_PUMP,,System Fan #5A / Pump,,same
+TRX40 AORUS XTREME,FD,2,fan,1,SYS_FAN6_PUMP,,System Fan #6 / Pump,,same
+TRX40 AORUS XTREME,FD,2,fan,2,SYS_FAN4,,System Fan #4,,same
+TRX40 DESIGNARE,F6,1,voltage,0,CPU Vcore,1,Vcore,1,same
+TRX40 DESIGNARE,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+TRX40 DESIGNARE,F6,1,voltage,2,+12V,6,+12V,6,same
+TRX40 DESIGNARE,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+TRX40 DESIGNARE,F6,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+TRX40 DESIGNARE,F6,1,voltage,5,CPU VCORE SOC,1,Vcore SoC,1,same
+TRX40 DESIGNARE,F6,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+TRX40 DESIGNARE,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 DESIGNARE,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 DESIGNARE,F6,1,temperature,0,System 1,,System #1,,same
+TRX40 DESIGNARE,F6,1,temperature,1,PCH,,PCH,,same
+TRX40 DESIGNARE,F6,1,temperature,2,CPU,,CPU,,same
+TRX40 DESIGNARE,F6,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+TRX40 DESIGNARE,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+TRX40 DESIGNARE,F6,1,temperature,5,EC_TEMP1,,External #1,,same
+TRX40 DESIGNARE,F6,1,fan,0,CPU_FAN,,CPU Fan,,same
+TRX40 DESIGNARE,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
+TRX40 DESIGNARE,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
+TRX40 DESIGNARE,F6,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this header PCH_FAN
+TRX40 DESIGNARE,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
+TRX40 DESIGNARE,F6,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
+TRX40 DESIGNARE,F6,2,voltage,2,Chipset Core,1,Chipset Core,1,same
+TRX40 DESIGNARE,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 DESIGNARE,F6,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
+TRX40 DESIGNARE,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
+TRX40 DESIGNARE,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+TRX40 DESIGNARE,F6,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+TRX40 DESIGNARE,F6,2,temperature,1,EC_TEMP2,,External #2,,same
+TRX40 DESIGNARE,F6,2,temperature,2,System 2,,System #2,,same
+TRX40 DESIGNARE,F6,2,fan,0,SYS_FAN5A_PUMP,,System Fan #5A / Pump,,same
+TRX40 DESIGNARE,F6,2,fan,1,SYS_FAN6A_PUMP,,System Fan #6A / Pump,,same
+TRX40 DESIGNARE,F6,2,fan,2,MOS_FAN,,MOS Fan,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 3 Pro-CF,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 3 Pro-CF,F4,1,temperature,0,System 1,,System #1,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,temperature,1,PCH,,PCH,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,temperature,2,CPU,,CPU,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 AORUS Gaming 3 Pro-CF,F4,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,voltage,1,Internal CPU Vcore,,Vcore,1,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 3 Pro-CF,F4,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 3 Pro-CF,F4,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,temperature,2,System 2,,System #2,,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 AORUS Gaming 3 Pro-CF,F4,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 AORUS Gaming 3-CF,F7,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 AORUS Gaming 3-CF,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS Gaming 3-CF,F7,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS Gaming 3-CF,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS Gaming 3-CF,F7,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS Gaming 3-CF,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS Gaming 3-CF,F7,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS Gaming 3-CF,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 3-CF,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 3-CF,F7,1,temperature,0,System 1,,System #1,,same
+X299 AORUS Gaming 3-CF,F7,1,temperature,1,PCH,,PCH,,same
+X299 AORUS Gaming 3-CF,F7,1,temperature,2,CPU,,CPU,,same
+X299 AORUS Gaming 3-CF,F7,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 AORUS Gaming 3-CF,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS Gaming 3-CF,F7,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS Gaming 3-CF,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS Gaming 3-CF,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS Gaming 3-CF,F7,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS Gaming 3-CF,F7,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 AORUS Gaming 3-CF,F7,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS Gaming 3-CF,F7,2,voltage,1,Internal CPU Vcore,1,Vcore,1,same
+X299 AORUS Gaming 3-CF,F7,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS Gaming 3-CF,F7,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS Gaming 3-CF,F7,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 AORUS Gaming 3-CF,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 3-CF,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 3-CF,F7,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 AORUS Gaming 3-CF,F7,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 AORUS Gaming 3-CF,F7,2,temperature,2,System 2,,System #2,,same
+X299 AORUS Gaming 3-CF,F7,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 AORUS Gaming 3-CF,F7,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 AORUS Gaming 3-CF,F7,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 AORUS Gaming 7,F8,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 AORUS Gaming 7,F8,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS Gaming 7,F8,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS Gaming 7,F8,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS Gaming 7,F8,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS Gaming 7,F8,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS Gaming 7,F8,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS Gaming 7,F8,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 7,F8,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 7,F8,1,temperature,0,System 1,,System #1,,same
+X299 AORUS Gaming 7,F8,1,temperature,1,PCH,,PCH,,same
+X299 AORUS Gaming 7,F8,1,temperature,2,CPU,,CPU,,same
+X299 AORUS Gaming 7,F8,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 AORUS Gaming 7,F8,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS Gaming 7,F8,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS Gaming 7,F8,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS Gaming 7,F8,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS Gaming 7,F8,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS Gaming 7,F8,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 AORUS Gaming 7,F8,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS Gaming 7,F8,2,voltage,1,Internal CPU Vcore,1,Vcore,1,same
+X299 AORUS Gaming 7,F8,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS Gaming 7,F8,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS Gaming 7,F8,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 AORUS Gaming 7,F8,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 7,F8,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 7,F8,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 AORUS Gaming 7,F8,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 AORUS Gaming 7,F8,2,temperature,2,System 2,,System #2,,same
+X299 AORUS Gaming 7,F8,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 AORUS Gaming 7,F8,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 AORUS Gaming 7,F8,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 AORUS Gaming 7 Pro,F2,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 AORUS Gaming 7 Pro,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS Gaming 7 Pro,F2,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS Gaming 7 Pro,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS Gaming 7 Pro,F2,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS Gaming 7 Pro,F2,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS Gaming 7 Pro,F2,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS Gaming 7 Pro,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 7 Pro,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 7 Pro,F2,1,temperature,0,System 1,,System #1,,same
+X299 AORUS Gaming 7 Pro,F2,1,temperature,1,PCH,,PCH,,same
+X299 AORUS Gaming 7 Pro,F2,1,temperature,2,CPU,,CPU,,same
+X299 AORUS Gaming 7 Pro,F2,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 AORUS Gaming 7 Pro,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS Gaming 7 Pro,F2,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS Gaming 7 Pro,F2,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS Gaming 7 Pro,F2,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS Gaming 7 Pro,F2,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS Gaming 7 Pro,F2,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 AORUS Gaming 7 Pro,F2,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS Gaming 7 Pro,F2,2,voltage,1,Internal CPU Vcore,1,Vcore,1,same
+X299 AORUS Gaming 7 Pro,F2,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS Gaming 7 Pro,F2,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS Gaming 7 Pro,F2,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 AORUS Gaming 7 Pro,F2,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 7 Pro,F2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 7 Pro,F2,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 AORUS Gaming 7 Pro,F2,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 AORUS Gaming 7 Pro,F2,2,temperature,2,System 2,,System #2,,same
+X299 AORUS Gaming 7 Pro,F2,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+X299 AORUS Gaming 7 Pro,F2,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 AORUS Gaming 7 Pro,F2,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 AORUS Gaming 9,F7,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 AORUS Gaming 9,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS Gaming 9,F7,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS Gaming 9,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS Gaming 9,F7,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS Gaming 9,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS Gaming 9,F7,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS Gaming 9,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 9,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 9,F7,1,temperature,0,System 1,,System #1,,same
+X299 AORUS Gaming 9,F7,1,temperature,1,PCH,,PCH,,same
+X299 AORUS Gaming 9,F7,1,temperature,2,CPU,,CPU,,same
+X299 AORUS Gaming 9,F7,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 AORUS Gaming 9,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS Gaming 9,F7,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS Gaming 9,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS Gaming 9,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS Gaming 9,F7,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS Gaming 9,F7,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 AORUS Gaming 9,F7,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS Gaming 9,F7,2,voltage,1,Internal CPU Vcore,1,Vcore,1,same
+X299 AORUS Gaming 9,F7,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS Gaming 9,F7,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS Gaming 9,F7,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 AORUS Gaming 9,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming 9,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming 9,F7,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 AORUS Gaming 9,F7,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 AORUS Gaming 9,F7,2,temperature,2,System 2,,System #2,,same
+X299 AORUS Gaming 9,F7,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 AORUS Gaming 9,F7,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 AORUS Gaming 9,F7,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 AORUS Gaming-CF,F3,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X299 AORUS Gaming-CF,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS Gaming-CF,F3,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS Gaming-CF,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS Gaming-CF,F3,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS Gaming-CF,F3,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS Gaming-CF,F3,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS Gaming-CF,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming-CF,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming-CF,F3,1,temperature,0,System 1,,System #1,,same
+X299 AORUS Gaming-CF,F3,1,temperature,1,PCH,,PCH,,same
+X299 AORUS Gaming-CF,F3,1,temperature,2,CPU,,CPU,,same
+X299 AORUS Gaming-CF,F3,1,temperature,3,PCIEX16,,PCIe x16,,same
+X299 AORUS Gaming-CF,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS Gaming-CF,F3,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS Gaming-CF,F3,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS Gaming-CF,F3,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS Gaming-CF,F3,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS Gaming-CF,F3,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS Gaming-CF,F3,2,voltage,1,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
+X299 AORUS Gaming-CF,F3,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS Gaming-CF,F3,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS Gaming-CF,F3,2,voltage,5,DDRVpp C/D,1.649,DDR VPP C/D,1.649,same
+X299 AORUS Gaming-CF,F3,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Gaming-CF,F3,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Gaming-CF,F3,2,temperature,0,PCIEX8,,PCIe x8,,same
+X299 AORUS Gaming-CF,F3,2,temperature,2,System 2,,System #2,,same
+X299 AORUS Gaming-CF,F3,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 AORUS MASTER,F2,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 AORUS MASTER,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS MASTER,F2,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS MASTER,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS MASTER,F2,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS MASTER,F2,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS MASTER,F2,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS MASTER,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS MASTER,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS MASTER,F2,1,temperature,0,System 1,,System #1,,same
+X299 AORUS MASTER,F2,1,temperature,1,PCH,,PCH,,same
+X299 AORUS MASTER,F2,1,temperature,2,CPU,,CPU,,same
+X299 AORUS MASTER,F2,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 AORUS MASTER,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS MASTER,F2,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS MASTER,F2,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS MASTER,F2,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS MASTER,F2,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS MASTER,F2,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 AORUS MASTER,F2,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS MASTER,F2,2,voltage,1,Internal CPU Vcore,1,Vcore,1,same
+X299 AORUS MASTER,F2,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS MASTER,F2,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS MASTER,F2,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 AORUS MASTER,F2,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS MASTER,F2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS MASTER,F2,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 AORUS MASTER,F2,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 AORUS MASTER,F2,2,temperature,2,System 2,,System #2,,same
+X299 AORUS MASTER,F2,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+X299 AORUS MASTER,F2,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 AORUS MASTER,F2,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Ultra Gaming Pro-CF,F3,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Ultra Gaming Pro-CF,F3,1,temperature,0,System 1,,System #1,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,temperature,1,PCH,,PCH,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,temperature,2,CPU,,CPU,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,voltage,1,Internal CPU Vcore,1,Vcore,1,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Ultra Gaming Pro-CF,F3,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Ultra Gaming Pro-CF,F3,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,temperature,2,System 2,,System #2,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 AORUS Ultra Gaming Pro-CF,F3,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,2,+12V,6,+12V,6,same
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Ultra Gaming-CF,F4,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Ultra Gaming-CF,F4,1,temperature,0,System 1,,System #1,,same
+X299 AORUS Ultra Gaming-CF,F4,1,temperature,1,PCH,,PCH,,same
+X299 AORUS Ultra Gaming-CF,F4,1,temperature,2,CPU,,CPU,,same
+X299 AORUS Ultra Gaming-CF,F4,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 AORUS Ultra Gaming-CF,F4,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 AORUS Ultra Gaming-CF,F4,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 AORUS Ultra Gaming-CF,F4,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 AORUS Ultra Gaming-CF,F4,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 AORUS Ultra Gaming-CF,F4,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 AORUS Ultra Gaming-CF,F4,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 AORUS Ultra Gaming-CF,F4,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 AORUS Ultra Gaming-CF,F4,2,voltage,1,Internal CPU Vcore,1,Vcore,1,same
+X299 AORUS Ultra Gaming-CF,F4,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 AORUS Ultra Gaming-CF,F4,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 AORUS Ultra Gaming-CF,F4,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 AORUS Ultra Gaming-CF,F4,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 AORUS Ultra Gaming-CF,F4,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 AORUS Ultra Gaming-CF,F4,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 AORUS Ultra Gaming-CF,F4,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 AORUS Ultra Gaming-CF,F4,2,temperature,2,System 2,,System #2,,same
+X299 AORUS Ultra Gaming-CF,F4,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 AORUS Ultra Gaming-CF,F4,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 AORUS Ultra Gaming-CF,F4,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 DESIGNARE EX-CF,F6,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 DESIGNARE EX-CF,F6,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 DESIGNARE EX-CF,F6,1,voltage,2,+12V,6,+12V,6,same
+X299 DESIGNARE EX-CF,F6,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 DESIGNARE EX-CF,F6,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 DESIGNARE EX-CF,F6,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 DESIGNARE EX-CF,F6,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 DESIGNARE EX-CF,F6,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 DESIGNARE EX-CF,F6,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 DESIGNARE EX-CF,F6,1,temperature,0,System 1,,System #1,,same
+X299 DESIGNARE EX-CF,F6,1,temperature,1,PCH,,PCH,,same
+X299 DESIGNARE EX-CF,F6,1,temperature,2,CPU,,CPU,,same
+X299 DESIGNARE EX-CF,F6,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 DESIGNARE EX-CF,F6,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 DESIGNARE EX-CF,F6,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 DESIGNARE EX-CF,F6,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 DESIGNARE EX-CF,F6,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 DESIGNARE EX-CF,F6,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 DESIGNARE EX-CF,F6,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 DESIGNARE EX-CF,F6,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 DESIGNARE EX-CF,F6,2,voltage,1,Internal CPU Vcore,,Vcore,1,same
+X299 DESIGNARE EX-CF,F6,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 DESIGNARE EX-CF,F6,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 DESIGNARE EX-CF,F6,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 DESIGNARE EX-CF,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 DESIGNARE EX-CF,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 DESIGNARE EX-CF,F6,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 DESIGNARE EX-CF,F6,2,temperature,1,EC_TEMP2,,External #2,,same
+X299 DESIGNARE EX-CF,F6,2,temperature,2,System 2,,System #2,,same
+X299 DESIGNARE EX-CF,F6,2,fan,0,System FAN 6 Pump,,System Fan #6 / Pump,,same
+X299 DESIGNARE EX-CF,F6,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 DESIGNARE EX-CF,F6,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 UD4 Pro-CF,F7,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 UD4 Pro-CF,F7,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 UD4 Pro-CF,F7,1,voltage,2,+12V,6,+12V,6,same
+X299 UD4 Pro-CF,F7,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 UD4 Pro-CF,F7,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 UD4 Pro-CF,F7,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 UD4 Pro-CF,F7,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 UD4 Pro-CF,F7,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 UD4 Pro-CF,F7,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 UD4 Pro-CF,F7,1,temperature,0,System 1,,System #1,,same
+X299 UD4 Pro-CF,F7,1,temperature,1,PCH,,PCH,,same
+X299 UD4 Pro-CF,F7,1,temperature,2,CPU,,CPU,,same
+X299 UD4 Pro-CF,F7,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 UD4 Pro-CF,F7,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 UD4 Pro-CF,F7,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 UD4 Pro-CF,F7,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 UD4 Pro-CF,F7,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 UD4 Pro-CF,F7,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 UD4 Pro-CF,F7,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 UD4 Pro-CF,F7,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 UD4 Pro-CF,F7,2,voltage,1,Internal CPU Vcore,,Vcore,1,same
+X299 UD4 Pro-CF,F7,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 UD4 Pro-CF,F7,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 UD4 Pro-CF,F7,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 UD4 Pro-CF,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 UD4 Pro-CF,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 UD4 Pro-CF,F7,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 UD4 Pro-CF,F7,2,temperature,2,System 2,,System #2,,same
+X299 UD4 Pro-CF,F7,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 UD4 Pro-CF,F7,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 UD4 Pro-CF,F7,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299 UD4-CF,F5,1,voltage,0,CPU Vcore,1,CPU VRIN,1,on purpose: VRIN with all CPUs of the X299 but two
+X299 UD4-CF,F5,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299 UD4-CF,F5,1,voltage,2,+12V,6,+12V,6,same
+X299 UD4-CF,F5,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299 UD4-CF,F5,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299 UD4-CF,F5,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299 UD4-CF,F5,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299 UD4-CF,F5,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 UD4-CF,F5,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 UD4-CF,F5,1,temperature,0,System 1,,System #1,,same
+X299 UD4-CF,F5,1,temperature,1,PCH,,PCH,,same
+X299 UD4-CF,F5,1,temperature,2,CPU,,CPU,,same
+X299 UD4-CF,F5,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299 UD4-CF,F5,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299 UD4-CF,F5,1,temperature,5,EC_TEMP1,,External #1,,same
+X299 UD4-CF,F5,1,fan,0,CPU Fan,,CPU Fan,,same
+X299 UD4-CF,F5,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299 UD4-CF,F5,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299 UD4-CF,F5,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299 UD4-CF,F5,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299 UD4-CF,F5,2,voltage,1,Internal CPU Vcore,1,Vcore,1,same
+X299 UD4-CF,F5,2,voltage,2,PCH Core,1,PCH Core,1,same
+X299 UD4-CF,F5,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299 UD4-CF,F5,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299 UD4-CF,F5,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 UD4-CF,F5,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 UD4-CF,F5,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299 UD4-CF,F5,2,temperature,2,System 2,,System #2,,same
+X299 UD4-CF,F5,2,fan,0,HPWR FAN Pump,,HPWR Fan / Pump,,same
+X299 UD4-CF,F5,2,fan,1,System FAN 5 Pump,,System Fan #5 / Pump,,same
+X299 UD4-CF,F5,2,fan,2,System 4 Fan,,System Fan #4,,same
+X299X AORUS MASTER,F2,1,voltage,0,CPU Vcore,1,Vcore,1,same
+X299X AORUS MASTER,F2,1,voltage,1,+3.3V,1.649,+3.3V,1.649,same
+X299X AORUS MASTER,F2,1,voltage,2,+12V,6,+12V,6,same
+X299X AORUS MASTER,F2,1,voltage,3,+5V,2.5,+5V,2.5,same
+X299X AORUS MASTER,F2,1,voltage,4,DRAM Channel C/D Voltage,1,DIMM C/D,1,same
+X299X AORUS MASTER,F2,1,voltage,5,CPU VCCSA,1,CPU System Agent,1,same
+X299X AORUS MASTER,F2,1,voltage,6,DRAM Voltage,1,DIMM A/B,1,same
+X299X AORUS MASTER,F2,1,voltage,7,,,+3V Standby,2,supply inside the chip
+X299X AORUS MASTER,F2,1,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299X AORUS MASTER,F2,1,temperature,0,System 1,,System #1,,same
+X299X AORUS MASTER,F2,1,temperature,1,PCH,,PCH,,same
+X299X AORUS MASTER,F2,1,temperature,2,CPU,,CPU,,same
+X299X AORUS MASTER,F2,1,temperature,3,PCIEX16_1,,PCIe x16 #1,,same
+X299X AORUS MASTER,F2,1,temperature,4,VRM MOS,,VRM MOS,,same
+X299X AORUS MASTER,F2,1,temperature,5,EC_TEMP1,,External #1,,same
+X299X AORUS MASTER,F2,1,fan,0,CPU Fan,,CPU Fan,,same
+X299X AORUS MASTER,F2,1,fan,1,System 1 Fan,,System Fan #1,,same
+X299X AORUS MASTER,F2,1,fan,2,System 2 Fan,,System Fan #2,,same
+X299X AORUS MASTER,F2,1,fan,3,System 3 Fan,,System Fan #3,,same
+X299X AORUS MASTER,F2,1,fan,4,CPU OPT Fan,,CPU Optional Fan,,same
+X299X AORUS MASTER,F2,2,voltage,4,CPU VCCIO,1,CPU VCCIO,1,same
+X299X AORUS MASTER,F2,2,voltage,5,CPU MESH Voltage,1,CPU Mesh,1,same
+X299X AORUS MASTER,F2,2,voltage,7,,,+3V Standby,2,supply inside the chip
+X299X AORUS MASTER,F2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299X AORUS MASTER,F2,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
+X299X AORUS MASTER,F2,2,temperature,1,EC_TEMP2,,External #2,,same
+X299X AORUS MASTER,F2,2,temperature,2,System 2,,System #2,,same
+X299X AORUS MASTER,F2,2,fan,0,System FAN 6 PUMP,,System Fan #6 / Pump,,same
+X299X AORUS MASTER,F2,2,fan,1,System FAN 5 PUMP,,System Fan #5 / Pump,,same
+X299X AORUS MASTER,F2,2,fan,2,System 4 Fan,,System Fan #4,,same
