@@ -6,7 +6,7 @@
                                               The board's name is in the BIOS, nothing else is needed
   python check.py "Z790 AORUS XTREME"         downloads that board's BIOS from Gigabyte's server
   python check.py --random 3                  the same for three boards by chance
-  --branch NAME                               another branch of github.com/gameshack/LibreHardwareMonitor than gb-board-names
+  --branch NAME                               a branch of github.com/gameshack/LibreHardwareMonitor instead of LibreHardwareMonitor's master
   --lhm DIR                                   a local checkout of LibreHardwareMonitor instead
 
 Needs Python 3.9 or newer. The voltage factors are small functions in the BIOS; to work them out, install the disassembler
@@ -39,7 +39,7 @@ except ImportError:
     capstone = None
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SOURCE = "https://raw.githubusercontent.com/gameshack/LibreHardwareMonitor/{}/"
+SOURCE = "https://raw.githubusercontent.com/{}/LibreHardwareMonitor/{}/"
 DEPENDS = "(depends on the model)"
 FOLDER = "LibreHardwareMonitorLib/Hardware/Motherboard/"
 KINDS = {1: "voltage", 2: "temperature", 3: "fan"}
@@ -366,7 +366,8 @@ VOLTAGES = {
     "CPU VCORE": "Vcore", "INTERNAL CPU VCORE": "Vcore", "P-CORE/E-CORE VOLTAGE": "Vcore", "CPU VCORE0": "Vcore #1", "CPU VCORE1": "Vcore #2",
     "CPU VCORE SOC": "Vcore SoC", "VCORE SOC": "Vcore SoC", "CPU VCORE MISC": "Vcore Misc", "CPU VAXG": "iGPU VAXG", "CPU VCCSA": "CPU System Agent",
     "CPU VCCIN AUX": "CPU Input Auxiliary", "CPU VDDP": "VDDP", "DRAM VOLTAGE": "DIMM", "VDD2 CPU": "CPU VDD2", "CPU MESH VOLTAGE": "CPU Mesh", "CHIPSET CORE": "Chipset Core", "CHIPSET CORE 2.5V": "Chipset Core +2.5V",
-    "PCH 1.8V": "PCH +1.8V", "PCH 0.82V": "PCH +0.82V", "PM VCC18": "PM_VCC18", "PM VDD1V": "PM_VDD1V"}
+    "PCH 1.8V": "PCH +1.8V", "PCH 0.82V": "PCH +0.82V", "CPU VDD18": "CPU VDD 1.8V", "CPU VDD18 S5": "CPU VDD 1.8V S5",
+    "PM VCC18": "PM VCC 1.8V", "PM VDD1V": "PM VDD 1V", "PM_CLDO12": "PM CLDO 1.2V", "PM_2V5": "PM 2.5V"}
 TEMPERATURES = {
     "SYSTEM 1": "System #1", "SYSTEM 2": "System #2", "2ND SYSTEM": "System #2", "VRM_TEMP1": "VRM MOS #1", "VRM_TEMP2": "VRM MOS #2", "VSOC MOS": "VSoC MOS",
     "PCIEX16": "PCIe x16", "PCIEX8": "PCIe x8", "PCIEX4": "PCIe x4", "PCIEX4_1": "PCIe x4 #1", "PCIEX16_1": "PCIe x16 #1", "PCIEX16_2": "PCIe x16 #2",
@@ -463,7 +464,7 @@ def source(folder, branch, name):
     if folder:
         with open(os.path.join(folder, FOLDER, name), encoding="utf-8-sig") as f:
             return f.read()
-    return get(SOURCE.format(branch) + FOLDER + name).decode("utf-8-sig")
+    return get((SOURCE.format("gameshack", branch) if branch else SOURCE.format("LibreHardwareMonitor", "master")) + FOLDER + name).decode("utf-8-sig")
 
 
 def number(x):
@@ -540,7 +541,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("what", nargs="*", metavar="FILE or BOARD")
     p.add_argument("--random", type=int, metavar="N")
-    p.add_argument("--branch", default="gb-board-names", metavar="NAME")
+    p.add_argument("--branch", metavar="NAME")
     p.add_argument("--lhm", metavar="DIR")
     p.add_argument("--folder", help=argparse.SUPPRESS)
     p.add_argument("--out", help=argparse.SUPPRESS)

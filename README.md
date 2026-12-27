@@ -1,6 +1,6 @@
 # Checking the sensor names of Gigabyte boards
 
-The branch [gb-board-names](https://github.com/gameshack/LibreHardwareMonitor/tree/gb-board-names) gives LibreHardwareMonitor (LHM) the sensor names of 884 more Gigabyte boards. They come from a table in each board's own BIOS. With the files here you can check any of them yourself.
+Since [#2718](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/pull/2718), LibreHardwareMonitor (LHM) has the sensor names of 884 more Gigabyte boards. They come from a table in each board's own BIOS. With the files here you can check any of them yourself.
 
 ## Check a BIOS file
 Download a BIOS from the board's support page on gigabyte.com, then:
@@ -30,10 +30,10 @@ You need Python 3.9 or newer. For the voltage factors also run `pip install caps
 | `python check.py "Z790 AORUS XTREME"` | downloads that board's BIOS from Gigabyte's server first |
 | `python check.py --random 3` | the same for three boards by chance |
 | `python check.py FILE --lhm DIR` | compares with a local checkout of LHM |
-| `python check.py FILE --branch gb-board-fixes` | compares with another branch of this fork |
+| `python check.py FILE --branch gb-board-fixes` | compares with a branch of this fork instead of LHM's master |
 
 ## Look it up without running anything
-- [inputs/](inputs) has the result for every input of every board, one table per commit of the branch.
+- [inputs/](inputs) has the result for every input of every board, one table per commit of the pull request.
 - [boards.csv](boards.csv) lists the 1,012 BIOS files with their download links and SHA-256. Gigabyte deletes old versions after a while, so some links will stop working.
 
 ## Result for all boards

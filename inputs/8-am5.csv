@@ -361,9 +361,9 @@ B650 AERO G,F42,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B650 AERO G,F42,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B650 AERO G,F42,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B650 AERO G,F42,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B650 AERO G,F42,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B650 AERO G,F42,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B650 AERO G,F42,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B650 AERO G,F42,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B650 AERO G,F42,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B650 AERO G,F42,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B650 AERO G,F42,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B650 AERO G,F42,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B650 AERO G,F42,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -391,9 +391,9 @@ B650 AORUS PRO AX,F42,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B650 AORUS PRO AX,F42,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B650 AORUS PRO AX,F42,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B650 AORUS PRO AX,F42,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B650 AORUS PRO AX,F42,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B650 AORUS PRO AX,F42,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B650 AORUS PRO AX,F42,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B650 AORUS PRO AX,F42,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B650 AORUS PRO AX,F42,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B650 AORUS PRO AX,F42,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B650 AORUS PRO AX,F42,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B650 AORUS PRO AX,F42,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B650 AORUS PRO AX,F42,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -632,9 +632,9 @@ B650E AORUS MASTER,F42,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B650E AORUS MASTER,F42,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B650E AORUS MASTER,F42,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B650E AORUS MASTER,F42,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B650E AORUS MASTER,F42,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B650E AORUS MASTER,F42,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B650E AORUS MASTER,F42,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B650E AORUS MASTER,F42,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B650E AORUS MASTER,F42,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B650E AORUS MASTER,F42,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B650E AORUS MASTER,F42,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B650E AORUS MASTER,F42,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B650E AORUS MASTER,F42,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -664,9 +664,9 @@ B650E AORUS PRO X USB4,F14,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B650E AORUS PRO X USB4,F14,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B650E AORUS PRO X USB4,F14,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B650E AORUS PRO X USB4,F14,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B650E AORUS PRO X USB4,F14,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B650E AORUS PRO X USB4,F14,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B650E AORUS PRO X USB4,F14,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B650E AORUS PRO X USB4,F14,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B650E AORUS PRO X USB4,F14,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B650E AORUS PRO X USB4,F14,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B650E AORUS PRO X USB4,F14,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B650E AORUS PRO X USB4,F14,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B650E AORUS PRO X USB4,F14,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -714,9 +714,9 @@ B650E AORUS TACHYON,F42,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B650E AORUS TACHYON,F42,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B650E AORUS TACHYON,F42,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B650E AORUS TACHYON,F42,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B650E AORUS TACHYON,F42,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B650E AORUS TACHYON,F42,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B650E AORUS TACHYON,F42,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B650E AORUS TACHYON,F42,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B650E AORUS TACHYON,F42,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B650E AORUS TACHYON,F42,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B650E AORUS TACHYON,F42,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B650E AORUS TACHYON,F42,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B650E AORUS TACHYON,F42,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -1900,9 +1900,9 @@ B850 AI TOP,FA3,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B850 AI TOP,FA3,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B850 AI TOP,FA3,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B850 AI TOP,FA3,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B850 AI TOP,FA3,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B850 AI TOP,FA3,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B850 AI TOP,FA3,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B850 AI TOP,FA3,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B850 AI TOP,FA3,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B850 AI TOP,FA3,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B850 AI TOP,FA3,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B850 AI TOP,FA3,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B850 AI TOP,FA3,2,temperature,0,PCIEX8,,PCIe x8,,same
@@ -1931,9 +1931,9 @@ B850 AI TOP,F3,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B850 AI TOP,F3,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B850 AI TOP,F3,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B850 AI TOP,F3,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B850 AI TOP,F3,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B850 AI TOP,F3,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B850 AI TOP,F3,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B850 AI TOP,F3,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B850 AI TOP,F3,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B850 AI TOP,F3,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B850 AI TOP,F3,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B850 AI TOP,F3,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B850 AI TOP,F3,2,temperature,0,PCIEX8,,PCIe x8,,same
@@ -1962,9 +1962,9 @@ B850 AI TOP,F13,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B850 AI TOP,F13,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B850 AI TOP,F13,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B850 AI TOP,F13,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B850 AI TOP,F13,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B850 AI TOP,F13,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B850 AI TOP,F13,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B850 AI TOP,F13,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B850 AI TOP,F13,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B850 AI TOP,F13,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B850 AI TOP,F13,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B850 AI TOP,F13,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B850 AI TOP,F13,2,temperature,0,PCIEX8,,PCIe x8,,same
@@ -2053,7 +2053,7 @@ B850 AORUS ELITE X3D,F2,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B850 AORUS ELITE X3D,F2,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B850 AORUS ELITE X3D,F2,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B850 AORUS ELITE X3D,F2,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B850 AORUS ELITE X3D,F2,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+B850 AORUS ELITE X3D,F2,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 B850 AORUS ELITE X3D,F2,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B850 AORUS ELITE X3D,F2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B850 AORUS ELITE X3D,F2,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -2102,9 +2102,9 @@ B850 AORUS STEALTH,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B850 AORUS STEALTH,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B850 AORUS STEALTH,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B850 AORUS STEALTH,F8,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B850 AORUS STEALTH,F8,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B850 AORUS STEALTH,F8,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B850 AORUS STEALTH,F8,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B850 AORUS STEALTH,F8,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B850 AORUS STEALTH,F8,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B850 AORUS STEALTH,F8,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B850 AORUS STEALTH,F8,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B850 AORUS STEALTH,F8,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B850 AORUS STEALTH,F8,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -2133,9 +2133,9 @@ B850 AORUS STEALTH ICE,FA7,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B850 AORUS STEALTH ICE,FA7,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B850 AORUS STEALTH ICE,FA7,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B850 AORUS STEALTH ICE,FA7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B850 AORUS STEALTH ICE,FA7,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B850 AORUS STEALTH ICE,FA7,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B850 AORUS STEALTH ICE,FA7,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B850 AORUS STEALTH ICE,FA7,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B850 AORUS STEALTH ICE,FA7,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B850 AORUS STEALTH ICE,FA7,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B850 AORUS STEALTH ICE,FA7,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B850 AORUS STEALTH ICE,FA7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B850 AORUS STEALTH ICE,FA7,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -2164,9 +2164,9 @@ B850 AORUS STEALTH ICE,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
 B850 AORUS STEALTH ICE,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
 B850 AORUS STEALTH ICE,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same
 B850 AORUS STEALTH ICE,F9,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-B850 AORUS STEALTH ICE,F9,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-B850 AORUS STEALTH ICE,F9,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-B850 AORUS STEALTH ICE,F9,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+B850 AORUS STEALTH ICE,F9,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+B850 AORUS STEALTH ICE,F9,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+B850 AORUS STEALTH ICE,F9,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 B850 AORUS STEALTH ICE,F9,2,voltage,7,,,+3V Standby,2,supply inside the chip
 B850 AORUS STEALTH ICE,F9,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 B850 AORUS STEALTH ICE,F9,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -2926,9 +2926,9 @@ X670E AORUS MASTER,F42,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X670E AORUS MASTER,F42,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X670E AORUS MASTER,F42,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X670E AORUS MASTER,F42,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X670E AORUS MASTER,F42,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-X670E AORUS MASTER,F42,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X670E AORUS MASTER,F42,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+X670E AORUS MASTER,F42,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+X670E AORUS MASTER,F42,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X670E AORUS MASTER,F42,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 X670E AORUS MASTER,F42,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X670E AORUS MASTER,F42,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X670E AORUS MASTER,F42,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -2958,9 +2958,9 @@ X670E AORUS PRO X,F40,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X670E AORUS PRO X,F40,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X670E AORUS PRO X,F40,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X670E AORUS PRO X,F40,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X670E AORUS PRO X,F40,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-X670E AORUS PRO X,F40,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X670E AORUS PRO X,F40,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+X670E AORUS PRO X,F40,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+X670E AORUS PRO X,F40,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X670E AORUS PRO X,F40,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 X670E AORUS PRO X,F40,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X670E AORUS PRO X,F40,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X670E AORUS PRO X,F40,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -2989,7 +2989,7 @@ X870 AORUS ELITE X3D,F5,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870 AORUS ELITE X3D,F5,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870 AORUS ELITE X3D,F5,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870 AORUS ELITE X3D,F5,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870 AORUS ELITE X3D,F5,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870 AORUS ELITE X3D,F5,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870 AORUS ELITE X3D,F5,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870 AORUS ELITE X3D,F5,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870 AORUS ELITE X3D,F5,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3018,7 +3018,7 @@ X870 AORUS ELITE X3D ICE,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870 AORUS ELITE X3D ICE,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870 AORUS ELITE X3D ICE,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870 AORUS ELITE X3D ICE,F8,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870 AORUS ELITE X3D ICE,F8,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870 AORUS ELITE X3D ICE,F8,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870 AORUS ELITE X3D ICE,F8,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870 AORUS ELITE X3D ICE,F8,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870 AORUS ELITE X3D ICE,F8,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3047,9 +3047,9 @@ X870 AORUS INFINITY,F1,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870 AORUS INFINITY,F1,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870 AORUS INFINITY,F1,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870 AORUS INFINITY,F1,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870 AORUS INFINITY,F1,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-X870 AORUS INFINITY,F1,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X870 AORUS INFINITY,F1,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+X870 AORUS INFINITY,F1,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+X870 AORUS INFINITY,F1,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X870 AORUS INFINITY,F1,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 X870 AORUS INFINITY,F1,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870 AORUS INFINITY,F1,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870 AORUS INFINITY,F1,2,temperature,0,PCIE x8,,PCIe x8,,same
@@ -3078,9 +3078,9 @@ X870 AORUS STEALTH,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870 AORUS STEALTH,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870 AORUS STEALTH,F6,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870 AORUS STEALTH,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870 AORUS STEALTH,F6,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-X870 AORUS STEALTH,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X870 AORUS STEALTH,F6,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+X870 AORUS STEALTH,F6,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+X870 AORUS STEALTH,F6,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X870 AORUS STEALTH,F6,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 X870 AORUS STEALTH,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870 AORUS STEALTH,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870 AORUS STEALTH,F6,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3109,9 +3109,9 @@ X870 AORUS STEALTH ICE,FA5,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870 AORUS STEALTH ICE,FA5,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870 AORUS STEALTH ICE,FA5,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870 AORUS STEALTH ICE,FA5,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870 AORUS STEALTH ICE,FA5,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-X870 AORUS STEALTH ICE,FA5,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X870 AORUS STEALTH ICE,FA5,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+X870 AORUS STEALTH ICE,FA5,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+X870 AORUS STEALTH ICE,FA5,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X870 AORUS STEALTH ICE,FA5,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 X870 AORUS STEALTH ICE,FA5,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870 AORUS STEALTH ICE,FA5,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870 AORUS STEALTH ICE,FA5,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3140,9 +3140,9 @@ X870 AORUS STEALTH ICE,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870 AORUS STEALTH ICE,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870 AORUS STEALTH ICE,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870 AORUS STEALTH ICE,F9,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870 AORUS STEALTH ICE,F9,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-X870 AORUS STEALTH ICE,F9,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X870 AORUS STEALTH ICE,F9,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+X870 AORUS STEALTH ICE,F9,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+X870 AORUS STEALTH ICE,F9,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X870 AORUS STEALTH ICE,F9,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 X870 AORUS STEALTH ICE,F9,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870 AORUS STEALTH ICE,F9,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870 AORUS STEALTH ICE,F9,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3171,9 +3171,9 @@ X870 AORUS TACHYON ICE,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870 AORUS TACHYON ICE,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870 AORUS TACHYON ICE,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870 AORUS TACHYON ICE,F9,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870 AORUS TACHYON ICE,F9,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-X870 AORUS TACHYON ICE,F9,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X870 AORUS TACHYON ICE,F9,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+X870 AORUS TACHYON ICE,F9,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+X870 AORUS TACHYON ICE,F9,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X870 AORUS TACHYON ICE,F9,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 X870 AORUS TACHYON ICE,F9,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870 AORUS TACHYON ICE,F9,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870 AORUS TACHYON ICE,F9,2,temperature,0,PCIE x8,,PCIe x8,,same
@@ -3282,7 +3282,7 @@ X870E AERO X3D DARK WOOD,F2,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AERO X3D DARK WOOD,F2,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AERO X3D DARK WOOD,F2,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AERO X3D DARK WOOD,F2,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AERO X3D DARK WOOD,F2,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AERO X3D DARK WOOD,F2,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AERO X3D DARK WOOD,F2,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AERO X3D DARK WOOD,F2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AERO X3D DARK WOOD,F2,2,temperature,0,PCIE x8,,PCIe x8,,same
@@ -3311,7 +3311,7 @@ X870E AERO X3D WOOD,F5,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AERO X3D WOOD,F5,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AERO X3D WOOD,F5,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AERO X3D WOOD,F5,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AERO X3D WOOD,F5,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AERO X3D WOOD,F5,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AERO X3D WOOD,F5,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AERO X3D WOOD,F5,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AERO X3D WOOD,F5,2,temperature,0,PCIE x8,,PCIe x8,,same
@@ -3440,7 +3440,7 @@ X870E AORUS ELITE X3D,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AORUS ELITE X3D,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AORUS ELITE X3D,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AORUS ELITE X3D,F8,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AORUS ELITE X3D,F8,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AORUS ELITE X3D,F8,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AORUS ELITE X3D,F8,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AORUS ELITE X3D,F8,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AORUS ELITE X3D,F8,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3469,7 +3469,7 @@ X870E AORUS ELITE X3D ICE,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AORUS ELITE X3D ICE,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AORUS ELITE X3D ICE,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AORUS ELITE X3D ICE,F8,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AORUS ELITE X3D ICE,F8,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AORUS ELITE X3D ICE,F8,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AORUS ELITE X3D ICE,F8,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AORUS ELITE X3D ICE,F8,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AORUS ELITE X3D ICE,F8,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3498,9 +3498,9 @@ X870E AORUS MASTER,F13,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AORUS MASTER,F13,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AORUS MASTER,F13,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AORUS MASTER,F13,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AORUS MASTER,F13,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
-X870E AORUS MASTER,F13,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X870E AORUS MASTER,F13,2,voltage,5,PM VDD1V,1,PM_VDD1V,1,same
+X870E AORUS MASTER,F13,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
+X870E AORUS MASTER,F13,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X870E AORUS MASTER,F13,2,voltage,5,PM VDD1V,1,PM VDD 1V,1,same
 X870E AORUS MASTER,F13,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AORUS MASTER,F13,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AORUS MASTER,F13,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3529,7 +3529,7 @@ X870E AORUS MASTER X3D,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AORUS MASTER X3D,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AORUS MASTER X3D,F6,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AORUS MASTER X3D,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AORUS MASTER X3D,F6,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AORUS MASTER X3D,F6,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AORUS MASTER X3D,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AORUS MASTER X3D,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AORUS MASTER X3D,F6,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3560,7 +3560,7 @@ X870E AORUS MASTER X3D ICE,F9,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AORUS MASTER X3D ICE,F9,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AORUS MASTER X3D ICE,F9,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AORUS MASTER X3D ICE,F9,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AORUS MASTER X3D ICE,F9,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AORUS MASTER X3D ICE,F9,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AORUS MASTER X3D ICE,F9,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AORUS MASTER X3D ICE,F9,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AORUS MASTER X3D ICE,F9,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3591,7 +3591,7 @@ X870E AORUS PRO X3D,F6,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AORUS PRO X3D,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AORUS PRO X3D,F6,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AORUS PRO X3D,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AORUS PRO X3D,F6,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AORUS PRO X3D,F6,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AORUS PRO X3D,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AORUS PRO X3D,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AORUS PRO X3D,F6,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3620,7 +3620,7 @@ X870E AORUS PRO X3D ICE,F8,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AORUS PRO X3D ICE,F8,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AORUS PRO X3D ICE,F8,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AORUS PRO X3D ICE,F8,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AORUS PRO X3D ICE,F8,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AORUS PRO X3D ICE,F8,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AORUS PRO X3D ICE,F8,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AORUS PRO X3D ICE,F8,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AORUS PRO X3D ICE,F8,2,temperature,0,PCIEX4,,PCIe x4,,same
@@ -3649,7 +3649,7 @@ X870E AORUS XTREME X3D AI TOP,F7,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E AORUS XTREME X3D AI TOP,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E AORUS XTREME X3D AI TOP,F7,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E AORUS XTREME X3D AI TOP,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E AORUS XTREME X3D AI TOP,F7,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E AORUS XTREME X3D AI TOP,F7,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E AORUS XTREME X3D AI TOP,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E AORUS XTREME X3D AI TOP,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E AORUS XTREME X3D AI TOP,F7,2,temperature,0,PCIE x8,,PCIe x8,,same
@@ -3702,7 +3702,7 @@ X870E EAGLE X3D WIFI7,F5,1,fan,1,SYS_FAN1,,System Fan #1,,same
 X870E EAGLE X3D WIFI7,F5,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X870E EAGLE X3D WIFI7,F5,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X870E EAGLE X3D WIFI7,F5,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
-X870E EAGLE X3D WIFI7,F5,2,voltage,2,PM VCC18,1,PM_VCC18,1,same
+X870E EAGLE X3D WIFI7,F5,2,voltage,2,PM VCC18,1,PM VCC 1.8V,1,same
 X870E EAGLE X3D WIFI7,F5,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X870E EAGLE X3D WIFI7,F5,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X870E EAGLE X3D WIFI7,F5,2,temperature,0,PCIEX4,,PCIe x4,,same

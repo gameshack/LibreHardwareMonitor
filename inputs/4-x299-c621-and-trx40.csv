@@ -53,7 +53,7 @@ TRX40 AORUS MASTER,F7,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this he
 TRX40 AORUS MASTER,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX40 AORUS MASTER,F7,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
 TRX40 AORUS MASTER,F7,2,voltage,2,Chipset Core,1,Chipset Core,1,same
-TRX40 AORUS MASTER,F7,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS MASTER,F7,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 TRX40 AORUS MASTER,F7,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
 TRX40 AORUS MASTER,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX40 AORUS MASTER,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -85,7 +85,7 @@ TRX40 AORUS MASTER,FD,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this he
 TRX40 AORUS MASTER,FD,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX40 AORUS MASTER,FD,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
 TRX40 AORUS MASTER,FD,2,voltage,2,Chipset Core,1,Chipset Core,1,same
-TRX40 AORUS MASTER,FD,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS MASTER,FD,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 TRX40 AORUS MASTER,FD,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
 TRX40 AORUS MASTER,FD,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX40 AORUS MASTER,FD,2,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -117,7 +117,7 @@ TRX40 AORUS PRO WIFI,F6,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this 
 TRX40 AORUS PRO WIFI,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX40 AORUS PRO WIFI,F6,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
 TRX40 AORUS PRO WIFI,F6,2,voltage,2,Chipset Core,1,Chipset Core,1,same
-TRX40 AORUS PRO WIFI,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS PRO WIFI,F6,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 TRX40 AORUS PRO WIFI,F6,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
 TRX40 AORUS PRO WIFI,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX40 AORUS PRO WIFI,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -149,7 +149,7 @@ TRX40 AORUS XTREME,F6,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this he
 TRX40 AORUS XTREME,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX40 AORUS XTREME,F6,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
 TRX40 AORUS XTREME,F6,2,voltage,2,Chipset Core,1,Chipset Core,1,same
-TRX40 AORUS XTREME,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS XTREME,F6,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 TRX40 AORUS XTREME,F6,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
 TRX40 AORUS XTREME,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX40 AORUS XTREME,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -181,7 +181,7 @@ TRX40 AORUS XTREME,FD,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this he
 TRX40 AORUS XTREME,FD,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX40 AORUS XTREME,FD,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
 TRX40 AORUS XTREME,FD,2,voltage,2,Chipset Core,1,Chipset Core,1,same
-TRX40 AORUS XTREME,FD,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 AORUS XTREME,FD,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 TRX40 AORUS XTREME,FD,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
 TRX40 AORUS XTREME,FD,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX40 AORUS XTREME,FD,2,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -213,7 +213,7 @@ TRX40 DESIGNARE,F6,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this heade
 TRX40 DESIGNARE,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX40 DESIGNARE,F6,2,voltage,1,DDRVPP Channel A/B Voltage,1.649,DDR VPP A/B,1.649,same
 TRX40 DESIGNARE,F6,2,voltage,2,Chipset Core,1,Chipset Core,1,same
-TRX40 DESIGNARE,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+TRX40 DESIGNARE,F6,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 TRX40 DESIGNARE,F6,2,voltage,5,DDRVPP Channel C/D Voltage,1.649,DDR VPP C/D,1.649,same
 TRX40 DESIGNARE,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX40 DESIGNARE,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip

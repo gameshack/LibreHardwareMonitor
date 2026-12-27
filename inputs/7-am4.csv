@@ -1361,7 +1361,7 @@ X470 AORUS GAMING 5 WIFI-CF,F64,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X470 AORUS GAMING 5 WIFI-CF,F64,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
 X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
 X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X470 AORUS GAMING 5 WIFI-CF,F64,2,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1393,7 +1393,7 @@ X470 AORUS GAMING 7 WIFI-50-CF,F64,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X470 AORUS GAMING 7 WIFI-50-CF,F64,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
 X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,5,CHIPSET CORE 2.5V,1.649,Chipset Core +2.5V,1.649,same
 X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X470 AORUS GAMING 7 WIFI-50-CF,F64,2,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1425,7 +1425,7 @@ X470 AORUS ULTRA GAMING-CF,F64,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X470 AORUS ULTRA GAMING-CF,F64,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X470 AORUS ULTRA GAMING-CF,F64,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
 X470 AORUS ULTRA GAMING-CF,F64,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X470 AORUS ULTRA GAMING-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
+X470 AORUS ULTRA GAMING-CF,F64,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
 X470 AORUS ULTRA GAMING-CF,F64,2,voltage,5,DDRVpp A/B,1.649,DDR VPP A/B,1.649,same
 X470 AORUS ULTRA GAMING-CF,F64,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X470 AORUS ULTRA GAMING-CF,F64,2,voltage,8,,,CMOS Battery,2,supply inside the chip
@@ -1497,8 +1497,8 @@ X570 AORUS PRO WIFI,F38,1,fan,3,SYS_FAN3,,PCH Fan,,on purpose: Setup calls this 
 X570 AORUS PRO WIFI,F38,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X570 AORUS PRO WIFI,F38,2,voltage,1,DDRVtt A/B,1,DDR VTT A/B,1,same
 X570 AORUS PRO WIFI,F38,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X570 AORUS PRO WIFI,F38,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X570 AORUS PRO WIFI,F38,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570 AORUS PRO WIFI,F38,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X570 AORUS PRO WIFI,F38,2,voltage,5,PM_CLDO12,1,PM CLDO 1.2V,1,same
 X570 AORUS PRO WIFI,F38,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 AORUS PRO WIFI,F38,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 AORUS PRO WIFI,F38,2,temperature,0,PCIEX8,,PCIe x8,,same
@@ -1529,8 +1529,8 @@ X570 AORUS XTREME,F38,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X570 AORUS XTREME,F38,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X570 AORUS XTREME,F38,2,voltage,1,DDRVtt A/B,1,Voltage #2,1,only numbered
 X570 AORUS XTREME,F38,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X570 AORUS XTREME,F38,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X570 AORUS XTREME,F38,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570 AORUS XTREME,F38,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X570 AORUS XTREME,F38,2,voltage,5,PM_CLDO12,1,PM CLDO 1.2V,1,same
 X570 AORUS XTREME,F38,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 AORUS XTREME,F38,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 AORUS XTREME,F38,2,temperature,0,PCIEX8,,PCIe x8,,same
@@ -1560,8 +1560,8 @@ X570 AORUS XTREME,FF,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X570 AORUS XTREME,FF,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X570 AORUS XTREME,FF,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X570 AORUS XTREME,FF,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X570 AORUS XTREME,FF,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X570 AORUS XTREME,FF,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570 AORUS XTREME,FF,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X570 AORUS XTREME,FF,2,voltage,5,PM_CLDO12,1,PM CLDO 1.2V,1,same
 X570 AORUS XTREME,FF,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X570 AORUS XTREME,FF,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570 AORUS XTREME,FF,2,temperature,0,PCIEX8,,PCIe x8,,same
@@ -1627,8 +1627,8 @@ X570S AERO G,F6,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X570S AERO G,F6,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X570S AERO G,F6,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X570S AERO G,F6,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X570S AERO G,F6,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X570S AERO G,F6,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570S AERO G,F6,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X570S AERO G,F6,2,voltage,5,PM_CLDO12,1,PM CLDO 1.2V,1,same
 X570S AERO G,F6,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X570S AERO G,F6,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570S AERO G,F6,2,temperature,0,PCIEX8,,PCIe x8,,same
@@ -1700,8 +1700,8 @@ X570S AORUS MASTER,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X570S AORUS MASTER,F7,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X570S AORUS MASTER,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X570S AORUS MASTER,F7,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X570S AORUS MASTER,F7,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X570S AORUS MASTER,F7,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570S AORUS MASTER,F7,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X570S AORUS MASTER,F7,2,voltage,5,PM_CLDO12,1,PM CLDO 1.2V,1,same
 X570S AORUS MASTER,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X570S AORUS MASTER,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570S AORUS MASTER,F7,2,temperature,0,PCIEX8,,PCIe x8,,same
@@ -1733,8 +1733,8 @@ X570S AORUS PRO AX,F7,1,fan,2,SYS_FAN2,,System Fan #2,,same
 X570S AORUS PRO AX,F7,1,fan,3,SYS_FAN3,,System Fan #3,,same
 X570S AORUS PRO AX,F7,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 X570S AORUS PRO AX,F7,2,voltage,2,CHIPSET Core,1,Chipset Core,1,same
-X570S AORUS PRO AX,F7,2,voltage,4,CPU VDD18,1,CPU VDD18,1,same
-X570S AORUS PRO AX,F7,2,voltage,5,PM_CLDO12,1,PM_CLDO12,1,same
+X570S AORUS PRO AX,F7,2,voltage,4,CPU VDD18,1,CPU VDD 1.8V,1,same
+X570S AORUS PRO AX,F7,2,voltage,5,PM_CLDO12,1,PM CLDO 1.2V,1,same
 X570S AORUS PRO AX,F7,2,voltage,7,,,+3V Standby,2,supply inside the chip
 X570S AORUS PRO AX,F7,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 X570S AORUS PRO AX,F7,2,temperature,0,PCIEX8,,PCIe x8,,same

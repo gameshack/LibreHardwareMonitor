@@ -19,7 +19,7 @@ TRX50 AERO D,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
 TRX50 AERO D,F11,1,fan,3,SYS_FAN3,,System Fan #3,,same
 TRX50 AERO D,F11,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX50 AERO D,F11,2,voltage,2,CPU VDD11 S3,1,CPU VDD11 S3,1,same
-TRX50 AERO D,F11,2,voltage,4,CPU VDD18 S5,1,CPU VDD18 S5,1,same
+TRX50 AERO D,F11,2,voltage,4,CPU VDD18 S5,1,CPU VDD 1.8V S5,1,same
 TRX50 AERO D,F11,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX50 AERO D,F11,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 TRX50 AERO D,F11,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
@@ -50,7 +50,7 @@ TRX50 AERO D,FA2,1,fan,2,SYS_FAN2,,System Fan #2,,same
 TRX50 AERO D,FA2,1,fan,3,SYS_FAN3,,System Fan #3,,same
 TRX50 AERO D,FA2,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX50 AERO D,FA2,2,voltage,2,CPU VDD11 S3,1,CPU VDD11 S3,1,same
-TRX50 AERO D,FA2,2,voltage,4,CPU VDD18 S5,1,CPU VDD18 S5,1,same
+TRX50 AERO D,FA2,2,voltage,4,CPU VDD18 S5,1,CPU VDD 1.8V S5,1,same
 TRX50 AERO D,FA2,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX50 AERO D,FA2,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 TRX50 AERO D,FA2,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
@@ -81,7 +81,7 @@ TRX50 AI TOP,FA,1,fan,2,SYS_FAN2,,System Fan #2,,same
 TRX50 AI TOP,FA,1,fan,3,PCH_FAN,,PCH Fan,,same
 TRX50 AI TOP,FA,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX50 AI TOP,FA,2,voltage,2,CPU VDD11 S3,1,CPU VDD11 S3,1,same
-TRX50 AI TOP,FA,2,voltage,4,CPU VDD18 S5,1,CPU VDD18 S5,1,same
+TRX50 AI TOP,FA,2,voltage,4,CPU VDD18 S5,1,CPU VDD 1.8V S5,1,same
 TRX50 AI TOP,FA,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX50 AI TOP,FA,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 TRX50 AI TOP,FA,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
@@ -113,7 +113,7 @@ TRX50 AI TOP,F11,1,fan,2,SYS_FAN2,,System Fan #2,,same
 TRX50 AI TOP,F11,1,fan,3,PCH_FAN,,PCH Fan,,same
 TRX50 AI TOP,F11,1,fan,4,CPU_OPT,,CPU Optional Fan,,same
 TRX50 AI TOP,F11,2,voltage,2,CPU VDD11 S3,1,CPU VDD11 S3,1,same
-TRX50 AI TOP,F11,2,voltage,4,CPU VDD18 S5,1,CPU VDD18 S5,1,same
+TRX50 AI TOP,F11,2,voltage,4,CPU VDD18 S5,1,CPU VDD 1.8V S5,1,same
 TRX50 AI TOP,F11,2,voltage,7,,,+3V Standby,2,supply inside the chip
 TRX50 AI TOP,F11,2,voltage,8,,,CMOS Battery,2,supply inside the chip
 TRX50 AI TOP,F11,2,temperature,0,PCIEX16_2,,PCIe x16 #2,,same
