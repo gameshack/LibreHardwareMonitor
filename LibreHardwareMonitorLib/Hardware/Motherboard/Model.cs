@@ -1874,6 +1874,18 @@ public enum Model
     // Nbook
     EM_APX938_V2_0, // Nbook HX laptop, AMD Ryzen 9 6900HX
 
+    // NZXT
+    N5_Z690,
+    N7_B550,
+    N7_B650E,
+    N7_B850,
+    N7_Z490,
+    N7_Z590,
+    N7_Z690,
+    N7_Z790,
+    N7_Z890,
+    N9_Z890,
+
     // Unknown
     Unknown
 }
