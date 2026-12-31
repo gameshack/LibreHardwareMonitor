@@ -10853,6 +10853,215 @@ internal sealed class SuperIOHardware : Hardware
                 }
 
                 break;
+            case Manufacturer.Maxsun when model is // NCT5584D
+                Model.MS_B850M_I_CAFE_II:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("DIMM", 1));
+                v.Add(new Voltage("AVCC", 2, 34, 34));
+                v.Add(new Voltage("+3.3V", 3, 34, 34));
+                v.Add(new Voltage("CPU SoC", 4));
+                v.Add(new Voltage("Voltage #6", 5, true));
+                v.Add(new Voltage("Voltage #7", 6, true));
+                v.Add(new Voltage("+3V Standby", 7, 34, 34));
+                v.Add(new Voltage("CMOS Battery", 8, 34, 34));
+                v.Add(new Voltage("Voltage #10", 9, true));
+                v.Add(new Voltage("Voltage #11", 10, true));
+                v.Add(new Voltage("Voltage #12", 11, true));
+                v.Add(new Voltage("+1.8V", 12));
+                v.Add(new Voltage("Voltage #14", 13, true));
+                v.Add(new Voltage("Voltage #15", 14, true));
+                t.Add(new Temperature("CPU Core", 0));
+                t.Add(new Temperature("VRM", 1));
+                t.Add(new Temperature("Temperature #2", 2));
+                t.Add(new Temperature("Temperature #3", 3));
+                t.Add(new Temperature("Temperature #4", 4));
+                t.Add(new Temperature("Temperature #5", 5));
+                t.Add(new Temperature("System", 6));
+                f.Add(new Fan("Pump Fan", 0));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("System Fan #1", 2));
+                f.Add(new Fan("System Fan #2", 6));
+                c.Add(new Control("Pump Fan", 0));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("System Fan #1", 2));
+                c.Add(new Control("System Fan #2", 6));
+
+                break;
+
+            case Manufacturer.Maxsun when model is // NCT5584D
+                Model.MS_CHALLENGER_B850M_B or
+                Model.MS_CHALLENGER_B850M_P:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("DIMM", 1));
+                v.Add(new Voltage("AVCC", 2, 34, 34));
+                v.Add(new Voltage("+3.3V", 3, 34, 34));
+                v.Add(new Voltage("CPU SoC", 4));
+                v.Add(new Voltage("Voltage #6", 5, true));
+                v.Add(new Voltage("Voltage #7", 6, true));
+                v.Add(new Voltage("+3V Standby", 7, 34, 34));
+                v.Add(new Voltage("CMOS Battery", 8, 34, 34));
+                v.Add(new Voltage("Voltage #10", 9, true));
+                v.Add(new Voltage("Voltage #11", 10, true));
+                v.Add(new Voltage("Voltage #12", 11, true));
+                v.Add(new Voltage("+1.8V Standby", 12));
+                v.Add(new Voltage("Voltage #14", 13, true));
+                v.Add(new Voltage("Voltage #15", 14, true));
+                t.Add(new Temperature("CPU Core", 0));
+                t.Add(new Temperature("Temperature #1", 1));
+                t.Add(new Temperature("Temperature #2", 2));
+                t.Add(new Temperature("Temperature #3", 3));
+                t.Add(new Temperature("Temperature #4", 4));
+                t.Add(new Temperature("Temperature #5", 5));
+                t.Add(new Temperature("System", 6));
+                f.Add(new Fan("Pump Fan", 0));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("System Fan #1", 2));
+                f.Add(new Fan("System Fan #2", 6));
+                c.Add(new Control("Pump Fan", 0));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("System Fan #1", 2));
+                c.Add(new Control("System Fan #2", 6));
+
+                break;
+
+            case Manufacturer.Maxsun when model is // NCT5584D
+                Model.MS_ESPORT_B850MPRO_WIFI6E:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("+5V", 1, 402, 100));
+                v.Add(new Voltage("AVCC", 2, 34, 34));
+                v.Add(new Voltage("+3.3V", 3, 34, 34));
+                v.Add(new Voltage("+12V", 4, 10, 1));
+                v.Add(new Voltage("DIMM", 5));
+                v.Add(new Voltage("Voltage #7", 6, true));
+                v.Add(new Voltage("+3V Standby", 7, 34, 34));
+                v.Add(new Voltage("CMOS Battery", 8, 34, 34));
+                v.Add(new Voltage("Voltage #10", 9, true));
+                v.Add(new Voltage("Voltage #11", 10, true));
+                v.Add(new Voltage("Voltage #12", 11, true));
+                v.Add(new Voltage("CPU SoC", 12));
+                v.Add(new Voltage("Voltage #14", 13, true));
+                v.Add(new Voltage("Voltage #15", 14, true));
+                t.Add(new Temperature("CPU Core", 0));
+                t.Add(new Temperature("CPU Socket", 1));
+                t.Add(new Temperature("Temperature #2", 2));
+                t.Add(new Temperature("Temperature #3", 3));
+                t.Add(new Temperature("Temperature #4", 4));
+                t.Add(new Temperature("Temperature #5", 5));
+                t.Add(new Temperature("System", 6));
+                f.Add(new Fan("System Fan #1", 0));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("Pump Fan", 2));
+                f.Add(new Fan("System Fan #2", 6));
+                c.Add(new Control("System Fan #1", 0));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("Pump Fan", 2));
+                c.Add(new Control("System Fan #2", 6));
+
+                break;
+
+            case Manufacturer.Maxsun when model is // NCT5585D
+                Model.MS_ESPORT_B860M_WIFI:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("+5V", 1, 39, 10));
+                v.Add(new Voltage("AVCC", 2, 34, 34));
+                v.Add(new Voltage("+3.3V", 3, 34, 34));
+                v.Add(new Voltage("+12V", 4, 11, 1));
+                v.Add(new Voltage("Voltage #6", 5, true));
+                v.Add(new Voltage("Voltage #7", 6, true));
+                v.Add(new Voltage("+3V Standby", 7, 34, 34));
+                v.Add(new Voltage("CMOS Battery", 8, 34, 34));
+                v.Add(new Voltage("CPU VCCIO", 9, 34, 34));
+                v.Add(new Voltage("Voltage #11", 10, true));
+                v.Add(new Voltage("Voltage #12", 11, true));
+                v.Add(new Voltage("+5V Dual", 12, 39, 10));
+                v.Add(new Voltage("Voltage #14", 13, true));
+                v.Add(new Voltage("CPU VDD2", 14));
+                t.Add(new Temperature("CPU Core", 0));
+                t.Add(new Temperature("System", 1));
+                t.Add(new Temperature("Temperature #2", 2));
+                t.Add(new Temperature("Temperature #3", 3));
+                t.Add(new Temperature("Temperature #4", 4));
+                t.Add(new Temperature("Temperature #5", 5));
+                t.Add(new Temperature("Temperature #6", 6));
+                f.Add(new Fan("System Fan #1", 0));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("System Fan #2", 5));
+                f.Add(new Fan("Pump Fan", 6));
+                c.Add(new Control("System Fan #1", 0));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("System Fan #2", 5));
+                c.Add(new Control("Pump Fan", 6));
+
+                break;
+
+            case Manufacturer.Maxsun when model is // NCT5585D
+                Model.MS_H810M_ECO_X2:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("+5V", 1, 39, 10));
+                v.Add(new Voltage("AVCC", 2, 34, 34));
+                v.Add(new Voltage("+3.3V", 3, 34, 34));
+                v.Add(new Voltage("+12V", 4, 11, 1));
+                v.Add(new Voltage("Voltage #6", 5, true));
+                v.Add(new Voltage("Voltage #7", 6, true));
+                v.Add(new Voltage("+3V Standby", 7, 34, 34));
+                v.Add(new Voltage("CMOS Battery", 8, 34, 34));
+                v.Add(new Voltage("CPU VCCIO", 9, 34, 34));
+                v.Add(new Voltage("Voltage #11", 10, true));
+                v.Add(new Voltage("Voltage #12", 11, true));
+                v.Add(new Voltage("+5V Dual", 12, 39, 10));
+                v.Add(new Voltage("Voltage #14", 13, true));
+                v.Add(new Voltage("CPU VDD2", 14));
+                t.Add(new Temperature("CPU Core", 0));
+                t.Add(new Temperature("System", 1));
+                t.Add(new Temperature("Temperature #2", 2));
+                t.Add(new Temperature("Temperature #3", 3));
+                t.Add(new Temperature("Temperature #4", 4));
+                t.Add(new Temperature("Temperature #5", 5));
+                t.Add(new Temperature("Temperature #6", 6));
+                f.Add(new Fan("System Fan #1", 0));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("System Fan #2", 5));
+                c.Add(new Control("System Fan #1", 0));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("System Fan #2", 5));
+
+                break;
+
+            case Manufacturer.Maxsun when model is // NCT5585D
+                Model.MS_H610M_ECO_X1:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("+5V", 1, 39, 10));
+                v.Add(new Voltage("AVCC", 2, 34, 34));
+                v.Add(new Voltage("3VCC", 3, 34, 34));
+                v.Add(new Voltage("+3.3V", 4, 22, 10));
+                v.Add(new Voltage("Voltage #6", 5, true));
+                v.Add(new Voltage("Voltage #7", 6, true));
+                v.Add(new Voltage("+3V Standby", 7, 34, 34));
+                v.Add(new Voltage("CMOS Battery", 8, 34, 34));
+                v.Add(new Voltage("Voltage #10", 9, true));
+                v.Add(new Voltage("Voltage #11", 10, true));
+                v.Add(new Voltage("Voltage #12", 11, true));
+                v.Add(new Voltage("PCH Primary", 12));
+                v.Add(new Voltage("Voltage #14", 13, true));
+                v.Add(new Voltage("Voltage #15", 14, true));
+                t.Add(new Temperature("CPU Core", 0));
+                t.Add(new Temperature("Temperature #1", 1));
+                t.Add(new Temperature("Temperature #2", 2));
+                t.Add(new Temperature("Temperature #3", 3));
+                t.Add(new Temperature("Temperature #4", 4));
+                t.Add(new Temperature("Temperature #5", 5));
+                t.Add(new Temperature("Temperature #6", 6));
+                f.Add(new Fan("System Fan", 0));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("Fan #6", 5));
+                f.Add(new Fan("Fan #7", 6));
+                c.Add(new Control("System Fan", 0));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("Fan #6", 5));
+                c.Add(new Control("Fan #7", 6));
+
+                break;
+
             case Manufacturer.MSI:
                 switch (model)
                 {

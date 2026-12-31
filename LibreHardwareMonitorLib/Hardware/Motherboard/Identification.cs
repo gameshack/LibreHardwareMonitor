@@ -2658,16 +2658,30 @@ internal class Identification
                 return Model.MS_B760M_GAMING_WIFI_ACE_D4;
             case var _ when name.Equals("MS-B850M I-CAFE", StringComparison.OrdinalIgnoreCase):
                 return Model.MS_B850M_I_CAFE;
+            case var _ when name.Equals("MS-B850M I-CAFE II", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_B850M_I_CAFE_II;
             case var _ when name.Equals("MS-Challenger A520M-K WIFI ARGB", StringComparison.OrdinalIgnoreCase):
                 return Model.MS_CHALLENGER_A520M_K_WIFI_ARGB;
             case var _ when name.Equals("MS-Challenger B650M WIFI ICE", StringComparison.OrdinalIgnoreCase):
                 return Model.MS_CHALLENGER_B650M_WIFI_ICE;
             case var _ when name.Equals("MS-Challenger B760M D4", StringComparison.OrdinalIgnoreCase):
                 return Model.MS_CHALLENGER_B760M_D4;
+            case var _ when name.Equals("MS-Challenger B850M-B", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_CHALLENGER_B850M_B;
+            case var _ when name.Equals("MS-Challenger B850M-P", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_CHALLENGER_B850M_P;
             case var _ when name.Equals("MS-eSport B650ITX", StringComparison.OrdinalIgnoreCase):
                 return Model.MS_ESPORT_B650ITX;
             case var _ when name.Equals("MS-eSport B850ITX", StringComparison.OrdinalIgnoreCase):
                 return Model.MS_ESPORT_B850ITX;
+            case var _ when name.Equals("MS-eSport B850MPRO WIFI6E", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_ESPORT_B850MPRO_WIFI6E;
+            case var _ when name.Equals("MS-eSport B860M WIFI", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_ESPORT_B860M_WIFI;
+            case var _ when name.Equals("MS-H610M ECO X1", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_H610M_ECO_X1;
+            case var _ when name.Equals("MS-H810M ECO X2", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_H810M_ECO_X2;
             case var _ when name.Equals("EM_APX938_V2.0", StringComparison.OrdinalIgnoreCase):
                 return Model.EM_APX938_V2_0;
             case var _ when name.Equals("Base Board Product Name", StringComparison.OrdinalIgnoreCase):
