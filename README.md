@@ -1,5 +1,7 @@
 # Checking the sensor names of Gigabyte boards
 
+**This script is now maintained in [mainboard-hw-tools](https://github.com/gameshack/mainboard-hw-tools/tree/main/check-names), together with the one for the other makers.** This branch stays as it is, because pull requests link to it.
+
 Since [#2718](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/pull/2718), LibreHardwareMonitor (LHM) has the sensor names of 884 more Gigabyte boards. They come from a table in each board's own BIOS. With the files here you can check any of them yourself.
 
 ## Check a BIOS file
