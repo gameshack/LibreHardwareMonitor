@@ -6760,6 +6760,34 @@ internal sealed class SuperIOHardware : Hardware
 
                 break;
 
+            case Manufacturer.Maxsun when model is // IT8625E
+                Model.MS_ICRAFT_Z890_VERTEX_PRO or
+                Model.MS_TERMINATOR_Z890_C_WIFI:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("CPU VDD2", 1));
+                v.Add(new Voltage("+12V", 2, 54, 11)); // 65 mV per step
+                v.Add(new Voltage("+5V", 3, 17, 11)); // 28 mV per step
+                v.Add(new Voltage("CPU 1.8V DDR", 4));
+                v.Add(new Voltage("CPU System Agent", 5));
+                v.Add(new Voltage("CPU 1.8V", 6));
+                t.Add(new Temperature("System", 0));
+                t.Add(new Temperature("VRM", 1));
+                t.Add(new Temperature("CPU", 2));
+                f.Add(new Fan("CPU Fan", 0));
+                f.Add(new Fan("Pump Fan", 1));
+                f.Add(new Fan("System Fan #1", 2));
+                f.Add(new Fan("System Fan #2", 3));
+                f.Add(new Fan("System Fan #3", 4));
+                f.Add(new Fan("System Fan #4", 5));
+                c.Add(new Control("CPU Fan", 0));
+                c.Add(new Control("Pump Fan", 1));
+                c.Add(new Control("System Fan #1", 2));
+                c.Add(new Control("System Fan #2", 3));
+                c.Add(new Control("System Fan #3", 4));
+                c.Add(new Control("System Fan #4", 5));
+
+                break;
+
             case Manufacturer.Shuttle:
                 switch (model)
                 {

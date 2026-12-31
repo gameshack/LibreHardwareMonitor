@@ -1289,6 +1289,8 @@ public enum Model
     MS_ESPORT_B860M_WIFI,
     MS_H610M_ECO_X1,
     MS_H810M_ECO_X2,
+    MS_ICRAFT_Z890_VERTEX_PRO,
+    MS_TERMINATOR_Z890_C_WIFI,
 
     // Nbook
     EM_APX938_V2_0, // Nbook HX laptop, AMD Ryzen 9 6900HX

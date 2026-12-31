@@ -2682,6 +2682,10 @@ internal class Identification
                 return Model.MS_H610M_ECO_X1;
             case var _ when name.Equals("MS-H810M ECO X2", StringComparison.OrdinalIgnoreCase):
                 return Model.MS_H810M_ECO_X2;
+            case var _ when name.Equals("MS-iCraft Z890 Vertex Pro", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_ICRAFT_Z890_VERTEX_PRO;
+            case var _ when name.Equals("MS-Terminator Z890-C WIFI", StringComparison.OrdinalIgnoreCase):
+                return Model.MS_TERMINATOR_Z890_C_WIFI;
             case var _ when name.Equals("EM_APX938_V2.0", StringComparison.OrdinalIgnoreCase):
                 return Model.EM_APX938_V2_0;
             case var _ when name.Equals("Base Board Product Name", StringComparison.OrdinalIgnoreCase):
