@@ -164,7 +164,12 @@ class Settings:
                 if boards.strip() == "_" or self.now["model"] in boards.strip().split(" or "):
                     text = m[1] + names
                     break
-        if m := re.match(r"(?:string\[\] )?(\w+) = (?:new\[\] |new string\[\] )?[\[{](.*)[\]}]$", text, re.S):
+        if m := re.match(r"string (\w+) = model switch \{(.*)\}$", text, re.S):                    # one name or another, depending on the board
+            for boards, name in re.findall(r'([\w. ]+?) => "([^"]*)"', m[2]):
+                if boards.strip() == "_" or self.now["model"] in boards.strip().split(" or "):
+                    self.names[m[1]] = name
+                    break
+        elif m := re.match(r"(?:string\[\] )?(\w+) = (?:new\[\] |new string\[\] )?[\[{](.*)[\]}]$", text, re.S):
             self.names[m[1]] = [x.strip('"') if x != "null" else None for x in arguments(m[2]) if x]
         elif m := self.ADD.match(text):
             name, place, *rest = arguments(m[2])
@@ -174,9 +179,12 @@ class Settings:
                 name = x[1] + str(local["i"] + int(x[2]))
             elif (x := re.fullmatch(r"(\w+)\[(\d+)\]", name)) and x[1] in self.names:
                 name = self.names[x[1]][int(x[2])]
+            elif isinstance(self.names.get(name), str):
+                name = self.names[name]
             else:
                 name = name.strip('"')
             place = self.PLACES.get(place, local.get(place, place))
+            rest = [re.sub(r"^[a-z]+: ", "", x) for x in rest]                    # ri: 4 is the same as 4
             numbers = [float(x.rstrip("fF")) for x in rest if re.fullmatch(r"-?[\d.]+[fF]?", x)]
             factor = 1 + numbers[0] / numbers[1] if len(numbers) > 1 and numbers[1] else 1.0
             if name is not None:
