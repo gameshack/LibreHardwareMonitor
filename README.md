@@ -1,5 +1,7 @@
 # Checking the sensor names of MSI, ASUS, ASRock and NZXT boards
 
+**This script is now maintained in [mainboard-hw-tools](https://github.com/gameshack/mainboard-hw-tools/tree/main/check-names), together with the one for the other makers.** This branch stays as it is, because pull requests link to it.
+
 The pull requests that name the sensors of these boards in LibreHardwareMonitor (LHM) take the names from each board's own BIOS. With the files here you can check any of these boards yourself. For Gigabyte boards there is [another script](https://github.com/gameshack/LibreHardwareMonitor/tree/gb-board-names-check).
 
 | Maker | Boards | Branch with the names |
