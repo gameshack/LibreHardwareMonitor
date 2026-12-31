@@ -1,0 +1,939 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+A520M PRO (MS-7D14),1J,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+A520M PRO (MS-7D14),1J,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+A520M PRO (MS-7D14),1J,NCT6687D,temperature,1,System,,System,,same
+A520M PRO (MS-7D14),1J,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+A520M PRO (MS-7D14),1J,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+A520M PRO (MS-7D14),1J,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+A520M PRO (MS-7D14),1J,NCT6687D,temperature,5,PCIE,,PCIe,,same
+A520M PRO (MS-7D14),1J,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+A520M PRO (MS-7D14),1J,NCT6687D,fan,2,System 1,,System Fan #1,,same
+A520M PRO (MS-7D14),1J,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+A520M PRO (MS-7D14),1J,NCT6687D,control,2,System 1,,System Fan #1,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,2,CPU NB,1,CPU Northbridge/SoC,1,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+A520M PRO-VH (MS-7C96),A9,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+A520M PRO-VH (MS-7C96),A9,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,temperature,1,System,,System,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,temperature,5,PCIE,,PCIe,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,fan,2,System 1,,System Fan #1,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+A520M PRO-VH (MS-7C96),A9,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,2,CPU NB,1,CPU Northbridge/SoC,1,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B550M-A PRO (MS-7C96),A9,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+B550M-A PRO (MS-7C96),A9,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,temperature,1,System,,System,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,temperature,5,PCIE,,PCIe,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B550M-A PRO (MS-7C96),A9,NCT6687D,control,2,System 1,,System Fan #1,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,2,CPU NB,1,CPU Northbridge/SoC,1,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+A520M-A PRO (MS-7C96),2E,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+A520M-A PRO (MS-7C96),2E,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,temperature,1,System,,System,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,temperature,5,PCIE,,PCIe,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,fan,2,System 1,,System Fan #1,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+A520M-A PRO (MS-7C96),2E,NCT6687D,control,2,System 1,,System Fan #1,,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,temperature,1,System,,System,,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B450M-A PRO MAX II (MS-7C52),A63,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,temperature,1,System,,System,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,temperature,5,PCIE,,PCIe,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,fan,4,System 3,,System Fan #3,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,fan,5,System 4,,System Fan #4,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,fan,6,System 5,,System Fan #5,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,fan,7,System 6,,System Fan #6,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,control,3,System 2,,System Fan #2,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,control,4,System 3,,System Fan #3,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,control,5,System 4,,System Fan #4,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,control,6,System 5,,System Fan #5,,same
+B550 GAMING WIFI (MS-7C56),U31,NCT6687D,control,7,System 6,,System Fan #6,,same
+B550M PRO (MS-7D14),26,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B550M PRO (MS-7D14),26,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B550M PRO (MS-7D14),26,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+B550M PRO (MS-7D14),26,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+B550M PRO (MS-7D14),26,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B550M PRO (MS-7D14),26,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B550M PRO (MS-7D14),26,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B550M PRO (MS-7D14),26,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B550M PRO (MS-7D14),26,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B550M PRO (MS-7D14),26,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B550M PRO (MS-7D14),26,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B550M PRO (MS-7D14),26,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+B550M PRO (MS-7D14),26,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+B550M PRO (MS-7D14),26,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+B550M PRO (MS-7D14),26,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B550M PRO (MS-7D14),26,NCT6687D,temperature,1,System,,System,,same
+B550M PRO (MS-7D14),26,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B550M PRO (MS-7D14),26,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+B550M PRO (MS-7D14),26,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B550M PRO (MS-7D14),26,NCT6687D,temperature,5,PCIE,,PCIe,,same
+B550M PRO (MS-7D14),26,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B550M PRO (MS-7D14),26,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B550M PRO (MS-7D14),26,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B550M PRO (MS-7D14),26,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+B550M PRO-DASH (MS-7C95),36,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+B550M PRO-DASH (MS-7C95),36,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,temperature,1,System,,System,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,fan,4,System 3,,System Fan #3,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,control,3,System 2,,System Fan #2,,same
+B550M PRO-DASH (MS-7C95),36,NCT6687D,control,4,System 3,,System Fan #3,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,temperature,1,System,,System,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,temperature,5,PCIE,,PCIe,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,control,3,System 2,,System Fan #2,,same
+B550M PRO-VDH (MS-7C95),2L1,NCT6687D,control,4,System 3,,System Fan #3,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,temperature,1,System,,System,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,temperature,5,PCIE,,PCIe,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,control,3,System 2,,System Fan #2,,same
+B550M PRO-VDH WIFI6 (MS-7C95),2L1,NCT6687D,control,4,System 3,,System Fan #3,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,temperature,1,System,,System,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,temperature,5,PCIE,,PCIe,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,control,3,System 2,,System Fan #2,,same
+B550M PRO-VDH WIFI (MS-7C95),2L1,NCT6687D,control,4,System 3,,System Fan #3,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,temperature,1,System,,System,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,temperature,5,PCIE,,PCIe,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,fan,4,System 3,,System Fan #3,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,control,2,System 1,,System Fan #1,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,control,3,System 2,,System Fan #2,,same
+B550M PRO-VDH WIFI [CEC] (MS-7C95),HC,NCT6687D,control,4,System 3,,System Fan #3,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,temperature,1,System,,System,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,temperature,5,PCIE,,PCIe,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,fan,2,System 1,,System Fan #1,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,fan,3,System 2,,System Fan #2,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,fan,4,System 3,,System Fan #3,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,control,2,System 1,,System Fan #1,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,control,3,System 2,,System Fan #2,,same
+PRO B550M-VC WIFI (MS-7C95),HC,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,temperature,1,System,,System,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,temperature,5,PCIE,,PCIe,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG A520M VECTOR WIFI (MS-7D14),A93,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,temperature,1,System,,System,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG B550 TOMAHAWK (MS-7C91),AI1,NCT6687D,control,7,System 6,,System Fan #6,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,temperature,1,System,,System,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG B550 TOMAHAWK MAX WIFI (MS-7C91),291,NCT6687D,control,7,System 6,,System Fan #6,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,temperature,1,System,,System,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG B550 TORPEDO (MS-7C91),H9,NCT6687D,control,7,System 6,,System Fan #6,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,temperature,1,System,,System,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,temperature,5,PCIE,,PCIe,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B550M BAZOOKA (MS-7C95),AF,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,temperature,1,System,,System,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B550M MORTAR (MS-7C94),1K1,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,temperature,1,System,,System,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B550M MORTAR MAX (MS-7C94),1K1,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,temperature,1,System,,System,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B550M MORTAR MAX WIFI (MS-7C94),1K1,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,temperature,1,System,,System,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B550M MORTAR WIFI (MS-7C94),1K1,NCT6687D,control,4,System 3,,System Fan #3,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,temperature,1,System,,System,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,temperature,5,PCIE,,PCIe,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,control,2,System 1,,System Fan #1,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,control,3,System 2,,System Fan #2,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,control,4,System 3,,System Fan #3,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,control,5,System 4,,System Fan #4,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,control,6,System 5,,System Fan #5,,same
+MEG B550 UNIFY (MS-7D13),182,NCT6687D,control,7,System 6,,System Fan #6,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,temperature,1,System,,System,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,temperature,5,PCIE,,PCIe,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,control,2,System 1,,System Fan #1,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,control,3,System 2,,System Fan #2,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,control,4,System 3,,System Fan #3,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,control,5,System 4,,System Fan #4,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,control,6,System 5,,System Fan #5,,same
+MEG B550 UNIFY-X (MS-7D13),A6,NCT6687D,control,7,System 6,,System Fan #6,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,5,CPU VDDP,1,CPU VDDP,1,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,temperature,1,System,,System,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,temperature,,T_SEN1,,,,on another chip or not linked to an input
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,temperature,,T_SEN2,,,,on another chip or not linked to an input
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,fan,9,W Flow 1,,Water Flow,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,control,2,System 1,,System Fan #1,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,control,3,System 2,,System Fan #2,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,control,4,System 3,,System Fan #3,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,control,5,System 4,,System Fan #4,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,control,6,System 5,,System Fan #5,,same
+MEG X570S ACE MAX (MS-7D50),1C1,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,temperature,1,System,,System,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,temperature,5,PCIE,,PCIe,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,temperature,,T_SEN 1,,,,on another chip or not linked to an input
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG B550 GAMING CARBON WIFI (MS-7C90),1E,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,temperature,1,System,,System,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,temperature,5,PCIE 1,,PCIe Slot #1,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG B550 GAMING EDGE WIFI (MS-7C91),1H,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,temperature,1,System,,System,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,temperature,5,PCIE,,PCIe,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,fan,3,Chipset,,Chipset Fan,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG B550I GAMING EDGE MAX WIFI (MS-7C92),1F,NCT6687D,control,3,Chipset,,Chipset Fan,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,temperature,1,System,,System,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,temperature,5,PCIE,,PCIe,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,fan,3,Chipset,,Chipset Fan,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG B550I GAMING EDGE WIFI (MS-7C92),1F,NCT6687D,control,3,Chipset,,Chipset Fan,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,5,CPU VDDP,1,CPU VDDP,1,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,voltage,,CHIPSET Core,,,,on another chip
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,temperature,1,System,,System,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,temperature,,T_SEN1,,,,on another chip or not linked to an input
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG X570S CARBON MAX WIFI (MS-7D52),1A,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,2,CPU NB/SOC,1,CPU Northbridge/SoC,1,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,3,DRAM,2,DIMM,2,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,5,CHIPSET Core,1,Chipset,1,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,,CPU VDDP,,,,on another chip
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,voltage,,CPU 1P8,1,,,on another chip
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,temperature,1,System,,System,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,temperature,3,CHIPSET,,Chipset,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,temperature,,T_SEN1,,,,on another chip or not linked to an input
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG X570S EDGE MAX WIFI (MS-7D53),18,NCT6687D,control,7,System 6,,System Fan #6,,same

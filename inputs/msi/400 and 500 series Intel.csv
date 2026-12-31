@@ -1,0 +1,1726 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B460M BOMBER (MS-7C88),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B460M BOMBER (MS-7C88),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B460M BOMBER (MS-7C88),19,NCT6687D,temperature,1,System,,System,,same
+B460M BOMBER (MS-7C88),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B460M BOMBER (MS-7C88),19,NCT6687D,fan,4,CPU 1,,CPU Fan,,same
+B460M BOMBER (MS-7C88),19,NCT6687D,fan,6,System 1,,System Fan #1,,same
+B460M BOMBER (MS-7C88),19,NCT6687D,control,4,CPU 1,,CPU Fan,,same
+B460M BOMBER (MS-7C88),19,NCT6687D,control,6,System 1,,System Fan #1,,same
+B460M PRO (MS-7C88),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B460M PRO (MS-7C88),19,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B460M PRO (MS-7C88),19,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B460M PRO (MS-7C88),19,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B460M PRO (MS-7C88),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B460M PRO (MS-7C88),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B460M PRO (MS-7C88),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B460M PRO (MS-7C88),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B460M PRO (MS-7C88),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B460M PRO (MS-7C88),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B460M PRO (MS-7C88),19,NCT6687D,temperature,1,System,,System,,same
+B460M PRO (MS-7C88),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B460M PRO (MS-7C88),19,NCT6687D,fan,4,CPU 1,,CPU Fan,,same
+B460M PRO (MS-7C88),19,NCT6687D,fan,6,System 1,,System Fan #1,,same
+B460M PRO (MS-7C88),19,NCT6687D,control,4,CPU 1,,CPU Fan,,same
+B460M PRO (MS-7C88),19,NCT6687D,control,6,System 1,,System Fan #1,,same
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B460M-A PRO (MS-7C88),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B460M-A PRO (MS-7C88),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B460M-A PRO (MS-7C88),19,NCT6687D,temperature,1,System,,System,,same
+B460M-A PRO (MS-7C88),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B460M-A PRO (MS-7C88),19,NCT6687D,fan,4,CPU 1,,CPU Fan,,same
+B460M-A PRO (MS-7C88),19,NCT6687D,fan,6,System 1,,System Fan #1,,same
+B460M-A PRO (MS-7C88),19,NCT6687D,control,4,CPU 1,,CPU Fan,,same
+B460M-A PRO (MS-7C88),19,NCT6687D,control,6,System 1,,System Fan #1,,same
+B460M-X (MS-7C88),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B460M-X (MS-7C88),19,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B460M-X (MS-7C88),19,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+B460M-X (MS-7C88),19,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B460M-X (MS-7C88),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B460M-X (MS-7C88),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B460M-X (MS-7C88),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B460M-X (MS-7C88),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B460M-X (MS-7C88),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B460M-X (MS-7C88),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B460M-X (MS-7C88),19,NCT6687D,temperature,1,System,,System,,same
+B460M-X (MS-7C88),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B460M-X (MS-7C88),19,NCT6687D,fan,4,CPU 1,,CPU Fan,,same
+B460M-X (MS-7C88),19,NCT6687D,fan,6,System 1,,System Fan #1,,same
+B460M-X (MS-7C88),19,NCT6687D,control,4,CPU 1,,CPU Fan,,same
+B460M-X (MS-7C88),19,NCT6687D,control,6,System 1,,System Fan #1,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B460M PRO-VDH (MS-7C83),17,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B460M PRO-VDH (MS-7C83),17,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,temperature,1,System,,System,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,temperature,3,PCH,,PCH,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,control,2,System 1,,System Fan #1,,same
+B460M PRO-VDH (MS-7C83),17,NCT6687D,control,3,System 2,,System Fan #2,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,temperature,1,System,,System,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,temperature,3,PCH,,PCH,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,control,2,System 1,,System Fan #1,,same
+B460M PRO-VDH WIFI (MS-7C83),17,NCT6687D,control,3,System 2,,System Fan #2,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B560-A PRO (MS-7D15),H7,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B560-A PRO (MS-7D15),H7,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,temperature,1,System,,System,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,temperature,3,PCH,,PCH,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,fan,4,System 3,,System Fan #3,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,fan,5,System 4,,System Fan #4,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,fan,6,System 5,,System Fan #5,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,control,2,System 1,,System Fan #1,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,control,3,System 2,,System Fan #2,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,control,4,System 3,,System Fan #3,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,control,5,System 4,,System Fan #4,,same
+B560-A PRO (MS-7D15),H7,NCT6687D,control,6,System 5,,System Fan #5,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B560M BOMBER (MS-7D20),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B560M BOMBER (MS-7D20),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,temperature,1,System,,System,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,temperature,3,PCH,,PCH,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B560M BOMBER (MS-7D20),19,NCT6687D,control,2,System 1,,System Fan #1,,same
+B560M PRO (MS-7D20),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B560M PRO (MS-7D20),19,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+B560M PRO (MS-7D20),19,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B560M PRO (MS-7D20),19,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+B560M PRO (MS-7D20),19,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B560M PRO (MS-7D20),19,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B560M PRO (MS-7D20),19,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B560M PRO (MS-7D20),19,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B560M PRO (MS-7D20),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B560M PRO (MS-7D20),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B560M PRO (MS-7D20),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B560M PRO (MS-7D20),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B560M PRO (MS-7D20),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B560M PRO (MS-7D20),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B560M PRO (MS-7D20),19,NCT6687D,temperature,1,System,,System,,same
+B560M PRO (MS-7D20),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B560M PRO (MS-7D20),19,NCT6687D,temperature,3,PCH,,PCH,,same
+B560M PRO (MS-7D20),19,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B560M PRO (MS-7D20),19,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B560M PRO (MS-7D20),19,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B560M PRO (MS-7D20),19,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B560M PRO (MS-7D20),19,NCT6687D,control,2,System 1,,System Fan #1,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B560M PLUS (MS-7D22),2A,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B560M PLUS (MS-7D22),2A,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,temperature,1,System,,System,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,temperature,3,PCH,,PCH,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B560M PLUS (MS-7D22),2A,NCT6687D,control,2,System 1,,System Fan #1,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B560M PRO-E (MS-7D22),2A,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B560M PRO-E (MS-7D22),2A,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,temperature,1,System,,System,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,temperature,3,PCH,,PCH,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B560M PRO-E (MS-7D22),2A,NCT6687D,control,2,System 1,,System Fan #1,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B560M PRO-VDH (MS-7D18),18,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B560M PRO-VDH (MS-7D18),18,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,temperature,1,System,,System,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,temperature,3,PCH,,PCH,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,control,2,System 1,,System Fan #1,,same
+B560M PRO-VDH (MS-7D18),18,NCT6687D,control,3,System 2,,System Fan #2,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,temperature,1,System,,System,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,temperature,3,PCH,,PCH,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,fan,3,System 2,,System Fan #2,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,control,2,System 1,,System Fan #1,,same
+B560M PRO-VDH WIFI (MS-7D18),18,NCT6687D,control,3,System 2,,System Fan #2,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+B560M-A PRO (MS-7D20),28,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+B560M-A PRO (MS-7D20),28,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,temperature,1,System,,System,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,temperature,3,PCH,,PCH,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,fan,2,System 1,,System Fan #1,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+B560M-A PRO (MS-7D20),28,NCT6687D,control,2,System 1,,System Fan #1,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,5,CPU I/O,1,CPU I/O,1,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H410I PRO WIFI (MS-7C86),21,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H410I PRO WIFI (MS-7C86),21,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,temperature,1,System,,System,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,temperature,3,PCH,,PCH,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+H410I PRO WIFI (MS-7C86),21,NCT6687D,control,2,System 1,,System Fan #1,,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H410M BOMBER (MS-7C89),1C,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H410M BOMBER (MS-7C89),1C,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,temperature,1,System,,System,,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,fan,4,CPU 1,,CPU Fan,,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,fan,6,System 1,,System Fan #1,,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,control,4,CPU 1,,CPU Fan,,same
+H410M BOMBER (MS-7C89),1C,NCT6687D,control,6,System 1,,System Fan #1,,same
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H410M PRO (MS-7C89),1C,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H410M PRO (MS-7C89),1C,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H410M PRO (MS-7C89),1C,NCT6687D,temperature,1,System,,System,,same
+H410M PRO (MS-7C89),1C,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H410M PRO (MS-7C89),1C,NCT6687D,fan,4,CPU 1,,CPU Fan,,same
+H410M PRO (MS-7C89),1C,NCT6687D,fan,6,System 1,,System Fan #1,,same
+H410M PRO (MS-7C89),1C,NCT6687D,control,4,CPU 1,,CPU Fan,,same
+H410M PRO (MS-7C89),1C,NCT6687D,control,6,System 1,,System Fan #1,,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H410M PRO-VH (MS-7C89),1C,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H410M PRO-VH (MS-7C89),1C,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,temperature,1,System,,System,,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,fan,4,CPU 1,,CPU Fan,,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,fan,6,System 1,,System Fan #1,,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,control,4,CPU 1,,CPU Fan,,same
+H410M PRO-VH (MS-7C89),1C,NCT6687D,control,6,System 1,,System Fan #1,,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,4,CPU Core,1,Vcore,1,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H410M-A PRO (MS-7C89),1C,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H410M-A PRO (MS-7C89),1C,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,temperature,1,System,,System,,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,fan,4,CPU 1,,CPU Fan,,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,fan,6,System 1,,System Fan #1,,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,control,4,CPU 1,,CPU Fan,,same
+H410M-A PRO (MS-7C89),1C,NCT6687D,control,6,System 1,,System Fan #1,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,5,CPU I/O,1,CPU I/O,1,same
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,5,CPU SA,1,CPU I/O,1,two names for one input
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H410M PRO-C (MS-7D01),11,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H410M PRO-C (MS-7D01),11,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,temperature,1,System,,System,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,temperature,3,PCH,,PCH,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H410M PRO-C (MS-7D01),11,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510I PRO WIFI (MS-7D16),16,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510I PRO WIFI (MS-7D16),16,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,temperature,1,System,,System,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,temperature,3,PCH,,PCH,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+H510I PRO WIFI (MS-7D16),16,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510M BOMBER (MS-7D22),3B,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510M BOMBER (MS-7D22),3B,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,temperature,1,System,,System,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,temperature,3,PCH,,PCH,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510M BOMBER (MS-7D22),3B,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510M-A PRO (MS-7D22),3B,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510M-A PRO (MS-7D22),3B,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,temperature,1,System,,System,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,temperature,3,PCH,,PCH,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510M-A PRO (MS-7D22),3B,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510M PLUS (MS-7D82),14,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510M PLUS (MS-7D82),14,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510M PLUS (MS-7D82),14,NCT6687D,temperature,1,System,,System,,same
+H510M PLUS (MS-7D82),14,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510M PLUS (MS-7D82),14,NCT6687D,temperature,3,PCH,,PCH,,same
+H510M PLUS (MS-7D82),14,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510M PLUS (MS-7D82),14,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510M PLUS (MS-7D82),14,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510M PLUS (MS-7D82),14,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510M PLUS (MS-7D82),14,NCT6687D,control,2,System 1,,System Fan #1,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+PRO H410M-B (MS-7D82),14,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+PRO H410M-B (MS-7D82),14,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,temperature,1,System,,System,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,temperature,3,PCH,,PCH,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,fan,2,System 1,,System Fan #1,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+PRO H410M-B (MS-7D82),14,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510M PRO (MS-7D22),1D,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510M PRO (MS-7D22),1D,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510M PRO (MS-7D22),1D,NCT6687D,temperature,1,System,,System,,same
+H510M PRO (MS-7D22),1D,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510M PRO (MS-7D22),1D,NCT6687D,temperature,3,PCH,,PCH,,same
+H510M PRO (MS-7D22),1D,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510M PRO (MS-7D22),1D,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510M PRO (MS-7D22),1D,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510M PRO (MS-7D22),1D,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510M PRO (MS-7D22),1D,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,temperature,1,System,,System,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,temperature,3,PCH,,PCH,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510M PRO WIFI 6 (MS-7D22),1D,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510M PRO-E (MS-7D23),13,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510M PRO-E (MS-7D23),13,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,temperature,1,System,,System,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,temperature,3,PCH,,PCH,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510M PRO-E (MS-7D23),13,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510TI-S01 (MS-7D35),11,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510TI-S01 (MS-7D35),11,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,temperature,1,System,,System,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,temperature,3,PCH,,PCH,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510TI-S01 (MS-7D35),11,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510TI-S03 (MS-7D35),11,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510TI-S03 (MS-7D35),11,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,temperature,1,System,,System,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,temperature,3,PCH,,PCH,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510TI-S03 (MS-7D35),11,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510TI-S05 (MS-7D35),11,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510TI-S05 (MS-7D35),11,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,temperature,1,System,,System,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,temperature,3,PCH,,PCH,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510TI-S05 (MS-7D35),11,NCT6687D,control,2,System 1,,System Fan #1,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+H510TI-S09 (MS-7D35),11,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+H510TI-S09 (MS-7D35),11,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,temperature,1,System,,System,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,temperature,3,PCH,,PCH,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,fan,2,System 1,,System Fan #1,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+H510TI-S09 (MS-7D35),11,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,5,CPU I/O,1,CPU I/O,1,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,temperature,1,System,,System,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG B460 TOMAHAWK (MS-7C81),13,NCT6687D,control,7,System 6,,System Fan #6,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,5,CPU I/O,1,CPU I/O,1,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,temperature,1,System,,System,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG B460 TORPEDO (MS-7C81),A3,NCT6687D,control,7,System 6,,System Fan #6,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,5,CPU I/O,1,CPU I/O,1,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,temperature,1,System,,System,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B460M BAZOOKA (MS-7C83),A3,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,temperature,1,System,,System,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B460M MORTAR (MS-7C82),17,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,temperature,1,System,,System,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B460M MORTAR WIFI (MS-7C82),17,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,temperature,1,System,,System,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG B560 TOMAHAWK WIFI (MS-7D15),2A,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,temperature,1,System,,System,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG B560 TORPEDO (MS-7D15),A8,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,temperature,1,System,,System,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B560M BAZOOKA (MS-7D18),A8,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,temperature,1,System,,System,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B560M MORTAR (MS-7D17),1C,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,temperature,1,System,,System,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG B560M MORTAR WIFI (MS-7D17),1C,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,temperature,0,CPU,,CPU,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,temperature,1,System,,System,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,temperature,3,PCH,,PCH,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG Z490 TOMAHAWK (MS-7C80),1D,NCT6687D,control,7,System 6,,System Fan #6,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,temperature,1,System,,System,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG Z590 TOMAHAWK WIFI (MS-7D08),2A,NCT6687D,control,7,System 6,,System Fan #6,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,temperature,1,System,,System,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,control,2,System 1,,System Fan #1,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,control,3,System 2,,System Fan #2,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,control,4,System 3,,System Fan #3,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,control,5,System 4,,System Fan #4,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,control,6,System 5,,System Fan #5,,same
+MAG Z590 TORPEDO (MS-7D08),A8,NCT6687D,control,7,System 6,,System Fan #6,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,,CPU IO,,,,on another chip
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,voltage,,CPU SA,,,,on another chip
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,temperature,1,System,,System,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,temperature,3,PCH,,PCH,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,temperature,5,PCIE_1,,PCIe Slot #1,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,temperature,6,M.2,,M.2,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,fan,8,MOS,,VRM MOS Fan,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,control,2,System 1,,System Fan #1,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,control,3,System 2,,System Fan #2,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,control,4,System 3,,System Fan #3,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,control,5,System 4,,System Fan #4,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,control,6,System 5,,System Fan #5,,same
+MEG Z490 UNIFY (MS-7C71),AE,NCT6687D,control,7,System 6,,System Fan #6,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,3,CPU VTT,1,CPU VTT,1,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,temperature,1,System,,System,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,temperature,3,PCH,,PCH,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,fan,3,MOS,,VRM MOS Fan,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,control,2,System 1,,System Fan #1,,same
+MEG Z490I UNIFY (MS-7C77),1B,NCT6687D,control,3,MOS,,VRM MOS Fan,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MEG Z590 ACE (MS-7D04),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MEG Z590 ACE (MS-7D04),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,temperature,1,System,,System,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,temperature,3,PCH,,PCH,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,temperature,,M.2 1,,,,on another chip or not linked to an input
+MEG Z590 ACE (MS-7D04),19,NCT6687D,temperature,,T_SEN 1,,,,on another chip or not linked to an input
+MEG Z590 ACE (MS-7D04),19,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,control,2,System 1,,System Fan #1,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,control,3,System 2,,System Fan #2,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,control,4,System 3,,System Fan #3,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,control,5,System 4,,System Fan #4,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,control,6,System 5,,System Fan #5,,same
+MEG Z590 ACE (MS-7D04),19,NCT6687D,control,7,System 6,,System Fan #6,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,temperature,1,System,,System,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,temperature,3,PCH,,PCH,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,temperature,,M.2 1,,,,on another chip or not linked to an input
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,temperature,,T_SEN 1,,,,on another chip or not linked to an input
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,control,2,System 1,,System Fan #1,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,control,3,System 2,,System Fan #2,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,control,4,System 3,,System Fan #3,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,control,5,System 4,,System Fan #4,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,control,6,System 5,,System Fan #5,,same
+MEG Z590 ACE GOLD EDITION (MS-7D04),19,NCT6687D,control,7,System 6,,System Fan #6,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,temperature,1,System,,System,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,temperature,3,PCH,,PCH,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,temperature,,M.2 1,,,,on another chip or not linked to an input
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,temperature,,T_SEN 1,,,,on another chip or not linked to an input
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,control,2,System 1,,System Fan #1,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,control,3,System 2,,System Fan #2,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,control,4,System 3,,System Fan #3,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,control,5,System 4,,System Fan #4,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,control,6,System 5,,System Fan #5,,same
+MEG Z590 UNIFY (MS-7D38),13,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,5,CPU I/O,1,CPU I/O,1,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,temperature,1,System,,System,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,temperature,3,PCH,,PCH,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG B460I GAMING EDGE WIFI (MS-7C86),10,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,temperature,1,System,,System,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,temperature,3,PCH,,PCH,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG B560I GAMING EDGE (MS-7D19),16,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,temperature,1,System,,System,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,temperature,3,PCH,,PCH,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG B560I GAMING EDGE WIFI (MS-7D19),16,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,5,CPU I/O,1,CPU I/O,1,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,temperature,1,System,,System,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,temperature,3,PCH,,PCH,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG Z490 GAMING CARBON WIFI (MS-7C73),13,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,temperature,0,CPU,,CPU,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,temperature,1,System,,System,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,temperature,3,PCH,,PCH,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG Z490 GAMING EDGE WIFI (MS-7C79),1D,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,temperature,1,System,,System,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,temperature,3,PCH,,PCH,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG Z490 GAMING PLUS (MS-7C75),AC,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,5,CPU I/O,1,CPU I/O,1,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,temperature,1,System,,System,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,temperature,3,PCH,,PCH,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z490M GAMING EDGE WIFI (MS-7C76),21,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,temperature,1,System,,System,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG Z590 CARBON EK X (MS-7D06),1B,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,temperature,1,System,,System,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG Z590 GAMING CARBON WIFI (MS-7D06),1B,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,temperature,1,System,,System,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG Z590 GAMING EDGE WIFI (MS-7D07),12,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,temperature,1,System,,System,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG Z590 GAMING FORCE (MS-7D06),A5,NCT6687D,control,7,System 6,,System Fan #6,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,temperature,1,System,,System,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,fan,2,System 1,,System Fan #1,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,fan,3,System 2,,System Fan #2,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,fan,4,System 3,,System Fan #3,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,fan,5,System 4,,System Fan #4,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,fan,6,System 5,,System Fan #5,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,fan,7,System 6,,System Fan #6,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,control,2,System 1,,System Fan #1,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,control,3,System 2,,System Fan #2,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,control,4,System 3,,System Fan #3,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,control,5,System 4,,System Fan #4,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,control,6,System 5,,System Fan #5,,same
+MPG Z590 GAMING PLUS (MS-7D07),A8,NCT6687D,control,7,System 6,,System Fan #6,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,1,System 5V,5,+5V,5,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+Z490-A PRO (MS-7C75),2G,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+Z490-A PRO (MS-7C75),2G,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,temperature,1,System,,System,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,temperature,3,PCH,,PCH,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,fan,2,System 1,,System Fan #1,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,fan,3,System 2,,System Fan #2,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,fan,4,System 3,,System Fan #3,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,fan,5,System 4,,System Fan #4,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,fan,6,System 5,,System Fan #5,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,fan,7,System 6,,System Fan #6,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,control,2,System 1,,System Fan #1,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,control,3,System 2,,System Fan #2,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,control,4,System 3,,System Fan #3,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,control,5,System 4,,System Fan #4,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,control,6,System 5,,System Fan #5,,same
+Z490-A PRO (MS-7C75),2G,NCT6687D,control,7,System 6,,System Fan #6,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+Z590 PLUS (MS-7D11),16,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+Z590 PLUS (MS-7D11),16,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,temperature,1,System,,System,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,temperature,3,PCH,,PCH,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,fan,2,System 1,,System Fan #1,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,fan,3,System 2,,System Fan #2,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,fan,4,System 3,,System Fan #3,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,fan,5,System 4,,System Fan #4,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,control,2,System 1,,System Fan #1,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,control,3,System 2,,System Fan #2,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,control,4,System 3,,System Fan #3,,same
+Z590 PLUS (MS-7D11),16,NCT6687D,control,5,System 4,,System Fan #4,,same
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,3,CPU Socket,1,CPU Socket,1,same
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,8,,,+3.3V,1,supply inside the chip
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+Z590-S01 (MS-7D11),16,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+Z590-S01 (MS-7D11),16,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+Z590-S01 (MS-7D11),16,NCT6687D,temperature,1,System,,System,,same
+Z590-S01 (MS-7D11),16,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+Z590-S01 (MS-7D11),16,NCT6687D,temperature,3,PCH,,PCH,,same
+Z590-S01 (MS-7D11),16,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+Z590-S01 (MS-7D11),16,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+Z590-S01 (MS-7D11),16,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+Z590-S01 (MS-7D11),16,NCT6687D,fan,2,System 1,,System Fan #1,,same
+Z590-S01 (MS-7D11),16,NCT6687D,fan,3,System 2,,System Fan #2,,same
+Z590-S01 (MS-7D11),16,NCT6687D,fan,4,System 3,,System Fan #3,,same
+Z590-S01 (MS-7D11),16,NCT6687D,fan,5,System 4,,System Fan #4,,same
+Z590-S01 (MS-7D11),16,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+Z590-S01 (MS-7D11),16,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+Z590-S01 (MS-7D11),16,NCT6687D,control,2,System 1,,System Fan #1,,same
+Z590-S01 (MS-7D11),16,NCT6687D,control,3,System 2,,System Fan #2,,same
+Z590-S01 (MS-7D11),16,NCT6687D,control,4,System 3,,System Fan #3,,same
+Z590-S01 (MS-7D11),16,NCT6687D,control,5,System 4,,System Fan #4,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,temperature,1,System,,System,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,temperature,3,PCH,,PCH,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,fan,2,System 1,,System Fan #1,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,fan,3,System 2,,System Fan #2,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,fan,4,System 3,,System Fan #3,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,fan,5,System 4,,System Fan #4,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,fan,6,System 5,,System Fan #5,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,fan,7,System 6,,System Fan #6,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,control,2,System 1,,System Fan #1,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,control,3,System 2,,System Fan #2,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,control,4,System 3,,System Fan #3,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,control,5,System 4,,System Fan #4,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,control,6,System 5,,System Fan #5,,same
+Z590 PRO WIFI (MS-7D09),19,NCT6687D,control,7,System 6,,System Fan #6,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,0,System 12V,12,+12V,12,same
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,1,CPU IO 2,1,CPU I/O #2,1,same
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,2,CPU Core,1,Vcore,1,same
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,4,DRAM,2,DIMM,2,same
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,5,CPU IO,1,CPU I/O,1,same
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,6,CPU SA,1,CPU System Agent,1,same
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,8,System 3.3V,1,+3.3V,1,same
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,9,,,CPU Termination,1,supply inside the chip
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,10,,,VRef,1,supply inside the chip
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,11,,,+3V Standby,1,supply inside the chip
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,12,,,AVSB,1,supply inside the chip
+Z590-A PRO (MS-7D09),19,NCT6687D,voltage,13,,,CMOS Battery,1,supply inside the chip
+Z590-A PRO (MS-7D09),19,NCT6687D,temperature,0,CPU Core,,CPU Core,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,temperature,1,System,,System,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,temperature,2,MOS,,VRM MOS,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,temperature,3,PCH,,PCH,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,temperature,4,CPU Socket,,CPU Socket,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,fan,0,CPU 1,,CPU Fan,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,fan,1,PUMP 1,,Pump Fan,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,fan,2,System 1,,System Fan #1,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,fan,3,System 2,,System Fan #2,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,fan,4,System 3,,System Fan #3,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,fan,5,System 4,,System Fan #4,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,fan,6,System 5,,System Fan #5,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,fan,7,System 6,,System Fan #6,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,control,0,CPU 1,,CPU Fan,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,control,1,PUMP 1,,Pump Fan,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,control,2,System 1,,System Fan #1,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,control,3,System 2,,System Fan #2,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,control,4,System 3,,System Fan #3,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,control,5,System 4,,System Fan #4,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,control,6,System 5,,System Fan #5,,same
+Z590-A PRO (MS-7D09),19,NCT6687D,control,7,System 6,,System Fan #6,,same

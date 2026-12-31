@@ -1,0 +1,2241 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+B360M-BASALT,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B360M-BASALT,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B360M-BASALT,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B360M-BASALT,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B360M-BASALT,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B360M-BASALT,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M-BASALT,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M-BASALT,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B360M-BASALT,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B360M-BASALT,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-BASALT,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B360M-BASALT,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-BASALT,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B360M-DRAGON,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B360M-DRAGON,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B360M-DRAGON,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B360M-DRAGON,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B360M-DRAGON,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B360M-DRAGON,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M-DRAGON,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M-DRAGON,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B360M-DRAGON,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B360M-DRAGON,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-DRAGON,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B360M-DRAGON,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-DRAGON,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B360M-DRAGON S,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B360M-DRAGON S,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B360M-DRAGON S,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B360M-DRAGON S,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B360M-DRAGON S,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B360M-DRAGON S,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M-DRAGON S,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M-DRAGON S,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B360M-DRAGON S,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B360M-DRAGON S,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-DRAGON S,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B360M-DRAGON S,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-DRAGON S,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B360M-KYLIN,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B360M-KYLIN,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B360M-KYLIN,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B360M-KYLIN,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B360M-KYLIN,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B360M-KYLIN,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M-KYLIN,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M-KYLIN,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B360M-KYLIN,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B360M-KYLIN,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-KYLIN,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B360M-KYLIN,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-KYLIN,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B360M-PIXIU,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B360M-PIXIU,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B360M-PIXIU,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B360M-PIXIU,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B360M-PIXIU,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B360M-PIXIU,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M-PIXIU,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M-PIXIU,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B360M-PIXIU,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B360M-PIXIU,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-PIXIU,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B360M-PIXIU,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-PIXIU,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B360M-PIXIU V2,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B360M-PIXIU V2,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B360M-PIXIU V2,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B360M-PIXIU V2,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B360M-PIXIU V2,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B360M-PIXIU V2,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M-PIXIU V2,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M-PIXIU V2,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B360M-PIXIU V2,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B360M-PIXIU V2,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-PIXIU V2,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B360M-PIXIU V2,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B360M-PIXIU V2,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B365M-A/FPT,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B365M-A/FPT,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B365M-A/FPT,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B365M-A/FPT,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B365M-A/FPT,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B365M-A/FPT,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M-A/FPT,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M-A/FPT,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B365M-A/FPT,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B365M-A/FPT,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B365M-A/FPT,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B365M-A/FPT,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B365M-A/FPT,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B365M-A/FPT,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B365M-A/FPT,2208,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B365M-BASALT,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B365M-BASALT,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B365M-BASALT,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B365M-BASALT,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B365M-BASALT,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B365M-BASALT,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M-BASALT,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M-BASALT,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B365M-BASALT,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B365M-BASALT,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B365M-BASALT,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B365M-BASALT,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B365M-BASALT,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B365M-KYLIN,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B365M-KYLIN,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B365M-KYLIN,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B365M-KYLIN,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B365M-KYLIN,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B365M-KYLIN,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M-KYLIN,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M-KYLIN,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B365M-KYLIN,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B365M-KYLIN,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B365M-KYLIN,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B365M-KYLIN,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B365M-KYLIN,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+B365M-PIXIU,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+B365M-PIXIU,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+B365M-PIXIU,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+B365M-PIXIU,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B365M-PIXIU,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+B365M-PIXIU,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M-PIXIU,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M-PIXIU,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B365M-PIXIU,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+B365M-PIXIU,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+B365M-PIXIU,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+B365M-PIXIU,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+B365M-PIXIU,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E1,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+CSM PRO-E1,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+CSM PRO-E1,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+CSM PRO-E1,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+CSM PRO-E1,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+CSM PRO-E1,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+CSM PRO-E1,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+CSM PRO-E1,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+CSM PRO-E1,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+CSM PRO-E1,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+CSM PRO-E1,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E1,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+CSM PRO-E1,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E1 R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+CSM PRO-E1 R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+CSM PRO-E1 R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+CSM PRO-E1 R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+CSM PRO-E1 R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+CSM PRO-E1 R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+CSM PRO-E1 R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+CSM PRO-E1 R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+CSM PRO-E1 R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+CSM PRO-E1 R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+CSM PRO-E1 R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E1 R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+CSM PRO-E1 R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E3,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+CSM PRO-E3,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+CSM PRO-E3,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+CSM PRO-E3,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+CSM PRO-E3,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+CSM PRO-E3,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+CSM PRO-E3,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+CSM PRO-E3,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+CSM PRO-E3,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+CSM PRO-E3,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+CSM PRO-E3,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E3,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+CSM PRO-E3,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E3 R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+CSM PRO-E3 R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+CSM PRO-E3 R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+CSM PRO-E3 R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+CSM PRO-E3 R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+CSM PRO-E3 R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+CSM PRO-E3 R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+CSM PRO-E3 R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+CSM PRO-E3 R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+CSM PRO-E3 R2.0,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+CSM PRO-E3 R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E3 R2.0,2208,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+CSM PRO-E3 R2.0,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+CSM PRO-E3 R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-E3 R2.0,2208,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+EX-B360M-V,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+EX-B360M-V,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+EX-B360M-V,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+EX-B360M-V,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-B360M-V,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+EX-B360M-V,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-B360M-V,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-B360M-V,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-B360M-V,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+EX-B360M-V,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B360M-V,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-B360M-V,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B360M-V,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+EX-B360M-V3,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+EX-B360M-V3,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+EX-B360M-V3,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+EX-B360M-V3,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-B360M-V3,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+EX-B360M-V3,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-B360M-V3,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-B360M-V3,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-B360M-V3,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+EX-B360M-V3,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B360M-V3,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-B360M-V3,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B360M-V3,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+EX-B360M-V5,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+EX-B360M-V5,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+EX-B360M-V5,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+EX-B360M-V5,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-B360M-V5,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+EX-B360M-V5,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-B360M-V5,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-B360M-V5,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-B360M-V5,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+EX-B360M-V5,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B360M-V5,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-B360M-V5,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B360M-V5,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+EX-B365M-V,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+EX-B365M-V,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+EX-B365M-V,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+EX-B365M-V,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-B365M-V,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+EX-B365M-V,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-B365M-V,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-B365M-V,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-B365M-V,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+EX-B365M-V,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B365M-V,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-B365M-V,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B365M-V,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+EX-B365M-V5,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+EX-B365M-V5,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+EX-B365M-V5,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+EX-B365M-V5,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-B365M-V5,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+EX-B365M-V5,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-B365M-V5,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-B365M-V5,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-B365M-V5,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+EX-B365M-V5,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B365M-V5,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-B365M-V5,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-B365M-V5,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+EX-H310M-V3,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+EX-H310M-V3,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+EX-H310M-V3,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+EX-H310M-V3,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-H310M-V3,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+EX-H310M-V3,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-H310M-V3,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-H310M-V3,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-H310M-V3,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+EX-H310M-V3,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-H310M-V3,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-H310M-V3,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-H310M-V3,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+EX-H310M-V3 R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+EX-H310M-V3 R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+EX-H310M-V3 R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+EX-H310M-V3 R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-H310M-V3 R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+EX-H310M-V3 R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-H310M-V3 R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-H310M-V3 R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-H310M-V3 R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+EX-H310M-V3 R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-H310M-V3 R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-H310M-V3 R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+EX-H310M-V3 R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+H310A-EM-A,0401,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+H310A-EM-A,0401,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+H310A-EM-A,0401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+H310A-EM-A,0401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+H310A-EM-A,0401,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+H310A-EM-A,0401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310A-EM-A,0401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310A-EM-A,0401,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+H310A-EM-A,0401,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+H310A-EM-A,0401,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+H310A-EM-A,0401,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+H310A-EM-A,0401,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+H310A-EM-A,0401,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+H310I-IM-A R2.0,1701,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+H310I-IM-A R2.0,1701,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+H310I-IM-A R2.0,1701,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+H310I-IM-A R2.0,1701,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+H310I-IM-A R2.0,1701,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+H310I-IM-A R2.0,1701,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310I-IM-A R2.0,1701,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310I-IM-A R2.0,1701,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+H310I-IM-A R2.0,1701,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+H310I-IM-A R2.0,1701,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+H310I-IM-A R2.0,1701,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+H310I-IM-A R2.0,1701,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+H310I-IM-A R2.0,1701,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+H310M-IM-A,1605,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+H310M-IM-A,1605,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+H310M-IM-A,1605,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+H310M-IM-A,1605,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+H310M-IM-A,1605,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+H310M-IM-A,1605,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M-IM-A,1605,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M-IM-A,1605,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+H310M-IM-A,1605,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+H310M-IM-A,1605,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+H310M-IM-A,1605,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+H310M-IM-A,1605,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+H310M-IM-A,1605,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+H370 MINING MASTER,1406,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+H370 MINING MASTER,1406,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+H370 MINING MASTER,1406,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+H370 MINING MASTER,1406,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+H370 MINING MASTER,1406,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+H370 MINING MASTER,1406,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H370 MINING MASTER,1406,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H370 MINING MASTER,1406,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+H370 MINING MASTER,1406,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+H370 MINING MASTER,1406,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+H370 MINING MASTER,1406,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+H370 MINING MASTER,1406,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+H370 MINING MASTER,1406,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+H370 MINING MASTER,1406,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+H370 MINING MASTER,1406,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+H370 MINING MASTER,1406,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+H370 MINING MASTER,1406,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B360-PLUS,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B360-PLUS,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B360-PLUS,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B360-PLUS,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B360-PLUS,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B360-PLUS,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B360-PLUS,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B360-PLUS,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B360-PLUS,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B360-PLUS,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B360-PLUS,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360-PLUS,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B360-PLUS,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B360-PLUS,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360-PLUS,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B360M-A,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B360M-A,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B360M-A,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B360M-A,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B360M-A,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B360M-A,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B360M-A,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B360M-A,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B360M-A,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B360M-A,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B360M-A,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360M-A,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B360M-A,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B360M-A,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360M-A,3202,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B360M-C,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B360M-C,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B360M-C,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B360M-C,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B360M-C,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B360M-C,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B360M-C,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B360M-C,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B360M-C,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B360M-C,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B360M-C,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360M-C,3202,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B360M-C,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B360M-C,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360M-C,3202,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B360M-D,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B360M-D,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B360M-D,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B360M-D,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B360M-D,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B360M-D,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B360M-D,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B360M-D,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B360M-D,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B360M-D,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B360M-D,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360M-D,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B360M-D,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360M-K,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B360M-K,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B360M-K,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B360M-K,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B360M-K,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B360M-K,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B360M-K,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B360M-K,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B360M-K,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B360M-K,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B360M-K,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B360M-K,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B360M-K,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B365-PLUS,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B365-PLUS,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B365-PLUS,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B365-PLUS,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B365-PLUS,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B365-PLUS,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B365-PLUS,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B365-PLUS,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B365-PLUS,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B365-PLUS,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B365-PLUS,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B365-PLUS,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B365-PLUS,2208,NCT679x,fan,5,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B365-PLUS,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B365-PLUS,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B365-PLUS,2208,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B365-PLUS,2208,NCT679x,control,5,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B365M-A,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B365M-A,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B365M-A,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B365M-A,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B365M-A,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B365M-A,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B365M-A,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B365M-A,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B365M-A,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B365M-A,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B365M-A,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B365M-A,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B365M-A,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B365M-A,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B365M-A,2208,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B365M-C,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B365M-C,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B365M-C,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B365M-C,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B365M-C,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B365M-C,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B365M-C,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B365M-C,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B365M-C,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B365M-C,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B365M-C,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B365M-C,2208,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B365M-C,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B365M-C,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B365M-C,2208,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B365M-K,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B365M-K,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B365M-K,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B365M-K,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B365M-K,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B365M-K,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B365M-K,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B365M-K,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B365M-K,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B365M-K,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B365M-K,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B365M-K,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B365M-K,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310-PLUS,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310-PLUS,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310-PLUS,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310-PLUS,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310-PLUS,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310-PLUS,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310-PLUS,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310-PLUS,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310-PLUS,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310-PLUS,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H310-PLUS,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310-PLUS,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H310-PLUS,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H310-PLUS,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310-PLUS,3202,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H310-PLUS R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310-PLUS R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310-PLUS R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310-PLUS R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310-PLUS R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310-PLUS R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310-PLUS R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310-PLUS R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310-PLUS R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310-PLUS R2.0,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H310-PLUS R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310-PLUS R2.0,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H310-PLUS R2.0,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H310-PLUS R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310-PLUS R2.0,2208,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H310I-PLUS,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310I-PLUS,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310I-PLUS,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310I-PLUS,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310I-PLUS,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310I-PLUS,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310I-PLUS,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310I-PLUS,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310I-PLUS,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310I-PLUS,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H310I-PLUS,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310I-PLUS,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H310I-PLUS,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H310I-PLUS,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310I-PLUS,3202,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310I-PLUS R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310I-PLUS R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310I-PLUS R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310I-PLUS R2.0,2208,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H310M2 R2.0,1206,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M2 R2.0,1206,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M2 R2.0,1206,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M2 R2.0,1206,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M2 R2.0,1206,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M2 R2.0,1206,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M2 R2.0,1206,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M2 R2.0,1206,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M2 R2.0,1206,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M2 R2.0,1206,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M2 R2.0,1206,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M2 R2.0,1206,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M2 R2.0,1206,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M2 R2.0/FPT II,1605,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-A,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-A,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-A,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-A,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-A,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-A,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-A,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-A,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-A,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-A,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-A,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-A,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-A,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-A R2.0,2209,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-A R2.0,2209,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-A R2.0,2209,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-A R2.0,2209,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-A R2.0,2209,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-A R2.0,2209,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-A R2.0,2209,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-A R2.0,2209,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-A R2.0,2209,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-A R2.0,2209,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-A R2.0,2209,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-A R2.0,2209,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-A R2.0,2209,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-C,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-C,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-C,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-C,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-C,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-C,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-C,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-C,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-C,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-C,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-C,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-C,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-C,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-C R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-C R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-C R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-C R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-C R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-C R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-C R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-C R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-C R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-C R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-C R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-C R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-C R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-C/PS R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-C/PS R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-C/PS R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-C/PS R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-CS R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-CS R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-CS R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-CS R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-CS R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-CS R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-CS R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-CS R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-CS R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-CS R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-CS R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-CS R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-CS R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-D,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-D,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-D,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-D,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-D,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-D,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-D,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-D,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-D,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-D,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-D,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-D,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-D,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-D R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-D R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-D R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-D R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-D R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-D R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-D R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-D R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-D R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-D R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-D R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-D R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-D R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-DASH,2812,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-DASH,2812,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-DASH,2812,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-DASH,2812,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-DASH,2812,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-DASH,2812,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-DASH,2812,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-DASH,2812,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-DASH,2812,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-DASH,2812,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-DASH,2812,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-DASH,2812,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-DASH,2812,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-DASH R2.0,2209,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-DASH R2.0,2209,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-DASH R2.0,2209,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-DASH R2.0,2209,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-DASH R2.0,2209,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-DASH R2.0,2209,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-DASH R2.0,2209,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-DASH R2.0,2209,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-DASH R2.0,2209,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-DASH R2.0,2209,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-DASH R2.0,2209,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-DASH R2.0,2209,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-DASH R2.0,2209,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-E,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-E,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-E,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-E,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-E,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-E,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-E,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-E,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-E,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-E,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-E,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-E,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-E,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-E R2.0,2209,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-E R2.0,2209,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-E R2.0,2209,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-E R2.0,2209,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-E R2.0,2209,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-E R2.0,2209,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-E R2.0,2209,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-E R2.0,2209,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-E R2.0,2209,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-E R2.0,2209,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-E R2.0,2209,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-E R2.0,2209,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-E R2.0,2209,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-E R2.0/BR,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-E R2.0/BR,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-E R2.0/BR,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-E R2.0/BR,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-E/BR,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-E/BR,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-E/BR,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-E/BR,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-E/BR,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-E/BR,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-E/BR,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-E/BR,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-E/BR,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-E/BR,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-E/BR,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-E/BR,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-E/BR,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-F,3402,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-F,3402,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-F,3402,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-F,3402,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-F,3402,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-F,3402,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-F,3402,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-F,3402,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-F,3402,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-F,3402,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-F,3402,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-F,3402,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-F,3402,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-F R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-F R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-F R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-F R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-F R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-F R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-F R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-F R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-F R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-F R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-F R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-F R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-F R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-K,3204,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-K,3204,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-K,3204,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-K,3204,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-K,3204,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-K,3204,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-K,3204,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-K,3204,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-K,3204,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-K,3204,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-K,3204,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-K,3204,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-K,3204,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-K R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-K R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-K R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-K R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-K R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-K R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-K R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-K R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-K R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-K R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-K R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-K R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-K R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-R R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310M-R R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310M-R R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310M-R R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310M-R R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310M-R R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310M-R R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310M-R R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310M-R R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310M-R R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-R R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310M-R R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310M-R R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310T,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310T,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310T,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310T,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310T,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310T,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310T,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310T,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310T,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310T,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310T,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310T,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310T,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310T R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H310T R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H310T R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H310T R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H310T R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H310T R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H310T R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H310T R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H310T R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H310T R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310T R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H310T R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H310T R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H370-A,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H370-A,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H370-A,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H370-A,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H370-A,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H370-A,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H370-A,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H370-A,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H370-A,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H370-A,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H370-A,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H370-A,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H370-A,3101,NCT679x,fan,5,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME H370-A,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H370-A,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H370-A,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H370-A,3101,NCT679x,control,5,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME H370-PLUS,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H370-PLUS,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H370-PLUS,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H370-PLUS,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H370-PLUS,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H370-PLUS,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H370-PLUS,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H370-PLUS,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H370-PLUS,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H370-PLUS,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H370-PLUS,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H370-PLUS,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H370-PLUS,3101,NCT679x,fan,5,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME H370-PLUS,3101,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H370-PLUS,3101,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H370-PLUS,3101,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H370-PLUS,3101,NCT679x,control,5,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME H370M-PLUS,3201,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME H370M-PLUS,3201,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H370M-PLUS,3201,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H370M-PLUS,3201,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H370M-PLUS,3201,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H370M-PLUS,3201,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H370M-PLUS,3201,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H370M-PLUS,3201,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H370M-PLUS,3201,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME H370M-PLUS,3201,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H370M-PLUS,3201,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H370M-PLUS,3201,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H370M-PLUS,3201,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+PRIME H370M-PLUS,3201,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME H370M-PLUS,3201,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME H370M-PLUS,3201,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME H370M-PLUS,3201,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME J4005I-C,1810,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME J4005I-C,1810,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME J4005I-C,1810,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME J4005I-C,1810,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME J4005I-C,1810,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME J4005I-C,1810,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME J4005I-C,1810,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME J4005I-C,1810,NCT679x,temperature,1,CPU Temperature,,CPU,,same
+PRIME J4005I-C,1810,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME J4005I-C,1810,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME J4005I-C,1810,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME J4005I-C/BR,1810,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME J4005I-C/BR,1810,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME J4005I-C/BR,1810,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME J4005I-C/BR,1810,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME J4005I-C/BR,1810,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME J4005I-C/BR,1810,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME J4005I-C/BR,1810,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME J4005I-C/BR,1810,NCT679x,temperature,1,CPU Temperature,,CPU,,same
+PRIME J4005I-C/BR,1810,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME J4005I-C/BR,1810,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME J4005I-C/BR,1810,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME N4000T,1405,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME N4000T,1405,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME N4000T,1405,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME N4000T,1405,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME N4000T,1405,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME N4000T,1405,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME N4000T,1405,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME N4000T,1405,NCT679x,temperature,1,CPU Temperature,,CPU,,same
+PRIME N4000T,1405,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME N4000T,1405,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME N4000T,1405,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Q370M-C,2811,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME Q370M-C,2811,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Q370M-C,2811,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Q370M-C,2811,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Q370M-C,2811,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Q370M-C,2811,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Q370M-C,2811,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Q370M-C,2811,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Q370M-C,2811,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Q370M-C,2811,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Q370M-C,2811,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Q370M-C,2811,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Q370M-C,2811,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Q370M-C,2811,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Q370M-C,2811,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z370-A,3005,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME Z370-A,3005,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z370-A,3005,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z370-A,3005,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z370-A,3005,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z370-A,3005,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+PRIME Z370-A,3005,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z370-A,3005,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z370-A,3005,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+PRIME Z370-A,3005,NCT679x,voltage,11,CPU System Agent Voltage,1,CPU System Agent,1,same
+PRIME Z370-A,3005,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+PRIME Z370-A,3005,NCT679x,voltage,14,CPU VCCIO Voltage,1,CPU VCCIO,1,same
+PRIME Z370-A,3005,NCT679x,voltage,,CPU Standby Voltage,1,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,voltage,,DMI Voltage,1,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z370-A,3005,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z370-A,3005,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z370-A,3005,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z370-A,3005,NCT679x,fan,2,M.2 Fan Speed,,M.2 Fan,,same
+PRIME Z370-A,3005,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+PRIME Z370-A,3005,NCT679x,fan,5,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z370-A,3005,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+PRIME Z370-A,3005,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A,3005,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A,3005,NCT679x,control,2,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A,3005,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A,3005,NCT679x,control,5,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A II,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME Z370-A II,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z370-A II,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z370-A II,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z370-A II,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z370-A II,3004,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+PRIME Z370-A II,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z370-A II,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z370-A II,3004,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+PRIME Z370-A II,3004,NCT679x,voltage,11,CPU System Agent Voltage,1,CPU System Agent,1,same
+PRIME Z370-A II,3004,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+PRIME Z370-A II,3004,NCT679x,voltage,14,CPU VCCIO Voltage,1,CPU VCCIO,1,same
+PRIME Z370-A II,3004,NCT679x,voltage,,CPU Standby Voltage,1,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,voltage,,DMI Voltage,1,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z370-A II,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z370-A II,3004,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z370-A II,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z370-A II,3004,NCT679x,fan,2,M.2 Fan Speed,,M.2 Fan,,same
+PRIME Z370-A II,3004,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+PRIME Z370-A II,3004,NCT679x,fan,5,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z370-A II,3004,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+PRIME Z370-A II,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A II,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A II,3004,NCT679x,control,2,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A II,3004,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-A II,3004,NCT679x,control,5,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME Z370-P,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z370-P,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z370-P,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z370-P,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z370-P,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z370-P,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z370-P,3004,NCT679x,temperature,3,MotherBoard Temperature,,Motherboard,,same
+PRIME Z370-P,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z370-P,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z370-P,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z370-P,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z370-P,3004,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+PRIME Z370-P,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P,3004,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P II,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME Z370-P II,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z370-P II,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z370-P II,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z370-P II,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z370-P II,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z370-P II,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z370-P II,3004,NCT679x,temperature,3,MotherBoard Temperature,,Motherboard,,same
+PRIME Z370-P II,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z370-P II,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z370-P II,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z370-P II,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z370-P II,3004,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+PRIME Z370-P II,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P II,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P II,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370-P II,3004,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z370M-PLUS II,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME Z370M-PLUS II,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z370M-PLUS II,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z370M-PLUS II,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z370M-PLUS II,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z370M-PLUS II,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z370M-PLUS II,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z370M-PLUS II,3004,NCT679x,temperature,3,MotherBoard Temperature,,Motherboard,,same
+PRIME Z370M-PLUS II,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z370M-PLUS II,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z370M-PLUS II,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z370M-PLUS II,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z370M-PLUS II,3004,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z370M-PLUS II,3004,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z370M-PLUS II,3004,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z390-A,2203,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+PRIME Z390-A,2203,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z390-A,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z390-A,2203,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z390-A,2203,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME Z390-A,2203,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
+PRIME Z390-A,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z390-A,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z390-A,2203,NCT679x,voltage,10,DRAM Voltage,2.22,DIMM,2.22,same
+PRIME Z390-A,2203,NCT679x,voltage,11,CPU VCCIO Voltage,2,CPU VCCIO,2,same
+PRIME Z390-A,2203,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+PRIME Z390-A,2203,NCT679x,voltage,14,CPU System Agent Voltage,2,CPU System Agent,2,same
+PRIME Z390-A,2203,NCT679x,voltage,,Core PLL Voltage,4,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,voltage,,CPU Standby Voltage,4,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z390-A,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z390-A,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,temperature,,T Sensor Temperature,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z390-A,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z390-A,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z390-A,2203,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+PRIME Z390-A,2203,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+PRIME Z390-A,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+PRIME Z390-A,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+PRIME Z390-A,2203,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A,2203,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A,2203,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A,2203,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A,2203,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A,2203,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A_H10,2203,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z390-A_H10,2203,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z390-A_H10,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z390-A_H10,2203,NCT679x,voltage,10,DRAM Voltage,2.22,DIMM,2.22,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,11,CPU VCCIO Voltage,2,CPU VCCIO,2,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,14,CPU System Agent Voltage,2,CPU System Agent,2,same
+PRIME Z390-A_H10,2203,NCT679x,voltage,,Core PLL Voltage,4,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,voltage,,CPU Standby Voltage,4,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z390-A_H10,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z390-A_H10,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,temperature,,T Sensor Temperature,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z390-A_H10,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z390-A_H10,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z390-A_H10,2203,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+PRIME Z390-A_H10,2203,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+PRIME Z390-A_H10,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+PRIME Z390-A_H10,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+PRIME Z390-A_H10,2203,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A_H10,2203,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A_H10,2203,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A_H10,2203,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A_H10,2203,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-A_H10,2203,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-P,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+PRIME Z390-P,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z390-P,3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z390-P,3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z390-P,3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z390-P,3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z390-P,3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z390-P,3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z390-P,3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z390-P,3006,NCT679x,temperature,,PCH Temperature,,,,LibreHardwareMonitor doesn't read this input
+PRIME Z390-P,3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z390-P,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z390-P,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z390-P,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+PRIME Z390-P,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-P,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-P,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390-P,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390M-PLUS,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+PRIME Z390M-PLUS,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z390M-PLUS,3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z390M-PLUS,3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z390M-PLUS,3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z390M-PLUS,3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z390M-PLUS,3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z390M-PLUS,3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z390M-PLUS,3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME Z390M-PLUS,3006,NCT679x,temperature,,PCH Temperature,,,,LibreHardwareMonitor doesn't read this input
+PRIME Z390M-PLUS,3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z390M-PLUS,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z390M-PLUS,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z390M-PLUS,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+PRIME Z390M-PLUS,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390M-PLUS,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390M-PLUS,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME Z390M-PLUS,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRO H310M-R R2.0 WI-FI,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS C246-ACE,2203,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+Pro WS C246-ACE,2203,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Pro WS C246-ACE,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS C246-ACE,2203,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS C246-ACE,2203,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+Pro WS C246-ACE,2203,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
+Pro WS C246-ACE,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS C246-ACE,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS C246-ACE,2203,NCT679x,voltage,10,DRAM Voltage,2.22,DIMM,2.22,same
+Pro WS C246-ACE,2203,NCT679x,voltage,11,CPU VCCIO Voltage,2,CPU VCCIO,2,same
+Pro WS C246-ACE,2203,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+Pro WS C246-ACE,2203,NCT679x,voltage,14,CPU System Agent Voltage,2,CPU System Agent,2,same
+Pro WS C246-ACE,2203,NCT679x,voltage,,Core PLL Voltage,4,,,on the embedded controller
+Pro WS C246-ACE,2203,NCT679x,voltage,,CPU Standby Voltage,4,,,on the embedded controller
+Pro WS C246-ACE,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS C246-ACE,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro WS C246-ACE,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+Pro WS C246-ACE,2203,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS C246-ACE,2203,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS C246-ACE,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS C246-ACE,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS C246-ACE,2203,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS C246-ACE,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+Pro WS C246-ACE,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS C246-ACE,2203,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS C246-ACE,2203,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS C246-ACE,2203,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS C246-ACE,2203,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS C246-ACE,2203,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+Q370M-IM-A,0803,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+Q370M-IM-A,0803,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Q370M-IM-A,0803,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Q370M-IM-A,0803,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Q370M-IM-A,0803,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+Q370M-IM-A,0803,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Q370M-IM-A,0803,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Q370M-IM-A,0803,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Q370M-IM-A,0803,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Q370M-IM-A,0803,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Q370M-IM-A,0803,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Q370M-IM-A,0803,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Q370M-IM-A,0803,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Q370M-IM-A,0803,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Q370M-IM-A,0803,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,voltage,0,,,Vcore,1,supply inside the chip
+ROG MAXIMUS XI APEX,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG MAXIMUS XI APEX,2203,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+ROG MAXIMUS XI APEX,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG MAXIMUS XI APEX,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG MAXIMUS XI APEX,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG MAXIMUS XI APEX,2203,NCT679x,temperature,,T Sensor Temperature,,,,on the embedded controller
+ROG MAXIMUS XI APEX,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI APEX,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI APEX,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI APEX,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI APEX,2203,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,fan,4,High Amp Fan Speed,,High Amp Fan,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG MAXIMUS XI APEX,2203,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,control,4,High Amp Fan Speed,,High Amp Fan,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,control,5,W_PUMP+ Speed,,Water Pump,,same
+ROG MAXIMUS XI APEX,2203,NCT679x,control,6,AIO PUMP Speed,,AIO Pump,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,voltage,0,,,Vcore,1,supply inside the chip
+ROG MAXIMUS XI CODE,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG MAXIMUS XI CODE,2203,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+ROG MAXIMUS XI CODE,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG MAXIMUS XI CODE,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,,T Sensor Temperature,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,4,High Amp Fan Speed,,High Amp Fan,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG MAXIMUS XI CODE,2203,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,control,4,High Amp Fan Speed,,High Amp Fan,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,control,5,W_PUMP+ Speed,,Water Pump,,same
+ROG MAXIMUS XI CODE,2203,NCT679x,control,6,AIO PUMP Speed,,AIO Pump,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,voltage,0,,,Vcore,1,supply inside the chip
+ROG MAXIMUS XI EXTREME,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG MAXIMUS XI EXTREME,2203,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+ROG MAXIMUS XI EXTREME,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG MAXIMUS XI EXTREME,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,T Sensor Temperature,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,3,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,4,Radiator Fan 2 Speed,,Radiator Fan #2,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,5,W_PUMP+ 1 Speed,,Water Pump #1,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,6,W_PUMP+ 2 Speed,,Water Pump #2,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG MAXIMUS XI EXTREME,2203,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,control,3,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,control,4,Radiator Fan 2 Speed,,Radiator Fan #2,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,control,5,W_PUMP+ 1 Speed,,Water Pump #1,,same
+ROG MAXIMUS XI EXTREME,2203,NCT679x,control,6,W_PUMP+ 2 Speed,,Water Pump #2,,same
+ROG MAXIMUS XI GENE,2203,NCT679x,voltage,0,,,Vcore,1,supply inside the chip
+ROG MAXIMUS XI GENE,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG MAXIMUS XI GENE,2203,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+ROG MAXIMUS XI GENE,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG MAXIMUS XI GENE,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG MAXIMUS XI GENE,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG MAXIMUS XI GENE,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG MAXIMUS XI GENE,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG MAXIMUS XI GENE,2203,NCT679x,temperature,,T Sensor Temperature,,,,on the embedded controller
+ROG MAXIMUS XI GENE,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI GENE,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI GENE,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI GENE,2203,NCT679x,temperature,,,,,,on the embedded controller
+ROG MAXIMUS XI GENE,2203,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG MAXIMUS XI GENE,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS XI GENE,2203,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG MAXIMUS XI GENE,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+ROG MAXIMUS XI GENE,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG MAXIMUS XI GENE,2203,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG MAXIMUS XI GENE,2203,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG MAXIMUS XI GENE,2203,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG MAXIMUS XI GENE,2203,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,11,CPU System Agent/CPU VCCIO Voltage,2,CPU System Agent / VCCIO,2,same
+ROG STRIX B360-F GAMING,3301,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX B360-F GAMING,3301,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX B360-F GAMING,3301,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG STRIX B360-F GAMING,3301,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG STRIX B360-F GAMING,3301,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,2,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX B360-F GAMING,3301,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX B360-F GAMING,3301,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-F GAMING,3301,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-F GAMING,3301,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-F GAMING,3301,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-F GAMING,3301,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-G GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B360-G GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B360-G GAMING,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B360-G GAMING,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B360-G GAMING,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B360-G GAMING,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B360-G GAMING,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B360-G GAMING,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B360-G GAMING,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B360-G GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B360-G GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B360-G GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B360-G GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B360-G GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-G GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-G GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-G GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B360-H GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B360-H GAMING,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B360-H GAMING,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B360-H GAMING,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B360-H GAMING,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B360-H GAMING,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B360-H GAMING,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,temperature,3,PCH Temperature,,PCH,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,temperature,4,T_Sensor Temperature,,T_Sensor,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,fan,2,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B360-H GAMING,3202,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING,3202,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING,3202,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING,3202,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,temperature,3,PCH Temperature,,PCH,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,temperature,4,T_Sensor Temperature,,T_Sensor,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,2,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-H GAMING/OPTANE,2418,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-I GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B360-I GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B360-I GAMING,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B360-I GAMING,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B360-I GAMING,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B360-I GAMING,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B360-I GAMING,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B360-I GAMING,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B360-I GAMING,3202,NCT679x,temperature,4,T_Sensor Temperature,,T_Sensor,,same
+ROG STRIX B360-I GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B360-I GAMING,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX B360-I GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B360-I GAMING,3202,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B360-I GAMING,3202,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-I GAMING,3202,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B360-I GAMING,3202,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,11,CPU System Agent Voltage,2,CPU System Agent,2,same
+ROG STRIX B365-F GAMING,2208,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX B365-F GAMING,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B365-F GAMING,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B365-F GAMING,2208,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX B365-F GAMING,2208,NCT679x,temperature,,T_Sensor1 Temperature,,,,on the embedded controller
+ROG STRIX B365-F GAMING,2208,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG STRIX B365-F GAMING,2208,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG STRIX B365-F GAMING,2208,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,2,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX B365-F GAMING,2208,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX B365-F GAMING,2208,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-F GAMING,2208,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-F GAMING,2208,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-F GAMING,2208,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-F GAMING,2208,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-G GAMING,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B365-G GAMING,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B365-G GAMING,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B365-G GAMING,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B365-G GAMING,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B365-G GAMING,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B365-G GAMING,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B365-G GAMING,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B365-G GAMING,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B365-G GAMING,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B365-G GAMING,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B365-G GAMING,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B365-G GAMING,2208,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B365-G GAMING,2208,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-G GAMING,2208,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-G GAMING,2208,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B365-G GAMING,2208,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,11,CPU System Agent/CPU VCCIO Voltage,2,CPU System Agent / VCCIO,2,same
+ROG STRIX H370-F GAMING,3101,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX H370-F GAMING,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX H370-F GAMING,3101,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG STRIX H370-F GAMING,3101,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG STRIX H370-F GAMING,3101,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,2,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX H370-F GAMING,3101,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX H370-F GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-F GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-F GAMING,3101,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-F GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-F GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-I GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX H370-I GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX H370-I GAMING,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX H370-I GAMING,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX H370-I GAMING,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX H370-I GAMING,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX H370-I GAMING,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX H370-I GAMING,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX H370-I GAMING,3202,NCT679x,temperature,4,T_Sensor Temperature,,T_Sensor,,same
+ROG STRIX H370-I GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX H370-I GAMING,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX H370-I GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX H370-I GAMING,3202,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX H370-I GAMING,3202,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-I GAMING,3202,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX H370-I GAMING,3202,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,11,CPU System Agent Voltage,1,CPU System Agent,1,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,14,CPU VCCIO Voltage,1,CPU VCCIO,1,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,,CPU Standby Voltage,1,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,voltage,,DMI Voltage,1,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,2,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,5,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX Z370-E GAMING,3005,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-E GAMING,3005,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-E GAMING,3005,NCT679x,control,2,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-E GAMING,3005,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-E GAMING,3005,NCT679x,control,5,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,11,CPU System Agent Voltage,1,CPU System Agent,1,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,14,CPU VCCIO Voltage,1,CPU VCCIO,1,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,,CPU Standby Voltage,1,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,voltage,,DMI Voltage,1,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,2,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,5,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX Z370-F GAMING,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-F GAMING,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-F GAMING,3004,NCT679x,control,2,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-F GAMING,3004,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-F GAMING,3004,NCT679x,control,5,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,11,CPU System Agent Voltage,1,CPU System Agent,1,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,14,CPU VCCIO Voltage,1,CPU VCCIO,1,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,,CPU Standby Voltage,1,,,on the embedded controller
+ROG STRIX Z370-G GAMING,3004,NCT679x,voltage,,DMI Voltage,1,,,on the embedded controller
+ROG STRIX Z370-G GAMING,3004,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX Z370-G GAMING,3004,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z370-G GAMING,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z370-G GAMING,3004,NCT679x,fan,,W_PUMP+ Speed,,,,on the embedded controller
+ROG STRIX Z370-G GAMING,3004,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z370-G GAMING,3004,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,11,CPU System Agent Voltage,1,CPU System Agent,1,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,14,CPU VCCIO Voltage,1,CPU VCCIO,1,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,,CPU Standby Voltage,1,,,on the embedded controller
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,voltage,,DMI Voltage,1,,,on the embedded controller
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,fan,,W_PUMP+ Speed,,,,on the embedded controller
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z370-G GAMING (WI-FI AC),3005,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,11,CPU System Agent Voltage,1,CPU System Agent,1,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,13,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,14,CPU VCCIO Voltage,1,CPU VCCIO,1,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,,CPU Standby Voltage,1,,,on the embedded controller
+ROG STRIX Z370-I GAMING,3005,NCT679x,voltage,,DMI Voltage,1,,,on the embedded controller
+ROG STRIX Z370-I GAMING,3005,NCT679x,temperature,3,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX Z370-I GAMING,3005,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z370-I GAMING,3005,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX Z370-I GAMING,3005,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-I GAMING,3005,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z370-I GAMING,3005,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,10,DRAM Voltage,2.22,DIMM,2.22,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,11,CPU VCCIO Voltage,2,CPU VCCIO,2,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,14,CPU System Agent Voltage,2,CPU System Agent,2,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,,Core PLL Voltage,4,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,voltage,,CPU Standby Voltage,4,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,temperature,,T Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX Z390-E GAMING,2203,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-E GAMING,2203,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-E GAMING,2203,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-E GAMING,2203,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-E GAMING,2203,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-E GAMING,2203,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,10,DRAM Voltage,2.22,DIMM,2.22,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,11,CPU VCCIO Voltage,2,CPU VCCIO,2,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,14,CPU System Agent Voltage,2,CPU System Agent,2,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,,Core PLL Voltage,4,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,voltage,,CPU Standby Voltage,4,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,temperature,,T Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX Z390-F GAMING,2203,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-F GAMING,2203,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-F GAMING,2203,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-F GAMING,2203,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-F GAMING,2203,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-F GAMING,2203,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-H GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z390-H GAMING,3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z390-H GAMING,3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z390-H GAMING,3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,temperature,3,T_Sensor Temperature,,T_Sensor,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,temperature,,PCH Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX Z390-H GAMING,3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX Z390-H GAMING,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-H GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-H GAMING,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-H GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,6,CPU Graphics Voltage,2,CPU Graphics,2,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,10,DRAM Voltage,2,DIMM,2,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,11,CPU VCCIO Voltage,2,CPU VCCIO,2,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,14,CPU System Agent Voltage,1,CPU System Agent,1,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,voltage,,CPU Standby Voltage,2,,,on the embedded controller
+ROG STRIX Z390-I GAMING,3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX Z390-I GAMING,3006,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z390-I GAMING,3006,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX Z390-I GAMING,3006,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-I GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX Z390-I GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B360-PLUS GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B360-PLUS GAMING,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B360-PLUS GAMING,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B360-PLUS GAMING,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B360-PLUS GAMING,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B360-PLUS GAMING,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B360-PLUS GAMING,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B360-PLUS GAMING,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B360-PLUS GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360-PLUS GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360-PLUS GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360-PLUS GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF B360-PLUS GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING S,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B360-PLUS GAMING S,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B360-PLUS GAMING S,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B360-PLUS GAMING S,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B360-PLUS GAMING S,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B360-PLUS GAMING S,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B360-PLUS GAMING S,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B360-PLUS GAMING S,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B360-PLUS GAMING S,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B360-PLUS GAMING S,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360-PLUS GAMING S,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360-PLUS GAMING S,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360-PLUS GAMING S,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF B360-PLUS GAMING S,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING S,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING S,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PLUS GAMING S,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B360-PRO GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B360-PRO GAMING,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B360-PRO GAMING,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B360-PRO GAMING,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B360-PRO GAMING,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B360-PRO GAMING,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B360-PRO GAMING,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B360-PRO GAMING,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B360-PRO GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360-PRO GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360-PRO GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360-PRO GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF B360-PRO GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360-PRO GAMING (WI-FI),3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B360M-E GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B360M-E GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B360M-E GAMING,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B360M-E GAMING,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B360M-E GAMING,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B360M-E GAMING,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B360M-E GAMING,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B360M-E GAMING,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B360M-E GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B360M-E GAMING,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+TUF B360M-E GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360M-E GAMING,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+TUF B360M-E GAMING,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360M-PLUS GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B360M-PLUS GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B360M-PLUS GAMING,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B360M-PLUS GAMING,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B360M-PLUS GAMING,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B360M-PLUS GAMING,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B360M-PLUS GAMING,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B360M-PLUS GAMING,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B360M-PLUS GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B360M-PLUS GAMING,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360M-PLUS GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360M-PLUS GAMING,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360M-PLUS GAMING,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360M-PLUS GAMING,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360M-PLUS GAMING,3202,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B360M-PLUS GAMING S,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B360M-PLUS GAMING S,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B360M-PLUS GAMING S,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360M-PLUS GAMING S,3202,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B360M-PLUS GAMING/BR,3202,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B365-PLUS GAMING,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B365-PLUS GAMING,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B365-PLUS GAMING,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B365-PLUS GAMING,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B365-PLUS GAMING,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B365-PLUS GAMING,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B365-PLUS GAMING,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B365-PLUS GAMING,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B365-PLUS GAMING,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B365-PLUS GAMING,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B365-PLUS GAMING,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B365-PLUS GAMING,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B365-PLUS GAMING,2208,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF B365-PLUS GAMING,2208,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B365-PLUS GAMING,2208,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B365-PLUS GAMING,2208,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B365-PLUS GAMING,2208,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B365M-PLUS GAMING,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF B365M-PLUS GAMING,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF B365M-PLUS GAMING,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF B365M-PLUS GAMING,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF B365M-PLUS GAMING,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF B365M-PLUS GAMING,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B365M-PLUS GAMING,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B365M-PLUS GAMING,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF B365M-PLUS GAMING,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF B365M-PLUS GAMING,2208,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B365M-PLUS GAMING,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF B365M-PLUS GAMING,2208,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B365M-PLUS GAMING,2208,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B365M-PLUS GAMING,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF B365M-PLUS GAMING,2208,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF H310-PLUS GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF H310-PLUS GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF H310-PLUS GAMING,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF H310-PLUS GAMING,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF H310-PLUS GAMING,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF H310-PLUS GAMING,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF H310-PLUS GAMING,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF H310-PLUS GAMING,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF H310-PLUS GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF H310-PLUS GAMING,3202,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF H310-PLUS GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF H310-PLUS GAMING,3202,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF H310-PLUS GAMING,3202,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF H310-PLUS GAMING,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF H310-PLUS GAMING,3202,NCT679x,control,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF H310M-PLUS GAMING,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF H310M-PLUS GAMING,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF H310M-PLUS GAMING,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF H310M-PLUS GAMING,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF H310M-PLUS GAMING,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF H310M-PLUS GAMING,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF H310M-PLUS GAMING,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF H310M-PLUS GAMING,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF H310M-PLUS GAMING,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF H310M-PLUS GAMING,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+TUF H310M-PLUS GAMING,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF H310M-PLUS GAMING,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+TUF H310M-PLUS GAMING,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+TUF H310M-PLUS GAMING R2.0,2208,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+TUF H310M-PLUS GAMING/BR,3202,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF H370-PRO GAMING,3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF H370-PRO GAMING,3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF H370-PRO GAMING,3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF H370-PRO GAMING,3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF H370-PRO GAMING,3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF H370-PRO GAMING,3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF H370-PRO GAMING,3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF H370-PRO GAMING,3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF H370-PRO GAMING,3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF H370-PRO GAMING,3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF H370-PRO GAMING,3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF H370-PRO GAMING,3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF H370-PRO GAMING,3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF H370-PRO GAMING,3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING,3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING,3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING,3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,fan,4,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF H370-PRO GAMING (WI-FI),3101,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF Z370-PLUS GAMING,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF Z370-PLUS GAMING,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF Z370-PLUS GAMING,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF Z370-PLUS GAMING,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF Z370-PLUS GAMING,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF Z370-PLUS GAMING,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF Z370-PLUS GAMING,3004,NCT679x,temperature,3,MotherBoard Temperature,,Motherboard,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,fan,4,W_PUMP+ Speed,,Water Pump,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF Z370-PLUS GAMING,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING,3004,NCT679x,control,4,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING,3004,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING II,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF Z370-PLUS GAMING II,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF Z370-PLUS GAMING II,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF Z370-PLUS GAMING II,3004,NCT679x,temperature,3,MotherBoard Temperature,,Motherboard,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,fan,4,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF Z370-PLUS GAMING II,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING II,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING II,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z370-PLUS GAMING II,3004,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+TUF Z390-PLUS GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF Z390-PLUS GAMING,3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF Z390-PLUS GAMING,3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF Z390-PLUS GAMING,3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF Z390-PLUS GAMING,3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF Z390-PLUS GAMING,3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF Z390-PLUS GAMING,3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,temperature,,PCH Temperature,,,,LibreHardwareMonitor doesn't read this input
+TUF Z390-PLUS GAMING,3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF Z390-PLUS GAMING,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,temperature,,PCH Temperature,,,,LibreHardwareMonitor doesn't read this input
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PLUS GAMING (WI-FI),3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PRO GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+TUF Z390-PRO GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF Z390-PRO GAMING,3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF Z390-PRO GAMING,3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF Z390-PRO GAMING,3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF Z390-PRO GAMING,3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF Z390-PRO GAMING,3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF Z390-PRO GAMING,3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF Z390-PRO GAMING,3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF Z390-PRO GAMING,3006,NCT679x,temperature,,PCH Temperature,,,,LibreHardwareMonitor doesn't read this input
+TUF Z390-PRO GAMING,3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390-PRO GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390-PRO GAMING,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF Z390-PRO GAMING,3006,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF Z390-PRO GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+TUF Z390-PRO GAMING,3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF Z390-PRO GAMING,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PRO GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PRO GAMING,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PRO GAMING,3006,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390-PRO GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING,3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+TUF Z390M-PRO GAMING,3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF Z390M-PRO GAMING,3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF Z390M-PRO GAMING,3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF Z390M-PRO GAMING,3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF Z390M-PRO GAMING,3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF Z390M-PRO GAMING,3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF Z390M-PRO GAMING,3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF Z390M-PRO GAMING,3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING,3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING,3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING,3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF Z390M-PRO GAMING (WI-FI),3006,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+WS C246 PRO,2201,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+WS C246 PRO,2201,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+WS C246 PRO,2201,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+WS C246 PRO,2201,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+WS C246 PRO,2201,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+WS C246 PRO,2201,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+WS C246 PRO,2201,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+WS C246 PRO,2201,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+WS C246 PRO,2201,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+WS C246 PRO,2201,NCT679x,fan,0,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+WS C246 PRO,2201,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+WS C246 PRO,2201,NCT679x,fan,2,CPU Optional Fan Speed,,CPU Optional Fan,,same
+WS C246 PRO,2201,NCT679x,fan,3,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+WS C246 PRO,2201,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+WS C246 PRO,2201,NCT679x,fan,6,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+WS C246 PRO,2201,NCT679x,control,0,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+WS C246 PRO,2201,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+WS C246 PRO,2201,NCT679x,control,3,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+WS C246 PRO,2201,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+WS C246 PRO,2201,NCT679x,control,6,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+WS Z390 PRO,1502,NCT679x,voltage,0,CPU Core Voltage,1.11,Vcore,1.11,same
+WS Z390 PRO,1502,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+WS Z390 PRO,1502,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+WS Z390 PRO,1502,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+WS Z390 PRO,1502,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+WS Z390 PRO,1502,NCT679x,voltage,6,CPU Graphics Voltage,1.11,CPU Graphics,1.11,same
+WS Z390 PRO,1502,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+WS Z390 PRO,1502,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+WS Z390 PRO,1502,NCT679x,voltage,10,DRAM Voltage,2.22,DIMM,2.22,same
+WS Z390 PRO,1502,NCT679x,voltage,11,CPU VCCIO Voltage,2,CPU VCCIO,2,same
+WS Z390 PRO,1502,NCT679x,voltage,12,PCH Core Voltage,1,PCH Core,1,same
+WS Z390 PRO,1502,NCT679x,voltage,13,Core PLL Voltage,2,Core PLL,2,same
+WS Z390 PRO,1502,NCT679x,voltage,14,CPU System Agent Voltage,2,CPU System Agent,2,same
+WS Z390 PRO,1502,NCT679x,voltage,,CPU Standby Voltage,4,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+WS Z390 PRO,1502,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+WS Z390 PRO,1502,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+WS Z390 PRO,1502,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+WS Z390 PRO,1502,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+WS Z390 PRO,1502,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+WS Z390 PRO,1502,NCT679x,fan,4,High Amp Fan Speed,,High Amp Fan,,same
+WS Z390 PRO,1502,NCT679x,fan,6,W_PUMP+ Speed,,Water Pump,,same
+WS Z390 PRO,1502,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+WS Z390 PRO,1502,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+WS Z390 PRO,1502,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+WS Z390 PRO,1502,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+WS Z390 PRO,1502,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+WS Z390 PRO,1502,NCT679x,control,4,,,High Amp Fan,,not in the BIOS: the BIOS doesn't say which output this is
+WS Z390 PRO,1502,NCT679x,control,6,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+Z370-DRAGON,3004,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+Z370-DRAGON,3004,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Z370-DRAGON,3004,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Z370-DRAGON,3004,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Z370-DRAGON,3004,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+Z370-DRAGON,3004,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370-DRAGON,3004,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370-DRAGON,3004,NCT679x,temperature,3,MotherBoard Temperature,,Motherboard,,same
+Z370-DRAGON,3004,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Z370-DRAGON,3004,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Z370-DRAGON,3004,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Z370-DRAGON,3004,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Z370-DRAGON,3004,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+Z370-DRAGON,3004,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+Z370-DRAGON,3004,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+Z370-DRAGON,3004,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+Z370-DRAGON,3004,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is

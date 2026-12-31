@@ -1,0 +1,524 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+PRIME TRX40-PRO,2601,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+PRIME TRX40-PRO,2601,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME TRX40-PRO,2601,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME TRX40-PRO,2601,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME TRX40-PRO,2601,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+PRIME TRX40-PRO,2601,NCT679x,voltage,6,CPU SOC Voltage,1,CPU SoC,1,same
+PRIME TRX40-PRO,2601,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME TRX40-PRO,2601,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME TRX40-PRO,2601,NCT679x,voltage,11,DRAM Voltage CD,2,DIMM C/D,2,same
+PRIME TRX40-PRO,2601,NCT679x,voltage,13,DRAM Voltage AB,1,DIMM A/B,1,same
+PRIME TRX40-PRO,2601,NCT679x,voltage,14,1.8V PLL Voltage,1,1.8V PLL,1,same
+PRIME TRX40-PRO,2601,NCT679x,voltage,,Node Power Supply Unit Vin Voltage,1,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,voltage,,1.00V SB Voltage,2,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME TRX40-PRO,2601,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME TRX40-PRO,2601,NCT679x,temperature,10,Chipset Temperature,,Chipset,,same
+PRIME TRX40-PRO,2601,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME TRX40-PRO,2601,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,temperature,,EXT_Sensor1 Temperature,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,temperature,,EXT_Sensor2 Temperature,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,temperature,,EXT_Sensor3 Temperature,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,temperature,,Node Power Supply Unit Temperature,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME TRX40-PRO,2601,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME TRX40-PRO,2601,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME TRX40-PRO,2601,NCT679x,fan,4,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME TRX40-PRO,2601,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+PRIME TRX40-PRO,2601,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+PRIME TRX40-PRO,2601,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,,Extension Fan 4 Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,,Extension Fan 5 Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,,Extension Fan 6 Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,,Chipset Fan Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,fan,,Node Power Supply Unit Fan Speed,,,,on the embedded controller
+PRIME TRX40-PRO,2601,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME TRX40-PRO,2601,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME TRX40-PRO,2601,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME TRX40-PRO,2601,NCT679x,control,4,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME TRX40-PRO,2601,NCT679x,control,5,W_PUMP+ Speed,,Water Pump,,same
+PRIME TRX40-PRO,2601,NCT679x,control,6,AIO PUMP Speed,,AIO Pump,,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME TRX40-PRO S,2601,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,6,CPU SOC Voltage,1,CPU SoC,1,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME TRX40-PRO S,2601,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME TRX40-PRO S,2601,NCT679x,voltage,11,DRAM Voltage CD,2,DIMM C/D,2,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,13,DRAM Voltage AB,1,DIMM A/B,1,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,14,1.8V PLL Voltage,1,1.8V PLL,1,same
+PRIME TRX40-PRO S,2601,NCT679x,voltage,,Node Power Supply Unit Vin Voltage,1,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,voltage,,1.00V SB Voltage,2,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME TRX40-PRO S,2601,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME TRX40-PRO S,2601,NCT679x,temperature,10,Chipset Temperature,,Chipset,,same
+PRIME TRX40-PRO S,2601,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME TRX40-PRO S,2601,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,temperature,,EXT_Sensor1 Temperature,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,temperature,,EXT_Sensor2 Temperature,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,temperature,,EXT_Sensor3 Temperature,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,temperature,,Node Power Supply Unit Temperature,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME TRX40-PRO S,2601,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME TRX40-PRO S,2601,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME TRX40-PRO S,2601,NCT679x,fan,4,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME TRX40-PRO S,2601,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+PRIME TRX40-PRO S,2601,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+PRIME TRX40-PRO S,2601,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,,Extension Fan 4 Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,,Extension Fan 5 Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,,Extension Fan 6 Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,,Chipset Fan Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,fan,,Node Power Supply Unit Fan Speed,,,,on the embedded controller
+PRIME TRX40-PRO S,2601,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME TRX40-PRO S,2601,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME TRX40-PRO S,2601,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME TRX40-PRO S,2601,NCT679x,control,4,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME TRX40-PRO S,2601,NCT679x,control,5,W_PUMP+ Speed,,Water Pump,,same
+PRIME TRX40-PRO S,2601,NCT679x,control,6,AIO PUMP Speed,,AIO Pump,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,0,CPU Core0 Voltage,1.11,Vcore #1,1.11,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,5,CPU VDDIO,1.11,CPU VDDIO,1.11,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,6,CPU Core1 Voltage,1.11,Vcore #2,1.11,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,10,CHIPSET1 1.0V,2,Chipset #1 1.0V,2,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,11,VDD_11_S3 / MC Voltage,2.22,VDD 1.1V S3 / MC,2.22,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,13,CPU VSOC Voltage,1.11,CPU SoC,1.11,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,voltage,14,1.8V_RUN,1.11,1.8V,1.11,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,VRM_W Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,VRM_E Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,Chipset Temperature,,,,in the chipset
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,DIMM Group 1 (Max TS) Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,DIMM Group 2 (Max TS) Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,DIMM C1 Temperature,,,,in the DIMM
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,DIMM E1 Temperature,,,,in the DIMM
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,temperature,,DIMM G1 Temperature,,,,in the DIMM
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,5,Water Pump+ Speed,,Water Pump,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,,VRM_E Heatsink Fan Speed,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,fan,,VRM_W Heatsink Fan Speed,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS TRX50-SAGE WIFI,1405,NCT679x,control,5,Water Pump+ Speed,,Water Pump,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,0,CPU Core0 Voltage,1.11,Vcore #1,1.11,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,5,CPU VDDIO,1.11,CPU VDDIO,1.11,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,6,CPU Core1 Voltage,1.11,Vcore #2,1.11,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,10,CHIPSET1 1.0V,2,Chipset #1 1.0V,2,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,11,VDD_11_S3 / MC Voltage,2.22,VDD 1.1V S3 / MC,2.22,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,13,CPU VSOC Voltage,1.11,CPU SoC,1.11,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,voltage,14,1.8V_RUN,1.11,1.8V,1.11,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,VRM_W Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,VRM_E Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,Chipset Temperature,,,,in the chipset
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,DIMM Group 1 (Max TS) Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,DIMM Group 2 (Max TS) Temperature,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,DIMM C1 Temperature,,,,in the DIMM
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,DIMM E1 Temperature,,,,in the DIMM
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,temperature,,DIMM G1 Temperature,,,,in the DIMM
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,5,Water Pump+ Speed,,Water Pump,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,,VRM_W Heatsink Fan Speed,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,fan,,VRM_E Heatsink Fan Speed,,,,on the embedded controller
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS TRX50-SAGE WIFI A,0705,NCT679x,control,5,Water Pump+ Speed,,Water Pump,,same
+Pro WS W790-ACE,2003,NCT679x,voltage,0,,,Vcore,1,supply inside the chip
+Pro WS W790-ACE,2003,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS W790-ACE,2003,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Pro WS W790-ACE,2003,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS W790-ACE,2003,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS W790-ACE,2003,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+Pro WS W790-ACE,2003,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS W790-ACE,2003,NCT679x,temperature,13,Chipset Temperature,,Chipset,,same
+Pro WS W790-ACE,2003,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro WS W790-ACE,2003,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+Pro WS W790-ACE,2003,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS W790-ACE,2003,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W790-ACE,2003,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W790-ACE,2003,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W790-ACE,2003,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W790-ACE,2003,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W790-ACE,2003,NCT679x,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W790-ACE,2003,NCT679x,fan,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS W790-ACE,2003,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS W790-ACE,2003,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W790-ACE,2003,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W790-ACE,2003,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W790-ACE,2003,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W790-ACE,2003,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W790-ACE,2003,NCT679x,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W790-ACE,2003,NCT679x,control,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,voltage,0,,,Vcore,1,supply inside the chip
+Pro WS W790E-SAGE SE,2003,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS W790E-SAGE SE,2003,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Pro WS W790E-SAGE SE,2003,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS W790E-SAGE SE,2003,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS W790E-SAGE SE,2003,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+Pro WS W790E-SAGE SE,2003,NCT679x,temperature,,Chipset Temperature,,,,on the embedded controller
+Pro WS W790E-SAGE SE,2003,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS W790E-SAGE SE,2003,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,fan,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS W790E-SAGE SE,2003,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W790E-SAGE SE,2003,NCT679x,control,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS W890-SAGE,0603,NCT679x,voltage,0,Vcore 1.8V IN,2,CPU Input 1.8V,2,same
+Pro WS W890-SAGE,0603,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Pro WS W890-SAGE,0603,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS W890-SAGE,0603,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS W890-SAGE,0603,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+Pro WS W890-SAGE,0603,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS W890-SAGE,0603,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS W890-SAGE,0603,NCT679x,voltage,14,VCCD HV1 1.14V IN / MC Voltage,1.11,VCCD HV1,1.11,same
+Pro WS W890-SAGE,0603,NCT679x,voltage,,VCCD HV0 1.14V IN / MC Voltage,1.11,,,LibreHardwareMonitor doesn't read this input
+Pro WS W890-SAGE,0603,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS W890-SAGE,0603,NCT679x,temperature,,CPU Temperature,,,,"nobody has reported this board's chip yet, and the place depends on it"
+Pro WS W890-SAGE,0603,NCT679x,temperature,,CPU Package Temperature,,,,"nobody has reported this board's chip yet, and the place depends on it"
+Pro WS W890-SAGE,0603,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+Pro WS W890-SAGE,0603,NCT679x,temperature,,Chipset Temperature,,,,on the embedded controller
+Pro WS W890-SAGE,0603,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS W890-SAGE,0603,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W890-SAGE,0603,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W890-SAGE,0603,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W890-SAGE,0603,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W890-SAGE,0603,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W890-SAGE,0603,NCT679x,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W890-SAGE,0603,NCT679x,fan,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS W890-SAGE,0603,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS W890-SAGE,0603,NCT679x,fan,,VRM_W Heatsink Fan Speed,,,,on the embedded controller
+Pro WS W890-SAGE,0603,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W890-SAGE,0603,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W890-SAGE,0603,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W890-SAGE,0603,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W890-SAGE,0603,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W890-SAGE,0603,NCT679x,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W890-SAGE,0603,NCT679x,control,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,0,Vcore 1.8V IN,2,CPU Input 1.8V,2,same
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,14,VCCD HV1 1.14V IN / MC Voltage,1.11,VCCD HV1,1.11,same
+Pro WS W890E-SAGE SE,0603,NCT679x,voltage,,VCCD HV0 1.14V IN / MC Voltage,1.11,,,LibreHardwareMonitor doesn't read this input
+Pro WS W890E-SAGE SE,0603,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,temperature,,CPU Temperature,,,,"nobody has reported this board's chip yet, and the place depends on it"
+Pro WS W890E-SAGE SE,0603,NCT679x,temperature,,CPU Package Temperature,,,,"nobody has reported this board's chip yet, and the place depends on it"
+Pro WS W890E-SAGE SE,0603,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,temperature,,Chipset Temperature,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,temperature,,DIMM Thermistor Temperature,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,temperature,,USB4 Thermistor Temperature,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,,VRM_W Heatsink Fan Speed,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,,VRM_E Heatsink Fan Speed,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,,M.2 Fan Speed,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,fan,,USB4 Fan Speed,,,,on the embedded controller
+Pro WS W890E-SAGE SE,0603,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W890E-SAGE SE,0603,NCT679x,control,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,0,CPU Core0 Voltage,1.11,Vcore #1,1.11,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,4,12V Voltage,12,+12V,12,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,5,CPU VDDIO,1.11,CPU VDDIO,1.11,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,6,CPU Core1 Voltage,1.11,Vcore #2,1.11,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,10,CHIPSET1 1.0V,2,Chipset #1 1.0V,2,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,11,VDD_11_S3 / MC Voltage,2,VDD 1.1V S3 / MC,2,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,13,CPU VSOC Voltage,1.11,CPU SoC,1.11,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,voltage,14,1.8V_RUN,1.321,1.8V,1.321,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,VRM_W Temperature,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,VRM_E Temperature,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,Chipset Temperature,,,,in the chipset
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM Group 1 (Max TS) Temperature,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM Group 2 (Max TS) Temperature,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,USB4 Thermistor Temperature,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM C1 Temperature,,,,in the DIMM
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM D1 Temperature,,,,in the DIMM
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM E1 Temperature,,,,in the DIMM
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM F1 Temperature,,,,in the DIMM
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM G1 Temperature,,,,in the DIMM
+Pro WS WRX90E-SAGE SE,1405,NCT679x,temperature,,DIMM H1 Temperature,,,,in the DIMM
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,,VRM_W Heatsink Fan Speed,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,,VRM_E Heatsink Fan Speed,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,,M.2 Fan Speed,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,fan,,USB4 Fan Speed,,,,on the embedded controller
+Pro WS WRX90E-SAGE SE,1405,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS WRX90E-SAGE SE,1405,NCT679x,control,6,Water Pump+ Speed,,Water Pump,,same
+ROG DOMINUS EXTREME,0901,NCT679x,voltage,0,,,Vcore,1,supply inside the chip
+ROG DOMINUS EXTREME,0901,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG DOMINUS EXTREME,0901,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+ROG DOMINUS EXTREME,0901,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG DOMINUS EXTREME,0901,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,PCH Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,T Sensor 1 Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,T Sensor 2 Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,DIMM.2_1 Sensor 1 Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,DIMM.2_1 Sensor 2 Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,DIMM.2_2 Sensor 1 Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,DIMM.2_2 Sensor 2 Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,Water In T Sensor Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,Water Out T Sensor Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,WB In T Sensor Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,WB Out T Sensor Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,EXT_Sensor1  Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,EXT_Sensor2  Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,temperature,,EXT_Sensor3  Temperature,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG DOMINUS EXTREME,0901,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG DOMINUS EXTREME,0901,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG DOMINUS EXTREME,0901,NCT679x,fan,3,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG DOMINUS EXTREME,0901,NCT679x,fan,4,Radiator Fan 2 Speed,,Radiator Fan #2,,same
+ROG DOMINUS EXTREME,0901,NCT679x,fan,5,W_PUMP+ 1 Speed,,Water Pump #1,,same
+ROG DOMINUS EXTREME,0901,NCT679x,fan,6,W_PUMP+ 2 Speed,,Water Pump #2,,same
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,HS Fan 1 Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,HS Fan 2 Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,PCH Fan Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,Extension Fan 4 Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,Extension Fan 5 Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,fan,,Extension Fan 6 Speed,,,,on the embedded controller
+ROG DOMINUS EXTREME,0901,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG DOMINUS EXTREME,0901,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG DOMINUS EXTREME,0901,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG DOMINUS EXTREME,0901,NCT679x,control,3,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG DOMINUS EXTREME,0901,NCT679x,control,4,Radiator Fan 2 Speed,,Radiator Fan #2,,same
+ROG DOMINUS EXTREME,0901,NCT679x,control,5,W_PUMP+ 1 Speed,,Water Pump #1,,same
+ROG DOMINUS EXTREME,0901,NCT679x,control,6,W_PUMP+ 2 Speed,,Water Pump #2,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,6,CPU SOC Voltage,1,CPU SoC,1,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,11,DRAM Voltage CD,2,DIMM C/D,2,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,13,DRAM Voltage AB,1,DIMM A/B,1,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,14,1.8V PLL Voltage,1,1.8V PLL,1,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,,Node Power Supply Unit Vin Voltage,1,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,voltage,,1.00V SB Voltage,2,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,10,Chipset Temperature,,Chipset,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,,EXT_Sensor1 Temperature,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,,EXT_Sensor2 Temperature,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,,EXT_Sensor3 Temperature,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,temperature,,Node Power Supply Unit Temperature,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,4,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,Extension Fan 4 Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,Extension Fan 5 Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,Extension Fan 6 Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,VRM Heatsink Fan Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,Chipset Fan Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,fan,,Node Power Supply Unit Fan Speed,,,,on the embedded controller
+ROG STRIX TRX40-E GAMING,2601,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,control,4,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,control,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX TRX40-E GAMING,2601,NCT679x,control,6,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,6,CPU SOC Voltage,1,CPU SoC,1,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,11,DRAM Voltage CD,2,DIMM C/D,2,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,13,DRAM Voltage AB,1,DIMM A/B,1,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,14,1.8V PLL Voltage,1,1.8V PLL,1,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,,Node Power Supply Unit Vin Voltage,1,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,voltage,,1.00V SB Voltage,2,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,10,Chipset Temperature,,Chipset,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,,EXT_Sensor1 Temperature,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,,EXT_Sensor2 Temperature,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,,EXT_Sensor3 Temperature,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,temperature,,Node Power Supply Unit Temperature,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,4,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,Extension Fan 4 Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,Extension Fan 5 Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,Extension Fan 6 Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,VRM Heatsink Fan Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,Chipset Fan Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,fan,,Node Power Supply Unit Fan Speed,,,,on the embedded controller
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,control,4,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,control,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX TRX40-XE GAMING,2601,NCT679x,control,6,AIO PUMP Speed,,AIO Pump,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,6,CPU SOC Voltage,1,CPU SoC,1,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,11,DRAM Voltage CD,2,DIMM C/D,2,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,13,DRAM Voltage AB,1,DIMM A/B,1,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,14,1.8V PLL Voltage,1,1.8V PLL,1,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,,Node Power Supply Unit Vin Voltage,1,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,voltage,,1.00V SB Voltage,2,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,10,Chipset Temperature,,Chipset,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,T_Sensor 1 Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,T_Sensor 2 Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,Water In T Sensor Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,Water Out T Sensor Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,WB In T Sensor Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,WB Out T Sensor Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,EXT_Sensor1 Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,EXT_Sensor2 Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,EXT_Sensor3 Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,temperature,,Node Power Supply Unit Temperature,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,5,W_PUMP+ 1 Speed,,Water Pump #1,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,6,W_PUMP+ 2 Speed,,Water Pump #2,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,Extension Fan 1 Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,Extension Fan 2 Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,Extension Fan 3 Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,Extension Fan 4 Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,Extension Fan 5 Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,Extension Fan 6 Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,VRM Heatsink Fan Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,Chipset Fan Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,fan,,Node Power Supply Unit Fan Speed,,,,on the embedded controller
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,control,5,W_PUMP+ 1 Speed,,Water Pump #1,,same
+ROG ZENITH II EXTREME ALPHA,2601,NCT679x,control,6,W_PUMP+ 2 Speed,,Water Pump #2,,same

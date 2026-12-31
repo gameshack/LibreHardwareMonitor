@@ -1,0 +1,492 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+A320D4-P1,1.10,NCT6683D,voltage,0,VCore,2,Vcore,2,same
+A320D4-P1,1.10,NCT6683D,voltage,1,5V,5.021,+5V,5,same
+A320D4-P1,1.10,NCT6683D,voltage,2,12V,12,+12V,12,same
+A320D4-P1,1.10,NCT6683D,voltage,4,Vmemory,1,DIMM,1,same
+A320D4-P1,1.10,NCT6683D,voltage,8,3.3V,1,+3.3V,1,same
+A320D4-P1,1.10,NCT6683D,temperature,0,Motherboard,,Motherboard,,same
+A320D4-P1,1.10,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+A320D4-P1,1.10,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A520M-HDVP/DASH,1.40,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+A520M-HDVP/DASH,1.40,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+A520M-HDVP/DASH,1.40,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+A520M-HDVP/DASH,1.40,NCT6683D,voltage,4,DRAM,1,DIMM,1,same
+A520M-HDVP/DASH,1.40,NCT6683D,voltage,6,Vcore NB,1,CPU SoC,1,same
+A520M-HDVP/DASH,1.40,NCT6683D,voltage,7,VPPM,2,VPPM,2,same
+A520M-HDVP/DASH,1.40,NCT6683D,voltage,8,+ 3.30V,1,+3.3V,1,same
+A520M-HDVP/DASH,1.40,NCT6683D,temperature,0,M/B,,Motherboard,,same
+A520M-HDVP/DASH,1.40,NCT6683D,temperature,1,CPU,,CPU,,same
+A520M-HDVP/DASH,1.40,NCT6683D,fan,1,CPU Fan 1,,CPU Fan #1,,same
+A520M-HDVP/DASH,1.40,NCT6683D,fan,2,Chassis Fan 2,,Chassis Fan #2,,same
+A520M-HDVP/DASH,1.40,NCT6683D,fan,6,Chassis Fan 1,,Chassis Fan #1,,same
+A520M-HDVP/DASH,1.40,NCT6683D,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A520M-HDVP/DASH,1.40,NCT6683D,control,2,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A520M-HDVP/DASH,1.40,NCT6683D,control,6,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620AI WiFi,4.71,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+A620AI WiFi,4.71,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+A620AI WiFi,4.71,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+A620AI WiFi,4.71,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+A620AI WiFi,4.71,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+A620AI WiFi,4.71,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+A620AI WiFi,4.71,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+A620AI WiFi,4.71,NCT6683D,temperature,1,M/B,,Motherboard,,same
+A620AI WiFi,4.71,NCT6683D,temperature,3,CPU,,CPU,,same
+A620AI WiFi,4.71,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+A620AI WiFi,4.71,NCT6683D,fan,1,AIO_PUMP Fan,,AIO Pump,,same
+A620AI WiFi,4.71,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+A620AI WiFi,4.71,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620AI WiFi,4.71,NCT6683D,control,1,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620AI WiFi,4.71,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620I Lightning WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+A620I Lightning WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+A620I Lightning WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+A620I Lightning WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+A620I Lightning WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+A620I Lightning WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+A620I Lightning WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+A620I Lightning WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+A620I Lightning WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+A620I Lightning WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+A620I Lightning WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+A620I Lightning WiFi,4.70,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+A620I Lightning WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620I Lightning WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+A620I Lightning WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,temperature,0,M/B,,Motherboard,,same
+B550 Taichi,3.40,NCT6683D,temperature,1,CPU,,CPU,,same
+B550 Taichi,3.40,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B550 Taichi,3.40,NCT6683D,fan,1,Chassis Fan 3,,Chassis Fan #3,,same
+B550 Taichi,3.40,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B550 Taichi,3.40,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B550 Taichi,3.40,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B550 Taichi,3.40,NCT6683D,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B550 Taichi,3.40,NCT6683D,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B550 Taichi,3.40,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,1,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT6683D,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi,3.40,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+B550 Taichi,3.40,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B550 Taichi,3.40,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B550 Taichi,3.40,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B550 Taichi,3.40,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
+B550 Taichi,3.40,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,same
+B550 Taichi,3.40,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B550 Taichi,3.40,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 Taichi,3.40,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 Taichi,3.40,NCT679x,voltage,11,VPPM,4,VPPM,4,same
+B550 Taichi,3.40,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
+B550 Taichi,3.40,NCT679x,temperature,0,,,CPU Core,,not in the BIOS
+B550 Taichi Razer Edition,3.10,NCT6683D,temperature,0,M/B,,Motherboard,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,temperature,1,CPU,,CPU,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,1,Chassis Fan 3,,Chassis Fan #3,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B550 Taichi Razer Edition,3.10,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,1,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT6683D,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,0,CPU Vcore,2,Vcore,2,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,4,+ 12.00V,6.6,+12V,6.6,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,5,CPU VDDCR_SOC,1,CPU SoC,1,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,11,VPPM,4,VPPM,4,same
+B550 Taichi Razer Edition,3.10,NCT679x,voltage,14,CPU VDD 1.8V,2,CPU VDD 1.8V,2,same
+B550 Taichi Razer Edition,3.10,NCT679x,temperature,0,,,CPU Core,,not in the BIOS
+B650 LiveMixer,3.06,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B650 LiveMixer,3.06,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B650 LiveMixer,3.06,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B650 LiveMixer,3.06,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+B650 LiveMixer,3.06,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+B650 LiveMixer,3.06,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+B650 LiveMixer,3.06,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+B650 LiveMixer,3.06,NCT6683D,temperature,1,M/B,,Motherboard,,same
+B650 LiveMixer,3.06,NCT6683D,temperature,3,CPU,,CPU,,same
+B650 LiveMixer,3.06,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B650 LiveMixer,3.06,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B650 LiveMixer,3.06,NCT6683D,fan,2,Chassis Fan 4,,Chassis Fan #4,,same
+B650 LiveMixer,3.06,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B650 LiveMixer,3.06,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B650 LiveMixer,3.06,NCT6683D,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
+B650 LiveMixer,3.06,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 LiveMixer,3.06,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 LiveMixer,3.06,NCT6683D,control,2,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 LiveMixer,3.06,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 LiveMixer,3.06,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 LiveMixer,3.06,NCT6683D,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 Steel Legend WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B650 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B650 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B650 Steel Legend WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+B650 Steel Legend WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+B650 Steel Legend WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+B650 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+B650 Steel Legend WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+B650 Steel Legend WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+B650 Steel Legend WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B650 Steel Legend WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B650 Steel Legend WiFi,4.70,NCT6683D,fan,2,Chassis Fan 4,,Chassis Fan #4,,same
+B650 Steel Legend WiFi,4.70,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B650 Steel Legend WiFi,4.70,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B650 Steel Legend WiFi,4.70,NCT6683D,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
+B650 Steel Legend WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 Steel Legend WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 Steel Legend WiFi,4.70,NCT6683D,control,2,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 Steel Legend WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 Steel Legend WiFi,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650 Steel Legend WiFi,4.70,NCT6683D,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E PG-ITX WiFi,3.06,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B650E PG-ITX WiFi,3.06,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B650E PG-ITX WiFi,3.06,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B650E PG-ITX WiFi,3.06,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+B650E PG-ITX WiFi,3.06,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+B650E PG-ITX WiFi,3.06,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+B650E PG-ITX WiFi,3.06,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+B650E PG-ITX WiFi,3.06,NCT6683D,temperature,1,M/B,,Motherboard,,same
+B650E PG-ITX WiFi,3.06,NCT6683D,temperature,3,CPU,,CPU,,same
+B650E PG-ITX WiFi,3.06,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B650E PG-ITX WiFi,3.06,NCT6683D,fan,1,CPU Fan 2(M.2 Fan),,CPU Fan #2,,same
+B650E PG-ITX WiFi,3.06,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B650E PG-ITX WiFi,3.06,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E PG-ITX WiFi,3.06,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E PG-ITX WiFi,3.06,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E Steel Legend WiFi,3.08,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B650E Steel Legend WiFi,3.08,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B650E Steel Legend WiFi,3.08,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B650E Steel Legend WiFi,3.08,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+B650E Steel Legend WiFi,3.08,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+B650E Steel Legend WiFi,3.08,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+B650E Steel Legend WiFi,3.08,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+B650E Steel Legend WiFi,3.08,NCT6683D,temperature,1,M/B,,Motherboard,,same
+B650E Steel Legend WiFi,3.08,NCT6683D,temperature,3,CPU,,CPU,,same
+B650E Steel Legend WiFi,3.08,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B650E Steel Legend WiFi,3.08,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B650E Steel Legend WiFi,3.08,NCT6683D,fan,2,Chassis Fan 4,,Chassis Fan #4,,same
+B650E Steel Legend WiFi,3.08,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B650E Steel Legend WiFi,3.08,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B650E Steel Legend WiFi,3.08,NCT6683D,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
+B650E Steel Legend WiFi,3.08,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E Steel Legend WiFi,3.08,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E Steel Legend WiFi,3.08,NCT6683D,control,2,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E Steel Legend WiFi,3.08,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E Steel Legend WiFi,3.08,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650E Steel Legend WiFi,3.08,NCT6683D,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650I Lightning WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B650I Lightning WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B650I Lightning WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B650I Lightning WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+B650I Lightning WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+B650I Lightning WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+B650I Lightning WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+B650I Lightning WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+B650I Lightning WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+B650I Lightning WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B650I Lightning WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B650I Lightning WiFi,4.70,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B650I Lightning WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650I Lightning WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B650I Lightning WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-STX,12.02,NCT6686D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B660M-STX,12.02,NCT6686D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B660M-STX,12.02,NCT6686D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B660M-STX,12.02,NCT6686D,voltage,,+1.8VSB_SIO,1,,,LibreHardwareMonitor doesn't read register 10E
+B660M-STX,12.02,NCT6686D,voltage,,+1.05V_PROC_SIO,1,,,LibreHardwareMonitor doesn't read register 110
+B660M-STX,12.02,NCT6686D,voltage,,VCCM SIO,1,,,LibreHardwareMonitor doesn't read register 112
+B660M-STX,12.02,NCT6686D,voltage,,P10A_SIO,1,,,LibreHardwareMonitor doesn't read register 114
+B660M-STX,12.02,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
+B660M-STX,12.02,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B660M-STX,12.02,NCT6686D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B660M-STX,12.02,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-STX,12.02,NCT6686D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-STX,4.01,NCT6686D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B760M-STX,4.01,NCT6686D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B760M-STX,4.01,NCT6686D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B760M-STX,4.01,NCT6686D,voltage,,+1.8VSB_SIO,1,,,LibreHardwareMonitor doesn't read register 10E
+B760M-STX,4.01,NCT6686D,voltage,,+1.05V_PROC_SIO,1,,,LibreHardwareMonitor doesn't read register 110
+B760M-STX,4.01,NCT6686D,voltage,,VCCM SIO,1,,,LibreHardwareMonitor doesn't read register 112
+B760M-STX,4.01,NCT6686D,voltage,,P10A_SIO,1,,,LibreHardwareMonitor doesn't read register 114
+B760M-STX,4.01,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
+B760M-STX,4.01,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B760M-STX,4.01,NCT6686D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B760M-STX,4.01,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-STX,4.01,NCT6686D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 LiveMixer WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B850 LiveMixer WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B850 LiveMixer WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B850 LiveMixer WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+B850 LiveMixer WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+B850 LiveMixer WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+B850 LiveMixer WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+B850 LiveMixer WiFi,4.70,NCT6683D,temperature,0,T_SENSOR1,,T_Sensor #1,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,fan,2,AIO_PUMP Fan,,AIO Pump,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,fan,5,Chassis Fan 1,,Chassis Fan #1,,same
+B850 LiveMixer WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 LiveMixer WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 LiveMixer WiFi,4.70,NCT6683D,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 LiveMixer WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 LiveMixer WiFi,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 LiveMixer WiFi,4.70,NCT6683D,control,5,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Riptide WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B850 Riptide WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B850 Riptide WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B850 Riptide WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+B850 Riptide WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+B850 Riptide WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+B850 Riptide WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+B850 Riptide WiFi,4.70,NCT6683D,temperature,0,T_SENSOR1,,T_Sensor #1,,same
+B850 Riptide WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+B850 Riptide WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+B850 Riptide WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B850 Riptide WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B850 Riptide WiFi,4.70,NCT6683D,fan,2,AIO_PUMP Fan,,AIO Pump,,same
+B850 Riptide WiFi,4.70,NCT6683D,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
+B850 Riptide WiFi,4.70,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B850 Riptide WiFi,4.70,NCT6683D,fan,5,Chassis Fan 1,,Chassis Fan #1,,same
+B850 Riptide WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Riptide WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Riptide WiFi,4.70,NCT6683D,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Riptide WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Riptide WiFi,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Riptide WiFi,4.70,NCT6683D,control,5,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Steel Legend WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+B850 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+B850 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+B850 Steel Legend WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+B850 Steel Legend WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+B850 Steel Legend WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+B850 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+B850 Steel Legend WiFi,4.70,NCT6683D,temperature,0,T_SENSOR1,,T_Sensor #1,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,fan,2,AIO_PUMP Fan,,AIO Pump,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,fan,5,Chassis Fan 1,,Chassis Fan #1,,same
+B850 Steel Legend WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Steel Legend WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Steel Legend WiFi,4.70,NCT6683D,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Steel Legend WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Steel Legend WiFi,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B850 Steel Legend WiFi,4.70,NCT6683D,control,5,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X570 Creator,3.30,NCT6683D,voltage,0,CPU Vcore,2,Vcore,2,same
+X570 Creator,3.30,NCT6683D,voltage,1,+ 5.00V,5.021,+5V,5,same
+X570 Creator,3.30,NCT6683D,voltage,2,+ 12.00V,12,+12V,12,same
+X570 Creator,3.30,NCT6683D,voltage,3,DRAM,1,DIMM,1,same
+X570 Creator,3.30,NCT6683D,voltage,4,PREM_VDDCR_SOC,1,CPU SoC (PREM_VDDCR_SOC),1,same
+X570 Creator,3.30,NCT6683D,voltage,5,CPU_VDDCR_SOC,1,CPU SoC,1,same
+X570 Creator,3.30,NCT6683D,voltage,6,VPPM,2,VPPM,2,same
+X570 Creator,3.30,NCT6683D,voltage,7,+ 3.30V,1,+3.3V,1,same
+X570 Creator,3.30,NCT6683D,temperature,1,M/B,,Motherboard,,same
+X570 Creator,3.30,NCT6683D,temperature,3,CPU,,CPU,,same
+X570 Creator,3.30,NCT6683D,temperature,4,SB,,Chipset,,same
+X570 Creator,3.30,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+X570 Creator,3.30,NCT6683D,fan,1,Chassis Fan 3,,Chassis Fan #3,,same
+X570 Creator,3.30,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+X570 Creator,3.30,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+X570 Creator,3.30,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+X570 Creator,3.30,NCT6683D,fan,5,SB_FAN1,,Chipset Fan,,same
+X570 Creator,3.30,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X570 Creator,3.30,NCT6683D,control,1,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X570 Creator,3.30,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X570 Creator,3.30,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X570 Creator,3.30,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X570 Creator,3.30,NCT6683D,control,5,,,Chipset Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X670E Steel Legend,3.15,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+X670E Steel Legend,3.15,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+X670E Steel Legend,3.15,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+X670E Steel Legend,3.15,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+X670E Steel Legend,3.15,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+X670E Steel Legend,3.15,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+X670E Steel Legend,3.15,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+X670E Steel Legend,3.15,NCT6683D,temperature,1,M/B,,Motherboard,,same
+X670E Steel Legend,3.15,NCT6683D,temperature,3,CPU,,CPU,,same
+X670E Steel Legend,3.15,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+X670E Steel Legend,3.15,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+X670E Steel Legend,3.15,NCT6683D,fan,2,Chassis Fan 4,,Chassis Fan #4,,same
+X670E Steel Legend,3.15,NCT6683D,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+X670E Steel Legend,3.15,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+X670E Steel Legend,3.15,NCT6683D,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
+X670E Steel Legend,3.15,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X670E Steel Legend,3.15,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X670E Steel Legend,3.15,NCT6683D,control,2,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X670E Steel Legend,3.15,NCT6683D,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X670E Steel Legend,3.15,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X670E Steel Legend,3.15,NCT6683D,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 LiveMixer WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+X870 LiveMixer WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+X870 LiveMixer WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+X870 LiveMixer WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+X870 LiveMixer WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+X870 LiveMixer WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+X870 LiveMixer WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+X870 LiveMixer WiFi,4.70,NCT6683D,temperature,0,T_SENSOR1,,T_Sensor #1,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,fan,2,AIO_PUMP Fan,,AIO Pump,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,fan,5,Chassis Fan 1,,Chassis Fan #1,,same
+X870 LiveMixer WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 LiveMixer WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 LiveMixer WiFi,4.70,NCT6683D,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 LiveMixer WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 LiveMixer WiFi,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 LiveMixer WiFi,4.70,NCT6683D,control,5,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Riptide WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+X870 Riptide WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+X870 Riptide WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+X870 Riptide WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+X870 Riptide WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+X870 Riptide WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+X870 Riptide WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+X870 Riptide WiFi,4.70,NCT6683D,temperature,0,T_SENSOR1,,T_Sensor #1,,same
+X870 Riptide WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+X870 Riptide WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+X870 Riptide WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+X870 Riptide WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+X870 Riptide WiFi,4.70,NCT6683D,fan,2,AIO_PUMP Fan,,AIO Pump,,same
+X870 Riptide WiFi,4.70,NCT6683D,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
+X870 Riptide WiFi,4.70,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+X870 Riptide WiFi,4.70,NCT6683D,fan,5,Chassis Fan 1,,Chassis Fan #1,,same
+X870 Riptide WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Riptide WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Riptide WiFi,4.70,NCT6683D,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Riptide WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Riptide WiFi,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Riptide WiFi,4.70,NCT6683D,control,5,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Steel Legend WiFi,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+X870 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+X870 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+X870 Steel Legend WiFi,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 110
+X870 Steel Legend WiFi,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 112
+X870 Steel Legend WiFi,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 114
+X870 Steel Legend WiFi,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 116
+X870 Steel Legend WiFi,4.70,NCT6683D,temperature,0,T_SENSOR1,,T_Sensor #1,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,fan,1,CPU Fan 2,,CPU Fan #2,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,fan,2,AIO_PUMP Fan,,AIO Pump,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,fan,3,Chassis Fan 3,,Chassis Fan #3,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,fan,5,Chassis Fan 1,,Chassis Fan #1,,same
+X870 Steel Legend WiFi,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Steel Legend WiFi,4.70,NCT6683D,control,1,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Steel Legend WiFi,4.70,NCT6683D,control,2,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Steel Legend WiFi,4.70,NCT6683D,control,3,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Steel Legend WiFi,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Steel Legend WiFi,4.70,NCT6683D,control,5,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Taichi Creator,4.70,NCT6683D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 10A
+X870 Taichi Creator,4.70,NCT6683D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10C
+X870 Taichi Creator,4.70,NCT6683D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10E
+X870 Taichi Creator,4.70,NCT6683D,voltage,,VDDCR_SOC,1,,,LibreHardwareMonitor doesn't read register 112
+X870 Taichi Creator,4.70,NCT6683D,voltage,,VDD_MISC,1,,,LibreHardwareMonitor doesn't read register 114
+X870 Taichi Creator,4.70,NCT6683D,voltage,,DRAM,1,,,LibreHardwareMonitor doesn't read register 116
+X870 Taichi Creator,4.70,NCT6683D,voltage,,+ 3.30V,1,,,LibreHardwareMonitor doesn't read register 118
+X870 Taichi Creator,4.70,NCT6683D,temperature,1,M/B,,Motherboard,,same
+X870 Taichi Creator,4.70,NCT6683D,temperature,3,CPU,,CPU,,same
+X870 Taichi Creator,4.70,NCT6683D,temperature,4,T_SENSOR1,,T_Sensor #1,,same
+X870 Taichi Creator,4.70,NCT6683D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+X870 Taichi Creator,4.70,NCT6683D,fan,1,Chassis Fan 1,,Chassis Fan #1,,same
+X870 Taichi Creator,4.70,NCT6683D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+X870 Taichi Creator,4.70,NCT6683D,fan,3,AIO_PUMP Fan,,AIO Pump,,same
+X870 Taichi Creator,4.70,NCT6683D,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+X870 Taichi Creator,4.70,NCT6683D,fan,5,Chassis Fan 3,,Chassis Fan #3,,same
+X870 Taichi Creator,4.70,NCT6683D,fan,6,Chassis Fan 4,,Chassis Fan #4,,same
+X870 Taichi Creator,4.70,NCT6683D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Taichi Creator,4.70,NCT6683D,control,1,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Taichi Creator,4.70,NCT6683D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Taichi Creator,4.70,NCT6683D,control,3,,,AIO Pump,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Taichi Creator,4.70,NCT6683D,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Taichi Creator,4.70,NCT6683D,control,5,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+X870 Taichi Creator,4.70,NCT6683D,control,6,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT5585D,voltage,0,+1.8V PROC,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z690 Taichi,18.01,NCT5585D,voltage,1,+0.82V PCH,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z690 Taichi,18.01,NCT5585D,voltage,3,+ 3.30V,2,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z690 Taichi,18.01,NCT5585D,voltage,4,+1.05V PROC,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z690 Taichi,18.01,NCT5585D,voltage,12,+1.05V PCH,1.05,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z690 Taichi,18.01,NCT5585D,fan,6,Chassis Fan 3,,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z690 Taichi,18.01,NCT6686D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+Z690 Taichi,18.01,NCT6686D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+Z690 Taichi,18.01,NCT6686D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+Z690 Taichi,18.01,NCT6686D,voltage,,VCCSA,1,,,LibreHardwareMonitor doesn't read register 110
+Z690 Taichi,18.01,NCT6686D,voltage,,VCCIN_AUX,2,,,LibreHardwareMonitor doesn't read register 112
+Z690 Taichi,18.01,NCT6686D,voltage,,VDD_CPU,1,,,LibreHardwareMonitor doesn't read register 114
+Z690 Taichi,18.01,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
+Z690 Taichi,18.01,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+Z690 Taichi,18.01,NCT6686D,fan,1,Chassis Fan 1,,Chassis Fan #1,,same
+Z690 Taichi,18.01,NCT6686D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z690 Taichi,18.01,NCT6686D,fan,3,VRM Fan 1,,VRM Fan,,same
+Z690 Taichi,18.01,NCT6686D,fan,4,CPU Fan 3,,CPU Fan #3,,same
+Z690 Taichi,18.01,NCT6686D,fan,5,MOS Fan 1,,MOS Fan,,same
+Z690 Taichi,18.01,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT6686D,control,1,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT6686D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT6686D,control,3,,,VRM Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT6686D,control,4,,,CPU Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Taichi,18.01,NCT6686D,control,5,,,MOS Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,1,+ 5.00V,5,+5V,5,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,2,+ 12.00V,12,+12V,12,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,3,+1.05V PROC,1,CPU 1.05V,1,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,4,VDD_CPU,1,CPU VDD,1,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,7,+1.05V PCH,1,Chipset 1.05V,1,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,voltage,8,+ 3.30V,1,+3.3V,1,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
+Z790 PG-ITX/TB4,19.02,NCT6686D,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,fan,4,CPU Fan 2,,CPU Fan #2,,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,fan,6,MOS Fan 1,,MOS Fan,,same
+Z790 PG-ITX/TB4,19.02,NCT6686D,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG-ITX/TB4,19.02,NCT6686D,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG-ITX/TB4,19.02,NCT6686D,control,4,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG-ITX/TB4,19.02,NCT6686D,control,6,,,MOS Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Taichi Lite,13.03,NCT5585D,voltage,0,+1.8V PROC,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z790 Taichi Lite,13.03,NCT5585D,voltage,1,+0.82V PCH,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z790 Taichi Lite,13.03,NCT5585D,voltage,3,+ 3.30V,2,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z790 Taichi Lite,13.03,NCT5585D,voltage,4,+1.05V PROC,1,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z790 Taichi Lite,13.03,NCT5585D,voltage,12,+1.05V PCH,1.05,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z790 Taichi Lite,13.03,NCT5585D,fan,6,Chassis Fan 5,,,,"on purpose: LibreHardwareMonitor needs to know this chip by the board's name, these settings are not part of the pull request"
+Z790 Taichi Lite,13.03,NCT6686D,voltage,,CPU Vcore,1,,,LibreHardwareMonitor doesn't read register 108
+Z790 Taichi Lite,13.03,NCT6686D,voltage,,+ 5.00V,5,,,LibreHardwareMonitor doesn't read register 10A
+Z790 Taichi Lite,13.03,NCT6686D,voltage,,+ 12.00V,12,,,LibreHardwareMonitor doesn't read register 10C
+Z790 Taichi Lite,13.03,NCT6686D,voltage,,VCCSA,1,,,LibreHardwareMonitor doesn't read register 110
+Z790 Taichi Lite,13.03,NCT6686D,voltage,,VCCIN_AUX,2,,,LibreHardwareMonitor doesn't read register 112
+Z790 Taichi Lite,13.03,NCT6686D,voltage,,VDD_CPU,1,,,LibreHardwareMonitor doesn't read register 114
+Z790 Taichi Lite,13.03,NCT6686D,temperature,0,,,CPU Core,,not in the BIOS
+Z790 Taichi Lite,13.03,NCT6686D,fan,0,CPU Fan 1,,CPU Fan #1,,same
+Z790 Taichi Lite,13.03,NCT6686D,fan,1,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 Taichi Lite,13.03,NCT6686D,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 Taichi Lite,13.03,NCT6686D,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 Taichi Lite,13.03,NCT6686D,fan,4,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 Taichi Lite,13.03,NCT6686D,control,0,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Taichi Lite,13.03,NCT6686D,control,1,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Taichi Lite,13.03,NCT6686D,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Taichi Lite,13.03,NCT6686D,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Taichi Lite,13.03,NCT6686D,control,4,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input

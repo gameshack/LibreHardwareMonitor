@@ -1,0 +1,1072 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+B660 Pro RS,3.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B660 Pro RS,3.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B660 Pro RS,3.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B660 Pro RS,3.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B660 Pro RS,3.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B660 Pro RS,3.02,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B660 Pro RS,3.02,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B660 Pro RS,3.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B660 Pro RS,3.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B660 Pro RS,3.02,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B660 Pro RS,3.02,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B660 Pro RS,3.02,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B660 Pro RS,3.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B660 Pro RS,3.02,NCT679x,temperature,0,CPU,,CPU,,same
+B660 Pro RS,3.02,NCT679x,temperature,1,MOS,,MOS,,same
+B660 Pro RS,3.02,NCT679x,temperature,2,M/B,,Motherboard,,same
+B660 Pro RS,3.02,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+B660 Pro RS,3.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B660 Pro RS,3.02,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B660 Pro RS,3.02,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B660 Pro RS,3.02,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B660 Pro RS,3.02,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B660 Pro RS,3.02,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B660 Pro RS,3.02,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660 Pro RS,3.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660 Pro RS,3.02,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660 Pro RS,3.02,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660 Pro RS,3.02,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660 Pro RS,3.02,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660 Pro RS,3.02,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660-ITX,11.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B660-ITX,11.01,NCT679x,voltage,1,+ 5.00V,5,+5V,5,same
+B660-ITX,11.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B660-ITX,11.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B660-ITX,11.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B660-ITX,11.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B660-ITX,11.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B660-ITX,11.01,NCT679x,voltage,12,+1.05V PCH,1,Chipset 1.05V,1,same
+B660-ITX,11.01,NCT679x,temperature,0,CPU,,CPU,,same
+B660-ITX,11.01,NCT679x,temperature,1,M/B,,Motherboard,,same
+B660-ITX,11.01,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+B660-ITX,11.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B660-ITX,11.01,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660-ITX,11.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Pro RS,9.03,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B660M Pro RS,9.03,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B660M Pro RS,9.03,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B660M Pro RS,9.03,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B660M Pro RS,9.03,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B660M Pro RS,9.03,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B660M Pro RS,9.03,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B660M Pro RS,9.03,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B660M Pro RS,9.03,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B660M Pro RS,9.03,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B660M Pro RS,9.03,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B660M Pro RS,9.03,NCT679x,voltage,12,+1.05V_PCH,1.05,Chipset 1.05V,1.05,same
+B660M Pro RS,9.03,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B660M Pro RS,9.03,NCT679x,temperature,0,CPU,,CPU,,same
+B660M Pro RS,9.03,NCT679x,temperature,1,MOS,,MOS,,same
+B660M Pro RS,9.03,NCT679x,temperature,2,M/B,,Motherboard,,same
+B660M Pro RS,9.03,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B660M Pro RS,9.03,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B660M Pro RS,9.03,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B660M Pro RS,9.03,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B660M Pro RS,9.03,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B660M Pro RS,9.03,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Pro RS,9.03,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Pro RS,9.03,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Pro RS,9.03,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Pro RS,9.03,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Steel Legend,12.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B660M Steel Legend,12.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B660M Steel Legend,12.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B660M Steel Legend,12.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B660M Steel Legend,12.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B660M Steel Legend,12.01,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B660M Steel Legend,12.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B660M Steel Legend,12.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B660M Steel Legend,12.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B660M Steel Legend,12.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B660M Steel Legend,12.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B660M Steel Legend,12.01,NCT679x,voltage,12,+1.05V_PCH,1.05,Chipset 1.05V,1.05,same
+B660M Steel Legend,12.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B660M Steel Legend,12.01,NCT679x,temperature,0,CPU,,CPU,,same
+B660M Steel Legend,12.01,NCT679x,temperature,1,MOS,,MOS,,same
+B660M Steel Legend,12.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+B660M Steel Legend,12.01,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B660M Steel Legend,12.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B660M Steel Legend,12.01,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B660M Steel Legend,12.01,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B660M Steel Legend,12.01,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B660M Steel Legend,12.01,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Steel Legend,12.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Steel Legend,12.01,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Steel Legend,12.01,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M Steel Legend,12.01,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-C,9.03,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B660M-C,9.03,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B660M-C,9.03,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B660M-C,9.03,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B660M-C,9.03,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B660M-C,9.03,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B660M-C,9.03,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B660M-C,9.03,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B660M-C,9.03,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B660M-C,9.03,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B660M-C,9.03,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B660M-C,9.03,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B660M-C,9.03,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B660M-C,9.03,NCT679x,temperature,0,CPU,,CPU,,same
+B660M-C,9.03,NCT679x,temperature,1,MOS,,MOS,,same
+B660M-C,9.03,NCT679x,temperature,2,M/B,,Motherboard,,same
+B660M-C,9.03,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B660M-C,9.03,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B660M-C,9.03,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B660M-C,9.03,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B660M-C,9.03,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B660M-C,9.03,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-C,9.03,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-C,9.03,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-C,9.03,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-C,9.03,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-HDV,9.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B660M-HDV,9.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B660M-HDV,9.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B660M-HDV,9.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B660M-HDV,9.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B660M-HDV,9.02,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+B660M-HDV,9.02,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B660M-HDV,9.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B660M-HDV,9.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B660M-HDV,9.02,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B660M-HDV,9.02,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B660M-HDV,9.02,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B660M-HDV,9.02,NCT679x,temperature,0,CPU,,CPU,,same
+B660M-HDV,9.02,NCT679x,temperature,2,M/B,,Motherboard,,same
+B660M-HDV,9.02,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B660M-HDV,9.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B660M-HDV,9.02,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B660M-HDV,9.02,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B660M-HDV,9.02,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-HDV,9.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-HDV,9.02,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-HDV,9.02,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-ITX/ac,11.05,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B660M-ITX/ac,11.05,NCT679x,voltage,1,+ 5.00V,5,+5V,5,same
+B660M-ITX/ac,11.05,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B660M-ITX/ac,11.05,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B660M-ITX/ac,11.05,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B660M-ITX/ac,11.05,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B660M-ITX/ac,11.05,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B660M-ITX/ac,11.05,NCT679x,voltage,12,+1.05V_PCH,1,Chipset 1.05V,1,same
+B660M-ITX/ac,11.05,NCT679x,temperature,0,CPU,,CPU,,same
+B660M-ITX/ac,11.05,NCT679x,temperature,1,M/B,,Motherboard,,same
+B660M-ITX/ac,11.05,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+B660M-ITX/ac,11.05,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B660M-ITX/ac,11.05,NCT679x,fan,6,Chassis Fan 2,,Chassis Fan #2,,same
+B660M-ITX/ac,11.05,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-ITX/ac,11.05,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B660M-ITX/ac,11.05,NCT679x,control,6,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS,15.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760 Pro RS,15.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760 Pro RS,15.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760 Pro RS,15.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760 Pro RS,15.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760 Pro RS,15.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+B760 Pro RS,15.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+B760 Pro RS,15.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760 Pro RS,15.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760 Pro RS,15.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760 Pro RS,15.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760 Pro RS,15.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760 Pro RS,15.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760 Pro RS,15.01,NCT679x,temperature,0,CPU,,CPU,,same
+B760 Pro RS,15.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760 Pro RS,15.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+B760 Pro RS,15.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760 Pro RS,15.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B760 Pro RS,15.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B760 Pro RS,15.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B760 Pro RS,15.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760 Pro RS,15.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B760 Pro RS,15.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS,15.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS,15.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS,15.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS,15.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS,15.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS,15.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi,13.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760 Pro RS WiFi,13.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760 Pro RS WiFi,13.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760 Pro RS WiFi,13.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760 Pro RS WiFi,13.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760 Pro RS WiFi,13.01,NCT679x,temperature,0,CPU,,CPU,,same
+B760 Pro RS WiFi,13.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760 Pro RS WiFi,13.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+B760 Pro RS WiFi,13.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760 Pro RS WiFi,13.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B760 Pro RS WiFi,13.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B760 Pro RS WiFi,13.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B760 Pro RS WiFi,13.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760 Pro RS WiFi,13.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B760 Pro RS WiFi,13.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi,13.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi,13.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi,13.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi,13.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi,13.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi,13.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760 Pro RS WiFi White,7.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760 Pro RS WiFi White,7.01,NCT679x,temperature,0,CPU,,CPU,,same
+B760 Pro RS WiFi White,7.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760 Pro RS WiFi White,7.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+B760 Pro RS WiFi White,7.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760 Pro RS WiFi White,7.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B760 Pro RS WiFi White,7.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B760 Pro RS WiFi White,7.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B760 Pro RS WiFi White,7.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760 Pro RS WiFi White,7.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B760 Pro RS WiFi White,7.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi White,7.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi White,7.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi White,7.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi White,7.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi White,7.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS WiFi White,7.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS/D4,10.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760 Pro RS/D4,10.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760 Pro RS/D4,10.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760 Pro RS/D4,10.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760 Pro RS/D4,10.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760 Pro RS/D4,10.01,NCT679x,temperature,0,CPU,,CPU,,same
+B760 Pro RS/D4,10.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760 Pro RS/D4,10.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+B760 Pro RS/D4,10.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760 Pro RS/D4,10.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+B760 Pro RS/D4,10.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+B760 Pro RS/D4,10.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+B760 Pro RS/D4,10.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760 Pro RS/D4,10.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+B760 Pro RS/D4,10.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS/D4,10.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS/D4,10.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS/D4,10.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS/D4,10.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS/D4,10.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760 Pro RS/D4,10.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M PG Lightning,5.05,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760M PG Lightning,5.05,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760M PG Lightning,5.05,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760M PG Lightning,5.05,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760M PG Lightning,5.05,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760M PG Lightning,5.05,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B760M PG Lightning,5.05,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+B760M PG Lightning,5.05,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760M PG Lightning,5.05,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760M PG Lightning,5.05,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760M PG Lightning,5.05,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760M PG Lightning,5.05,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760M PG Lightning,5.05,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760M PG Lightning,5.05,NCT679x,temperature,0,CPU,,CPU,,same
+B760M PG Lightning,5.05,NCT679x,temperature,1,MOS,,MOS,,same
+B760M PG Lightning,5.05,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760M PG Lightning,5.05,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B760M PG Lightning,5.05,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760M PG Lightning,5.05,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B760M PG Lightning,5.05,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B760M PG Lightning,5.05,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760M PG Lightning,5.05,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B760M PG Lightning,5.05,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M PG Lightning,5.05,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M PG Lightning,5.05,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M PG Lightning,5.05,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M PG Lightning,5.05,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M PG Lightning,5.05,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS,5.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760M Pro RS,5.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760M Pro RS,5.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760M Pro RS,5.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760M Pro RS,5.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760M Pro RS,5.01,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B760M Pro RS,5.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+B760M Pro RS,5.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760M Pro RS,5.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760M Pro RS,5.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760M Pro RS,5.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760M Pro RS,5.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760M Pro RS,5.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760M Pro RS,5.01,NCT679x,temperature,0,CPU,,CPU,,same
+B760M Pro RS,5.01,NCT679x,temperature,1,MOS,,MOS,,same
+B760M Pro RS,5.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760M Pro RS,5.01,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B760M Pro RS,5.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760M Pro RS,5.01,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B760M Pro RS,5.01,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B760M Pro RS,5.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760M Pro RS,5.01,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B760M Pro RS,5.01,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS,5.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS,5.01,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS,5.01,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS,5.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS,5.01,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4,2.05,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760M Pro RS/D4,2.05,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760M Pro RS/D4,2.05,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760M Pro RS/D4,2.05,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,12,+1.05V_PCH,1.05,Chipset 1.05V,1.05,same
+B760M Pro RS/D4,2.05,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760M Pro RS/D4,2.05,NCT679x,temperature,0,CPU,,CPU,,same
+B760M Pro RS/D4,2.05,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760M Pro RS/D4,2.05,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B760M Pro RS/D4,2.05,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760M Pro RS/D4,2.05,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B760M Pro RS/D4,2.05,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B760M Pro RS/D4,2.05,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760M Pro RS/D4,2.05,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B760M Pro RS/D4,2.05,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4,2.05,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4,2.05,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4,2.05,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4,2.05,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4,2.05,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,temperature,0,CPU,,CPU,,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B760M Pro RS/D4 WiFi,9.01,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4 WiFi,9.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4 WiFi,9.01,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4 WiFi,9.01,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4 WiFi,9.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Pro RS/D4 WiFi,9.01,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760M Steel Legend WiFi,7.05,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760M Steel Legend WiFi,7.05,NCT679x,temperature,0,CPU,,CPU,,same
+B760M Steel Legend WiFi,7.05,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760M Steel Legend WiFi,7.05,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B760M Steel Legend WiFi,7.05,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760M Steel Legend WiFi,7.05,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B760M Steel Legend WiFi,7.05,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B760M Steel Legend WiFi,7.05,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B760M Steel Legend WiFi,7.05,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Steel Legend WiFi,7.05,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Steel Legend WiFi,7.05,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Steel Legend WiFi,7.05,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M Steel Legend WiFi,7.05,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-C,1.19,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760M-C,1.19,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760M-C,1.19,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760M-C,1.19,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760M-C,1.19,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760M-C,1.19,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+B760M-C,1.19,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+B760M-C,1.19,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760M-C,1.19,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760M-C,1.19,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760M-C,1.19,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760M-C,1.19,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760M-C,1.19,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+B760M-C,1.19,NCT679x,temperature,0,CPU,,CPU,,same
+B760M-C,1.19,NCT679x,temperature,1,MOS,,MOS,,same
+B760M-C,1.19,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760M-C,1.19,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B760M-C,1.19,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760M-C,1.19,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B760M-C,1.19,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B760M-C,1.19,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+B760M-C,1.19,NCT679x,fan,6,Chassis Fan 3,,Chassis Fan #3,,same
+B760M-C,1.19,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-C,1.19,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-C,1.19,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-C,1.19,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-C,1.19,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-C,1.19,NCT679x,control,6,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+B760M-HDV/M.2 D4,4.05,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+B760M-HDV/M.2 D4,4.05,NCT679x,temperature,0,CPU,,CPU,,same
+B760M-HDV/M.2 D4,4.05,NCT679x,temperature,2,M/B,,Motherboard,,same
+B760M-HDV/M.2 D4,4.05,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+B760M-HDV/M.2 D4,4.05,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+B760M-HDV/M.2 D4,4.05,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+B760M-HDV/M.2 D4,4.05,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+B760M-HDV/M.2 D4,4.05,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-HDV/M.2 D4,4.05,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-HDV/M.2 D4,4.05,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+B760M-HDV/M.2 D4,4.05,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-HDV,8.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+H610M-HDV,8.01,NCT679x,voltage,1,+ 5.00V,5,+5V,5,same
+H610M-HDV,8.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H610M-HDV,8.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+H610M-HDV,8.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+H610M-HDV,8.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H610M-HDV,8.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H610M-HDV,8.01,NCT679x,temperature,0,CPU,,CPU,,same
+H610M-HDV,8.01,NCT679x,temperature,1,M/B,,Motherboard,,same
+H610M-HDV,8.01,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+H610M-HDV,8.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+H610M-HDV,8.01,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-HDV,8.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-HDV/M.2,10.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+H610M-HDV/M.2,10.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+H610M-HDV/M.2,10.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H610M-HDV/M.2,10.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+H610M-HDV/M.2,10.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+H610M-HDV/M.2,10.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+H610M-HDV/M.2,10.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+H610M-HDV/M.2,10.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H610M-HDV/M.2,10.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H610M-HDV/M.2,10.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+H610M-HDV/M.2,10.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+H610M-HDV/M.2,10.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+H610M-HDV/M.2,10.01,NCT679x,temperature,0,CPU,,CPU,,same
+H610M-HDV/M.2,10.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+H610M-HDV/M.2,10.01,NCT679x,fan,0,CPU Fan 2,,CPU Fan #2,,same
+H610M-HDV/M.2,10.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+H610M-HDV/M.2,10.01,NCT679x,fan,2,Chassis Fan 1,,Chassis Fan #1,,same
+H610M-HDV/M.2,10.01,NCT679x,fan,3,Chassis Fan 2,,Chassis Fan #2,,same
+H610M-HDV/M.2,10.01,NCT679x,control,0,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-HDV/M.2,10.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-HDV/M.2,10.01,NCT679x,control,2,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-HDV/M.2,10.01,NCT679x,control,3,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-HVS,9.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+H610M-HVS,9.02,NCT679x,voltage,1,+ 5.00V,5,+5V,5,same
+H610M-HVS,9.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H610M-HVS,9.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+H610M-HVS,9.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+H610M-HVS,9.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H610M-HVS,9.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H610M-HVS,9.02,NCT679x,temperature,0,CPU,,CPU,,same
+H610M-HVS,9.02,NCT679x,temperature,1,M/B,,Motherboard,,same
+H610M-HVS,9.02,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+H610M-HVS,9.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+H610M-HVS,9.02,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-HVS,9.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-ITX/ac,8.04,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+H610M-ITX/ac,8.04,NCT679x,voltage,1,+ 5.00V,5,+5V,5,same
+H610M-ITX/ac,8.04,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H610M-ITX/ac,8.04,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+H610M-ITX/ac,8.04,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+H610M-ITX/ac,8.04,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H610M-ITX/ac,8.04,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H610M-ITX/ac,8.04,NCT679x,voltage,12,+1.05V_PCH,1,Chipset 1.05V,1,same
+H610M-ITX/ac,8.04,NCT679x,temperature,0,CPU,,CPU,,same
+H610M-ITX/ac,8.04,NCT679x,temperature,1,M/B,,Motherboard,,same
+H610M-ITX/ac,8.04,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+H610M-ITX/ac,8.04,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+H610M-ITX/ac,8.04,NCT679x,fan,6,Chassis Fan 2,,Chassis Fan #2,,same
+H610M-ITX/ac,8.04,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-ITX/ac,8.04,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H610M-ITX/ac,8.04,NCT679x,control,6,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670 Steel Legend,17.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+H670 Steel Legend,17.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+H670 Steel Legend,17.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H670 Steel Legend,17.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+H670 Steel Legend,17.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+H670 Steel Legend,17.01,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+H670 Steel Legend,17.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+H670 Steel Legend,17.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H670 Steel Legend,17.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H670 Steel Legend,17.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+H670 Steel Legend,17.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+H670 Steel Legend,17.01,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
+H670 Steel Legend,17.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+H670 Steel Legend,17.01,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
+H670 Steel Legend,17.01,NCT679x,temperature,0,CPU,,CPU,,same
+H670 Steel Legend,17.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+H670 Steel Legend,17.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+H670 Steel Legend,17.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+H670 Steel Legend,17.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+H670 Steel Legend,17.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+H670 Steel Legend,17.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+H670 Steel Legend,17.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+H670 Steel Legend,17.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670 Steel Legend,17.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670 Steel Legend,17.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670 Steel Legend,17.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670 Steel Legend,17.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670 Steel Legend,17.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M Pro RS,15.04,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+H670M Pro RS,15.04,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+H670M Pro RS,15.04,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H670M Pro RS,15.04,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+H670M Pro RS,15.04,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+H670M Pro RS,15.04,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+H670M Pro RS,15.04,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+H670M Pro RS,15.04,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H670M Pro RS,15.04,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H670M Pro RS,15.04,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+H670M Pro RS,15.04,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+H670M Pro RS,15.04,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+H670M Pro RS,15.04,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+H670M Pro RS,15.04,NCT679x,temperature,0,CPU,,CPU,,same
+H670M Pro RS,15.04,NCT679x,temperature,2,M/B,,Motherboard,,same
+H670M Pro RS,15.04,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+H670M Pro RS,15.04,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+H670M Pro RS,15.04,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+H670M Pro RS,15.04,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+H670M Pro RS,15.04,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+H670M Pro RS,15.04,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+H670M Pro RS,15.04,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M Pro RS,15.04,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M Pro RS,15.04,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M Pro RS,15.04,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M Pro RS,15.04,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M Pro RS,15.04,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M-ITX/ax,7.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+H670M-ITX/ax,7.02,NCT679x,voltage,1,+ 5.00V,5,+5V,5,same
+H670M-ITX/ax,7.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H670M-ITX/ax,7.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+H670M-ITX/ax,7.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+H670M-ITX/ax,7.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H670M-ITX/ax,7.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H670M-ITX/ax,7.02,NCT679x,temperature,0,CPU,,CPU,,same
+H670M-ITX/ax,7.02,NCT679x,temperature,1,M/B,,Motherboard,,same
+H670M-ITX/ax,7.02,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+H670M-ITX/ax,7.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+H670M-ITX/ax,7.02,NCT679x,fan,6,Chassis Fan 2,,Chassis Fan #2,,same
+H670M-ITX/ax,7.02,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M-ITX/ax,7.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+H670M-ITX/ax,7.02,NCT679x,control,6,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 PG Riptide,8.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z690 PG Riptide,8.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z690 PG Riptide,8.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z690 PG Riptide,8.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z690 PG Riptide,8.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z690 PG Riptide,8.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z690 PG Riptide,8.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z690 PG Riptide,8.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z690 PG Riptide,8.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z690 PG Riptide,8.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z690 PG Riptide,8.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z690 PG Riptide,8.01,NCT679x,voltage,12,+1.05V PCH,1,Chipset 1.05V,1,same
+Z690 PG Riptide,8.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z690 PG Riptide,8.01,NCT679x,temperature,0,CPU,,CPU,,same
+Z690 PG Riptide,8.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+Z690 PG Riptide,8.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z690 PG Riptide,8.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z690 PG Riptide,8.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z690 PG Riptide,8.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z690 PG Riptide,8.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z690 PG Riptide,8.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z690 PG Riptide,8.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 PG Riptide,8.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 PG Riptide,8.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 PG Riptide,8.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 PG Riptide,8.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 PG Riptide,8.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z690 Phantom Gaming 4,1.25,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
+Z690 Phantom Gaming 4,1.25,NCT679x,temperature,0,CPU,,CPU,,same
+Z690 Phantom Gaming 4,1.25,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z690 Phantom Gaming 4,1.25,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z690 Phantom Gaming 4,1.25,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z690 Phantom Gaming 4,1.25,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z690 Phantom Gaming 4,1.25,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z690 Phantom Gaming 4,1.25,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z690 Phantom Gaming 4,1.25,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z690 Phantom Gaming 4,1.25,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Phantom Gaming 4,1.25,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Phantom Gaming 4,1.25,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Phantom Gaming 4,1.25,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Phantom Gaming 4,1.25,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Phantom Gaming 4,1.25,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Pro RS,19.03,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z690 Pro RS,19.03,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z690 Pro RS,19.03,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z690 Pro RS,19.03,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z690 Pro RS,19.03,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z690 Pro RS,19.03,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z690 Pro RS,19.03,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z690 Pro RS,19.03,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z690 Pro RS,19.03,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z690 Pro RS,19.03,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z690 Pro RS,19.03,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z690 Pro RS,19.03,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z690 Pro RS,19.03,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z690 Pro RS,19.03,NCT679x,temperature,0,CPU,,CPU,,same
+Z690 Pro RS,19.03,NCT679x,temperature,2,M/B,,Motherboard,,same
+Z690 Pro RS,19.03,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z690 Pro RS,19.03,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z690 Pro RS,19.03,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z690 Pro RS,19.03,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z690 Pro RS,19.03,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z690 Pro RS,19.03,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z690 Pro RS,19.03,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Pro RS,19.03,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Pro RS,19.03,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Pro RS,19.03,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Pro RS,19.03,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690 Pro RS,19.03,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z690M Phantom Gaming 4,11.05,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z690M Phantom Gaming 4,11.05,NCT679x,temperature,0,CPU,,CPU,,same
+Z690M Phantom Gaming 4,11.05,NCT679x,temperature,2,M/B,,Motherboard,,same
+Z690M Phantom Gaming 4,11.05,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z690M Phantom Gaming 4,11.05,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z690M Phantom Gaming 4,11.05,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z690M Phantom Gaming 4,11.05,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z690M Phantom Gaming 4,11.05,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z690M Phantom Gaming 4,11.05,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z690M Phantom Gaming 4,11.05,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M Phantom Gaming 4,11.05,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M Phantom Gaming 4,11.05,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M Phantom Gaming 4,11.05,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M Phantom Gaming 4,11.05,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M Phantom Gaming 4,11.05,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M-ITX/ax,14.03,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z690M-ITX/ax,14.03,NCT679x,voltage,1,+ 5.00V,5,+5V,5,same
+Z690M-ITX/ax,14.03,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z690M-ITX/ax,14.03,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z690M-ITX/ax,14.03,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z690M-ITX/ax,14.03,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z690M-ITX/ax,14.03,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z690M-ITX/ax,14.03,NCT679x,temperature,0,CPU,,CPU,,same
+Z690M-ITX/ax,14.03,NCT679x,temperature,1,M/B,,Motherboard,,same
+Z690M-ITX/ax,14.03,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z690M-ITX/ax,14.03,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z690M-ITX/ax,14.03,NCT679x,fan,6,Chassis Fan 2,,Chassis Fan #2,,same
+Z690M-ITX/ax,14.03,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M-ITX/ax,14.03,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z690M-ITX/ax,14.03,NCT679x,control,6,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Lightning WiFi,14.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 Lightning WiFi,14.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 Lightning WiFi,14.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 Lightning WiFi,14.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 Lightning WiFi,14.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790 Lightning WiFi,14.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+Z790 Lightning WiFi,14.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 Lightning WiFi,14.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 Lightning WiFi,14.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 Lightning WiFi,14.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z790 Lightning WiFi,14.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 Lightning WiFi,14.01,NCT679x,voltage,14,ATX5VSB,3.35,+5V Standby,3.35,same
+Z790 Lightning WiFi,14.01,NCT679x,temperature,0,,,CPU Core,,not in the BIOS
+Z790 Lightning WiFi,14.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 Lightning WiFi,14.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 Lightning WiFi,14.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 Lightning WiFi,14.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 Lightning WiFi,14.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 Lightning WiFi,14.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 Lightning WiFi,14.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 Lightning WiFi,14.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Lightning WiFi,14.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Lightning WiFi,14.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Lightning WiFi,14.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Lightning WiFi,14.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Lightning WiFi,14.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Lightning WiFi,14.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 LiveMixer,25.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790 LiveMixer,25.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 LiveMixer,25.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 LiveMixer,25.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 LiveMixer,25.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 LiveMixer,25.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790 LiveMixer,25.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+Z790 LiveMixer,25.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 LiveMixer,25.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 LiveMixer,25.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790 LiveMixer,25.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 LiveMixer,25.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z790 LiveMixer,25.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 LiveMixer,25.01,NCT679x,temperature,0,CPU,,CPU,,same
+Z790 LiveMixer,25.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790 LiveMixer,25.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 LiveMixer,25.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 LiveMixer,25.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 LiveMixer,25.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 LiveMixer,25.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 LiveMixer,25.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 LiveMixer,25.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 LiveMixer,25.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 LiveMixer,25.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 LiveMixer,25.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 LiveMixer,25.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 LiveMixer,25.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 LiveMixer,25.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 LiveMixer,25.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning,20.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790 PG Lightning,20.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 PG Lightning,20.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 PG Lightning,20.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 PG Lightning,20.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 PG Lightning,20.01,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+Z790 PG Lightning,20.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z790 PG Lightning,20.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 PG Lightning,20.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 PG Lightning,20.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790 PG Lightning,20.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 PG Lightning,20.01,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
+Z790 PG Lightning,20.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 PG Lightning,20.01,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
+Z790 PG Lightning,20.01,NCT679x,temperature,0,CPU,,CPU,,same
+Z790 PG Lightning,20.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790 PG Lightning,20.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 PG Lightning,20.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 PG Lightning,20.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 PG Lightning,20.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 PG Lightning,20.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 PG Lightning,20.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 PG Lightning,20.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 PG Lightning,20.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning,20.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning,20.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning,20.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning,20.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning,20.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning,20.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 PG Lightning/D4,19.01,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
+Z790 PG Lightning/D4,19.01,NCT679x,temperature,0,CPU,,CPU,,same
+Z790 PG Lightning/D4,19.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790 PG Lightning/D4,19.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 PG Lightning/D4,19.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 PG Lightning/D4,19.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 PG Lightning/D4,19.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 PG Lightning/D4,19.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 PG Lightning/D4,19.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 PG Lightning/D4,19.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 PG Lightning/D4,19.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning/D4,19.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning/D4,19.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning/D4,19.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning/D4,19.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning/D4,19.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Lightning/D4,19.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Riptide,2.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790 PG Riptide,2.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 PG Riptide,2.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 PG Riptide,2.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 PG Riptide,2.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 PG Riptide,2.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790 PG Riptide,2.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+Z790 PG Riptide,2.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 PG Riptide,2.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 PG Riptide,2.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790 PG Riptide,2.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 PG Riptide,2.01,NCT679x,voltage,12,+1.05V PCH,1,Chipset 1.05V,1,same
+Z790 PG Riptide,2.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 PG Riptide,2.01,NCT679x,temperature,0,CPU,,CPU,,same
+Z790 PG Riptide,2.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+Z790 PG Riptide,2.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 PG Riptide,2.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 PG Riptide,2.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 PG Riptide,2.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 PG Riptide,2.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 PG Riptide,2.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 PG Riptide,2.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 PG Riptide,2.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Riptide,2.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Riptide,2.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Riptide,2.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Riptide,2.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Riptide,2.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG Riptide,2.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG SONIC,16.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790 PG SONIC,16.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 PG SONIC,16.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 PG SONIC,16.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 PG SONIC,16.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 PG SONIC,16.02,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790 PG SONIC,16.02,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+Z790 PG SONIC,16.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 PG SONIC,16.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 PG SONIC,16.02,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790 PG SONIC,16.02,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 PG SONIC,16.02,NCT679x,voltage,12,+1.05V PCH,1,Chipset 1.05V,1,same
+Z790 PG SONIC,16.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 PG SONIC,16.02,NCT679x,temperature,0,CPU,,CPU,,same
+Z790 PG SONIC,16.02,NCT679x,temperature,2,M/B,,Motherboard,,same
+Z790 PG SONIC,16.02,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 PG SONIC,16.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 PG SONIC,16.02,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 PG SONIC,16.02,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 PG SONIC,16.02,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 PG SONIC,16.02,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 PG SONIC,16.02,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 PG SONIC,16.02,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG SONIC,16.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG SONIC,16.02,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG SONIC,16.02,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG SONIC,16.02,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG SONIC,16.02,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 PG SONIC,16.02,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Pro RS/D4,18.03,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 Pro RS/D4,18.03,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 Pro RS/D4,18.03,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 Pro RS/D4,18.03,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z790 Pro RS/D4,18.03,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 Pro RS/D4,18.03,NCT679x,temperature,0,CPU,,CPU,,same
+Z790 Pro RS/D4,18.03,NCT679x,temperature,2,M/B,,Motherboard,,same
+Z790 Pro RS/D4,18.03,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 Pro RS/D4,18.03,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 Pro RS/D4,18.03,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 Pro RS/D4,18.03,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 Pro RS/D4,18.03,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 Pro RS/D4,18.03,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 Pro RS/D4,18.03,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 Pro RS/D4,18.03,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Pro RS/D4,18.03,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Pro RS/D4,18.03,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Pro RS/D4,18.03,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Pro RS/D4,18.03,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Pro RS/D4,18.03,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Pro RS/D4,18.03,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Riptide WiFi,4.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 Riptide WiFi,4.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 Riptide WiFi,4.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 Riptide WiFi,4.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 Riptide WiFi,4.02,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790 Riptide WiFi,4.02,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+Z790 Riptide WiFi,4.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 Riptide WiFi,4.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 Riptide WiFi,4.02,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 Riptide WiFi,4.02,NCT679x,voltage,12,+1.05V PCH,1,Chipset 1.05V,1,same
+Z790 Riptide WiFi,4.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 Riptide WiFi,4.02,NCT679x,temperature,4,T_SENSOR1,,T_Sensor #1,,same
+Z790 Riptide WiFi,4.02,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 Riptide WiFi,4.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 Riptide WiFi,4.02,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 Riptide WiFi,4.02,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 Riptide WiFi,4.02,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 Riptide WiFi,4.02,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 Riptide WiFi,4.02,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 Riptide WiFi,4.02,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Riptide WiFi,4.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Riptide WiFi,4.02,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Riptide WiFi,4.02,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Riptide WiFi,4.02,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Riptide WiFi,4.02,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Riptide WiFi,4.02,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z790 Steel Legend WiFi,23.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790 Steel Legend WiFi,23.01,NCT679x,temperature,0,CPU,,CPU,,same
+Z790 Steel Legend WiFi,23.01,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790 Steel Legend WiFi,23.01,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790 Steel Legend WiFi,23.01,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790 Steel Legend WiFi,23.01,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790 Steel Legend WiFi,23.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790 Steel Legend WiFi,23.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790 Steel Legend WiFi,23.01,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790 Steel Legend WiFi,23.01,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790 Steel Legend WiFi,23.01,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Steel Legend WiFi,23.01,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Steel Legend WiFi,23.01,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Steel Legend WiFi,23.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Steel Legend WiFi,23.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Steel Legend WiFi,23.01,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790 Steel Legend WiFi,23.01,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790-C,8.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790-C,8.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790-C,8.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790-C,8.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790-C,8.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790-C,8.02,NCT679x,voltage,5,VCCIN AUX,2,CPU Input Auxiliary,2,same
+Z790-C,8.02,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z790-C,8.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790-C,8.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790-C,8.02,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790-C,8.02,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790-C,8.02,NCT679x,voltage,12,PCH,1.05,Chipset 1.05V,1.05,same
+Z790-C,8.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790-C,8.02,NCT679x,voltage,14,ATX+5VSB,3.35,+5V Standby,3.35,same
+Z790-C,8.02,NCT679x,temperature,0,CPU,,CPU,,same
+Z790-C,8.02,NCT679x,temperature,,M/B,,,,"register 670 passes on another input, the BIOS doesn't say which"
+Z790-C,8.02,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790-C,8.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790-C,8.02,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790-C,8.02,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790-C,8.02,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790-C,8.02,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790-C,8.02,NCT679x,fan,6,Chassis Fan 5,,Chassis Fan #5,,same
+Z790-C,8.02,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790-C,8.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790-C,8.02,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790-C,8.02,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790-C,8.02,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790-C,8.02,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790-C,8.02,NCT679x,control,6,,,Chassis Fan #5,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790I Lightning WiFi,12.01,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790I Lightning WiFi,12.01,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790I Lightning WiFi,12.01,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790I Lightning WiFi,12.01,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790I Lightning WiFi,12.01,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790I Lightning WiFi,12.01,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790I Lightning WiFi,12.01,NCT679x,voltage,6,VDD_CPU,1,CPU VDD,1,same
+Z790I Lightning WiFi,12.01,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790I Lightning WiFi,12.01,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790I Lightning WiFi,12.01,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790I Lightning WiFi,12.01,NCT679x,voltage,12,+1.05V PCH,1,Chipset 1.05V,1,same
+Z790I Lightning WiFi,12.01,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790I Lightning WiFi,12.01,NCT679x,temperature,0,CPU,,CPU,,same
+Z790I Lightning WiFi,12.01,NCT679x,temperature,2,M/B,,Motherboard,,same
+Z790I Lightning WiFi,12.01,NCT679x,temperature,,MOS,,,,"the BIOS adds 20 degrees, LibreHardwareMonitor can't"
+Z790I Lightning WiFi,12.01,NCT679x,fan,0,MOS Fan,,MOS Fan,,same
+Z790I Lightning WiFi,12.01,NCT679x,fan,1,CPU Fan,,CPU Fan,,same
+Z790I Lightning WiFi,12.01,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790I Lightning WiFi,12.01,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790I Lightning WiFi,12.01,NCT679x,control,0,,,MOS Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790I Lightning WiFi,12.01,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790I Lightning WiFi,12.01,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790I Lightning WiFi,12.01,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,1,+ 5.00V,3,+5V,3,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,5,VCCIN_AUX,2,CPU Input Auxiliary,2,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,6,DRAM,1,DIMM,1,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,10,+1.05V PROC,2,CPU 1.05V,2,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,11,+0.82V PCH,2,Chipset 0.82V,2,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,12,+1.05V PCH,1.05,Chipset 1.05V,1.05,same
+Z790M PG Lightning/D4,18.02,NCT679x,voltage,13,VCCSA,2,CPU System Agent,2,same
+Z790M PG Lightning/D4,18.02,NCT679x,temperature,0,CPU,,CPU,,same
+Z790M PG Lightning/D4,18.02,NCT679x,temperature,2,M/B,,Motherboard,,same
+Z790M PG Lightning/D4,18.02,NCT679x,fan,0,Chassis Fan 3,,Chassis Fan #3,,same
+Z790M PG Lightning/D4,18.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790M PG Lightning/D4,18.02,NCT679x,fan,2,CPU Fan 2,,CPU Fan #2,,same
+Z790M PG Lightning/D4,18.02,NCT679x,fan,3,Chassis Fan 1,,Chassis Fan #1,,same
+Z790M PG Lightning/D4,18.02,NCT679x,fan,4,Chassis Fan 2,,Chassis Fan #2,,same
+Z790M PG Lightning/D4,18.02,NCT679x,fan,5,Chassis Fan 4,,Chassis Fan #4,,same
+Z790M PG Lightning/D4,18.02,NCT679x,control,0,,,Chassis Fan #3,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M PG Lightning/D4,18.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M PG Lightning/D4,18.02,NCT679x,control,2,,,CPU Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M PG Lightning/D4,18.02,NCT679x,control,3,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M PG Lightning/D4,18.02,NCT679x,control,4,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M PG Lightning/D4,18.02,NCT679x,control,5,,,Chassis Fan #4,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M-ITX WiFi,16.02,NCT679x,voltage,0,CPU Vcore,1,Vcore,1,same
+Z790M-ITX WiFi,16.02,NCT679x,voltage,1,+ 5.00V,5,+5V,5,same
+Z790M-ITX WiFi,16.02,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z790M-ITX WiFi,16.02,NCT679x,voltage,3,+ 3.30V,2,+3.3V,2,same
+Z790M-ITX WiFi,16.02,NCT679x,voltage,4,+ 12.00V,12,+12V,12,same
+Z790M-ITX WiFi,16.02,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z790M-ITX WiFi,16.02,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z790M-ITX WiFi,16.02,NCT679x,temperature,0,CPU,,CPU,,same
+Z790M-ITX WiFi,16.02,NCT679x,temperature,1,M/B,,Motherboard,,same
+Z790M-ITX WiFi,16.02,NCT679x,fan,0,Chassis Fan 1,,Chassis Fan #1,,same
+Z790M-ITX WiFi,16.02,NCT679x,fan,1,CPU Fan 1,,CPU Fan #1,,same
+Z790M-ITX WiFi,16.02,NCT679x,fan,6,Chassis Fan 2,,Chassis Fan #2,,same
+Z790M-ITX WiFi,16.02,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M-ITX WiFi,16.02,NCT679x,control,1,,,CPU Fan #1,,not in the BIOS: the page has no outputs. An output has the number of its fan input
+Z790M-ITX WiFi,16.02,NCT679x,control,6,,,Chassis Fan #2,,not in the BIOS: the page has no outputs. An output has the number of its fan input

@@ -1,0 +1,1505 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+B860M AYW GAMING WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+B860M AYW GAMING WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+B860M AYW GAMING WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+B860M AYW GAMING WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B860M AYW GAMING WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+B860M AYW GAMING WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M AYW GAMING WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M AYW GAMING WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+B860M AYW GAMING WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B860M AYW GAMING WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+B860M AYW GAMING WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+B860M AYW GAMING WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+B860M AYW GAMING WIFI,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+B860M AYW GAMING WIFI,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+B860M AYW GAMING WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B860M AYW GAMING WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+B860M AYW GAMING WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B860M AYW GAMING WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B860M AYW GAMING WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+B860M AYW GAMING WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B860M MAX GAMING AX,3411,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+B860M MAX GAMING AX,3411,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+B860M MAX GAMING AX,3411,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+B860M MAX GAMING AX,3411,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B860M MAX GAMING AX,3411,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+B860M MAX GAMING AX,3411,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M MAX GAMING AX,3411,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M MAX GAMING AX,3411,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+B860M MAX GAMING AX,3411,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B860M MAX GAMING AX,3411,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+B860M MAX GAMING AX,3411,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+B860M MAX GAMING AX,3411,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+B860M MAX GAMING AX,3411,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+B860M MAX GAMING AX,3411,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+B860M MAX GAMING AX,3411,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+B860M MAX GAMING AX,3411,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+B860M MAX GAMING AX,3411,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B860M MAX GAMING AX,3411,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+B860M MAX GAMING AX,3411,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B860M MAX GAMING AX,3411,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+B860M MAX GAMING AX,3411,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+B860M MAX GAMING AX,3411,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+B860M MAX GAMING AX,3411,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+B860M MAX GAMING AX,3411,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B860M MAX GAMING AX,3411,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+B860M MAX GAMING AX,3411,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B860M MAX GAMING AX,3411,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+B860M MAX GAMING AX,3411,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+B860M MAX GAMING AX,3411,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+B860M-BRO,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+B860M-BRO,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+B860M-BRO,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+B860M-BRO,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B860M-BRO,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+B860M-BRO,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M-BRO,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M-BRO,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+B860M-BRO,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B860M-BRO,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+B860M-BRO,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+B860M-BRO,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+B860M-BRO,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+B860M-BRO,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+B860M-BRO,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B860M-BRO,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+B860M-BRO,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B860M-BRO,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B860M-BRO,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+B860M-BRO,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B860M-E,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+B860M-E,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+B860M-E,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+B860M-E,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+B860M-E,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+B860M-E,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+B860M-E,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+B860M-E,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+B860M-E,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+B860M-E,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+B860M-E,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+B860M-E,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+B860M-E,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+B860M-E,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+B860M-E,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B860M-E,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+B860M-E,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B860M-E,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+B860M-E,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+B860M-E,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+EX-B860M-V5,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+EX-B860M-V5,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+EX-B860M-V5,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+EX-B860M-V5,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-B860M-V5,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+EX-B860M-V5,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-B860M-V5,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-B860M-V5,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+EX-B860M-V5,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-B860M-V5,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+EX-B860M-V5,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+EX-B860M-V5,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+EX-B860M-V5,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+EX-B860M-V5,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+EX-B860M-V5,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+EX-B860M-V5,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-B860M-V5,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+EX-B860M-V5,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+EX-B860M-V5,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+EX-B860M-V5,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+EX-B860M-V5 PLUS,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+EX-B860M-V5 PLUS,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+EX-B860M-V5 PLUS,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+EX-B860M-V5 PLUS,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+EX-B860M-V5 PLUS,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-B860M-V5 PLUS,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-B860M-V5 PLUS,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+EX-B860M-V5 PLUS,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+EX-B860M-V5 PLUS,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,temperature,,GPU Temperature,,,,LibreHardwareMonitor doesn't read this input
+EX-B860M-V5 PLUS,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+EX-B860M-V5 PLUS,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+EX-B860M-V5 PLUS,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+EX-B860M-V5 PLUS,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+H810M AYW GAMING WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+H810M AYW GAMING WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+H810M AYW GAMING WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+H810M AYW GAMING WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+H810M AYW GAMING WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+H810M AYW GAMING WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+H810M AYW GAMING WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+H810M AYW GAMING WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+H810M AYW GAMING WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+H810M AYW GAMING WIFI,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+H810M AYW GAMING WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+H810M AYW GAMING WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860-N,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME B860-N,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B860-N,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B860-N,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B860-N,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B860-N,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B860-N,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B860-N,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME B860-N,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B860-N,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME B860-N,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME B860-N,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME B860-N,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+PRIME B860-N,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+PRIME B860-N,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+PRIME B860-N,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+PRIME B860-N,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860-N,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860-N,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860-N,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860-N,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME B860-N,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860-N,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860-N,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860-N,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860-N,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860-N,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME B860-N,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860-PLUS,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME B860-PLUS,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B860-PLUS,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B860-PLUS,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B860-PLUS,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B860-PLUS,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B860-PLUS,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B860-PLUS,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME B860-PLUS,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B860-PLUS,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME B860-PLUS,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME B860-PLUS,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME B860-PLUS,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+PRIME B860-PLUS,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+PRIME B860-PLUS,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+PRIME B860-PLUS,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+PRIME B860-PLUS,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860-PLUS,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860-PLUS,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860-PLUS,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860-PLUS,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME B860-PLUS,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B860-PLUS,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860-PLUS,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860-PLUS,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860-PLUS,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860-PLUS,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860-PLUS,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME B860-PLUS,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B860-PLUS WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B860-PLUS WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B860-PLUS WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME B860-PLUS WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+PRIME B860-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+PRIME B860-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+PRIME B860-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+PRIME B860-PLUS WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME B860-PLUS WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860M-A,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME B860M-A,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B860M-A,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B860M-A,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B860M-A,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B860M-A,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B860M-A,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B860M-A,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME B860M-A,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B860M-A,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME B860M-A,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME B860M-A,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME B860M-A,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+PRIME B860M-A,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+PRIME B860M-A,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+PRIME B860M-A,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+PRIME B860M-A,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860M-A,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860M-A,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860M-A,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860M-A,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B860M-A,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860M-A,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860M-A,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860M-A,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860M-A,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860M-A,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860M-A WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME B860M-A WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B860M-A WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B860M-A WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B860M-A WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B860M-A WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B860M-A WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B860M-A WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME B860M-A WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B860M-A WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME B860M-A WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME B860M-A WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME B860M-A WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+PRIME B860M-A WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+PRIME B860M-A WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+PRIME B860M-A WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+PRIME B860M-A WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860M-A WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860M-A WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860M-A WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860M-A WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B860M-A WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860M-A WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860M-A WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860M-A WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860M-A WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B860M-A WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860M-K,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME B860M-K,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B860M-K,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B860M-K,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B860M-K,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B860M-K,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B860M-K,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B860M-K,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME B860M-K,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B860M-K,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME B860M-K,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME B860M-K,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME B860M-K,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+PRIME B860M-K,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+PRIME B860M-K,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860M-K,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860M-K,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860M-K,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860M-K,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860M-K,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860M-N,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME B860M-N,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME B860M-N,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B860M-N,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B860M-N,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME B860M-N,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B860M-N,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B860M-N,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME B860M-N,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B860M-N,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME B860M-N,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME B860M-N,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME B860M-N,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+PRIME B860M-N,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+PRIME B860M-N,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860M-N,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860M-N,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860M-N,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME B860M-N,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B860M-N,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B860M-N,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B860M-N,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+PRIME H810M-A,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME H810M-A,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H810M-A,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H810M-A,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H810M-A,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H810M-A,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H810M-A,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H810M-A,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME H810M-A,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H810M-A,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME H810M-A,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME H810M-A,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME H810M-A,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+PRIME H810M-A,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+PRIME H810M-A,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H810M-A,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-A,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H810M-A,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H810M-A,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-A,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H810M-A WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME H810M-A WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H810M-A WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H810M-A WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H810M-A WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H810M-A WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H810M-A WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H810M-A WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME H810M-A WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H810M-A WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME H810M-A WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME H810M-A WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME H810M-A WIFI,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+PRIME H810M-A WIFI,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+PRIME H810M-A WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H810M-A WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-A WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H810M-A WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H810M-A WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-A WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H810M-E,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME H810M-E,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H810M-E,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H810M-E,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H810M-E,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H810M-E,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H810M-E,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H810M-E,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME H810M-E,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H810M-E,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME H810M-E,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME H810M-E,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME H810M-E,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+PRIME H810M-E,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+PRIME H810M-E,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H810M-E,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-E,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H810M-E,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H810M-E,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-E,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H810M-K,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME H810M-K,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H810M-K,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H810M-K,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H810M-K,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H810M-K,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H810M-K,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H810M-K,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME H810M-K,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H810M-K,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME H810M-K,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME H810M-K,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME H810M-K,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+PRIME H810M-K,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+PRIME H810M-K,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H810M-K,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-K,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H810M-K,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME H810M-K,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-K,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME H810M-X 2.5G,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME H810M-X 2.5G,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME H810M-X 2.5G,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME H810M-X 2.5G,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME H810M-X 2.5G,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME H810M-X 2.5G,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME H810M-X 2.5G,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME H810M-X 2.5G,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME H810M-X 2.5G,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME H810M-X 2.5G,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME H810M-X 2.5G,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME H810M-X 2.5G,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME H810M-X 2.5G,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+PRIME H810M-X 2.5G,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+PRIME H810M-X 2.5G,3410,NCT6701D,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H810M-X 2.5G,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME H810M-X 2.5G,3410,NCT6701D,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME H810M-X 2.5G,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z890-P,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME Z890-P,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z890-P,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z890-P,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z890-P,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z890-P,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z890-P,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z890-P,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME Z890-P,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z890-P,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME Z890-P,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME Z890-P,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+PRIME Z890-P,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME Z890-P,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+PRIME Z890-P,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+PRIME Z890-P,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+PRIME Z890-P,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+PRIME Z890-P,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z890-P,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z890-P,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z890-P,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME Z890-P,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME Z890-P,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME Z890-P,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME Z890-P,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z890-P,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z890-P,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z890-P,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME Z890-P,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME Z890-P,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+PRIME Z890-P WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME Z890-P WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z890-P WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z890-P WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z890-P WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z890-P WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z890-P WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z890-P WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+PRIME Z890-P WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+PRIME Z890-P WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z890-P WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z890-P WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z890-P WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME Z890-P WIFI,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME Z890-P WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME Z890-P WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME Z890-P WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z890-P WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z890-P WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z890-P WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME Z890-P WIFI,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME Z890-P WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+PRIME Z890M-PLUS WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+Pro B860M-C,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro B860M-C,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro B860M-C,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro B860M-C,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro B860M-C,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro B860M-C,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro B860M-C,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro B860M-C,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro B860M-C,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro B860M-C,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro B860M-C,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro B860M-C,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro B860M-C,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro B860M-C,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+Pro B860M-C,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Pro B860M-C,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+Pro B860M-C,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro B860M-C,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro B860M-C,3410,NCT6701D,fan,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro B860M-C,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro B860M-C,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro B860M-C,3410,NCT6701D,control,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro B860M-CT,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro B860M-CT,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro B860M-CT,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro B860M-CT,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro B860M-CT,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro B860M-CT,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro B860M-CT,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro B860M-CT,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro B860M-CT,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro B860M-CT,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro B860M-CT,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro B860M-CT,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro B860M-CT,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro B860M-CT,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+Pro B860M-CT,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Pro B860M-CT,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+Pro B860M-CT,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro B860M-CT,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro B860M-CT,3410,NCT6701D,fan,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro B860M-CT,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro B860M-CT,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro B860M-CT,3410,NCT6701D,control,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro H810M-C,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro H810M-C,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro H810M-C,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro H810M-C,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro H810M-C,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro H810M-C,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro H810M-C,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro H810M-C,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro H810M-C,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro H810M-C,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro H810M-C,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro H810M-C,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro H810M-C,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+Pro H810M-C,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+Pro H810M-C,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro H810M-C,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro H810M-C,3410,NCT6701D,fan,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro H810M-C,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro H810M-C,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro H810M-C,3410,NCT6701D,control,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro H810M-C II,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro H810M-C II,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro H810M-C II,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro H810M-C II,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro H810M-C II,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro H810M-C II,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro H810M-C II,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro H810M-C II,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro H810M-C II,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro H810M-C II,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro H810M-C II,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro H810M-C II,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro H810M-C II,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+Pro H810M-C II,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+Pro H810M-C II,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro H810M-C II,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro H810M-C II,3410,NCT6701D,fan,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro H810M-C II,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro H810M-C II,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro H810M-C II,3410,NCT6701D,control,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro H810M-CT,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro H810M-CT,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro H810M-CT,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro H810M-CT,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro H810M-CT,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro H810M-CT,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro H810M-CT,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro H810M-CT,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro H810M-CT,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro H810M-CT,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro H810M-CT,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro H810M-CT,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro H810M-CT,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+Pro H810M-CT,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+Pro H810M-CT,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro H810M-CT,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro H810M-CT,3410,NCT6701D,fan,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro H810M-CT,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro H810M-CT,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro H810M-CT,3410,NCT6701D,control,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro H810T,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro H810T,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro H810T,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro H810T,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro H810T,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro H810T,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro H810T,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro H810T,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro H810T,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro H810T,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro H810T,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro H810T,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro H810T,3410,NCT6701D,temperature,,SODIMM A Temperature,,,,in the DIMM
+Pro H810T,3410,NCT6701D,temperature,,SODIMM B Temperature,,,,in the DIMM
+Pro H810T,3410,NCT6701D,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+Pro H810T,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro H810T,3410,NCT6701D,control,0,Chassis Fan Speed,,Chassis Fan,,same
+Pro H810T,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro Q870I-C,3411,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro Q870I-C,3411,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro Q870I-C,3411,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro Q870I-C,3411,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro Q870I-C,3411,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro Q870I-C,3411,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro Q870I-C,3411,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro Q870I-C,3411,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro Q870I-C,3411,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro Q870I-C,3411,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro Q870I-C,3411,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro Q870I-C,3411,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+Pro Q870I-C,3411,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro Q870I-C,3411,NCT6701D,temperature,,SODIMM A Temperature,,,,in the DIMM
+Pro Q870I-C,3411,NCT6701D,temperature,,SODIMM B Temperature,,,,in the DIMM
+Pro Q870I-C,3411,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro Q870I-C,3411,NCT6701D,fan,6,Chassis Fan Speed,,Chassis Fan,,same
+Pro Q870I-C,3411,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro Q870I-C,3411,NCT6701D,control,6,Chassis Fan Speed,,Chassis Fan,,same
+Pro Q870M-C,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro Q870M-C,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro Q870M-C,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro Q870M-C,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro Q870M-C,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro Q870M-C,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro Q870M-C,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro Q870M-C,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro Q870M-C,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro Q870M-C,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro Q870M-C,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro Q870M-C,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+Pro Q870M-C,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro Q870M-C,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro Q870M-C,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+Pro Q870M-C,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Pro Q870M-C,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+Pro Q870M-C,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro Q870M-C,3410,NCT6701D,fan,5,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro Q870M-C,3410,NCT6701D,fan,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro Q870M-C,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro Q870M-C,3410,NCT6701D,control,5,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro Q870M-C,3410,NCT6701D,control,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro Q870M-C V2,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro Q870M-C V2,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Pro Q870M-C V2,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro Q870M-C V2,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro Q870M-C V2,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro Q870M-C V2,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro Q870M-C V2,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro Q870M-C V2,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro Q870M-C V2,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro Q870M-C V2,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro Q870M-C V2,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro Q870M-C V2,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+Pro Q870M-C V2,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro Q870M-C V2,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro Q870M-C V2,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+Pro Q870M-C V2,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Pro Q870M-C V2,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+Pro Q870M-C V2,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro Q870M-C V2,3410,NCT6701D,fan,5,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro Q870M-C V2,3410,NCT6701D,fan,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro Q870M-C V2,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro Q870M-C V2,3410,NCT6701D,control,5,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro Q870M-C V2,3410,NCT6701D,control,6,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W880-ACE SE,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro WS W880-ACE SE,3503,NCT6701D,voltage,1,5V Voltage / Pre-cursor coefficient 7,5,+5V,5,same
+Pro WS W880-ACE SE,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS W880-ACE SE,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS W880-ACE SE,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro WS W880-ACE SE,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS W880-ACE SE,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS W880-ACE SE,3503,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,,Chipset Temperature,,,,on the embedded controller
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Pro WS W880-ACE SE,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+Pro WS W880-ACE SE,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W880-ACE SE,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W880-ACE SE,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W880-ACE SE,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W880-ACE SE,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W880-ACE SE,3503,NCT6701D,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W880-ACE SE,3503,NCT6701D,fan,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS W880-ACE SE,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS W880-ACE SE,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS W880-ACE SE,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS W880-ACE SE,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS W880-ACE SE,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS W880-ACE SE,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS W880-ACE SE,3503,NCT6701D,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS W880-ACE SE,3503,NCT6701D,control,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Pro WS Z890-ACE SE,3503,NCT6701D,voltage,1,5V Voltage / Pre-cursor coefficient 7,5,+5V,5,same
+Pro WS Z890-ACE SE,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS Z890-ACE SE,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS Z890-ACE SE,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Pro WS Z890-ACE SE,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS Z890-ACE SE,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS Z890-ACE SE,3503,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,,Chipset Temperature,,,,on the embedded controller
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Pro WS Z890-ACE SE,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+Pro WS Z890-ACE SE,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,fan,6,Water Pump+ Speed,,Water Pump,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS Z890-ACE SE,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+Pro WS Z890-ACE SE,3503,NCT6701D,control,6,Water Pump+ Speed,,Water Pump,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ProArt Z890-CREATOR WIFI,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,10,Memory Controller Voltage / VF Point 15 Offset Prefix,2.22,CPU Memory Controller,2.22,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,,EC ADC00 Voltage,1,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,,EC ADC01 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,,EC ADC05 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,,EC ADC08 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,voltage,,EC ADC11 Voltage,1,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,,DIMM.2 Sensor 1 Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,,DIMM.2 Sensor 2 Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,,DIMM Thermistor Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,fan,3,Extra Flow Fan Speed,,Extra Flow Fan,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,fan,5,Water Pump+ Speed,,Water Pump,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,control,3,Extra Flow Fan Speed,,Extra Flow Fan,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,control,5,Water Pump+ Speed,,Water Pump,,same
+ROG MAXIMUS Z890 APEX,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,voltage,0,,,Vcore,1,supply inside the chip
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,voltage,3,,,+3.3V,2,supply inside the chip
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,DIMM.2 Sensor 1 Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,DIMM.2 Sensor 2 Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,WB Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,fan,3,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,fan,4,Radiator Fan 2 Speed,,Radiator Fan #2,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,fan,5,Water Pump+ 1 Speed,,Water Pump #1,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,fan,6,Water Pump+ 2 Speed,,Water Pump #2,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,control,3,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,control,4,Radiator Fan 2 Speed,,Radiator Fan #2,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,control,5,Water Pump+ 1 Speed,,Water Pump #1,,same
+ROG MAXIMUS Z890 EXTREME,3503,NCT6701D,control,6,Water Pump+ 2 Speed,,Water Pump #2,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,10,Memory Controller Voltage / VF Point 15 Offset Prefix,2.22,CPU Memory Controller,2.22,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,,EC ADC00 Voltage,1,,,on the embedded controller
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,,EC ADC01 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,,EC ADC05 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,,EC ADC08 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,voltage,,EC ADC11 Voltage,1,,,on the embedded controller
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,fan,5,Water Pump+ Speed,,Water Pump,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,control,5,Water Pump+ Speed,,Water Pump,,same
+ROG MAXIMUS Z890 HERO,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,10,Memory Controller Voltage / VF Point 15 Offset Prefix,2.22,CPU Memory Controller,2.22,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,,EC ADC00 Voltage,1,,,on the embedded controller
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,,EC ADC01 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,,EC ADC05 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,,EC ADC08 Voltage,2,,,on the embedded controller
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,voltage,,EC ADC11 Voltage,1,,,on the embedded controller
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,fan,5,Water Pump+ Speed,,Water Pump,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,control,5,Water Pump+ Speed,,Water Pump,,same
+ROG MAXIMUS Z890 HERO BTF,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,,T_Sensor Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX B860-A GAMING WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,,T_Sensor Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX B860-F GAMING WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,,T_Sensor Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B860-G GAMING WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,temperature,,T_Sensor Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,control,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B860-I GAMING WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,voltage,10,Memory Controller Voltage / VF Point 15 Offset Prefix,2.22,CPU Memory Controller,2.22,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-A GAMING WIFI,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,voltage,10,Memory Controller Voltage / VF Point 15 Offset Prefix,2.22,CPU Memory Controller,2.22,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-A GAMING WIFI S,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,voltage,10,Memory Controller Voltage / VF Point 15 Offset Prefix,2.22,CPU Memory Controller,2.22,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-E GAMING WIFI,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,voltage,10,Memory Controller Voltage / VF Point 15 Offset Prefix,2.22,CPU Memory Controller,2.22,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-F GAMING WIFI,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,voltage,1,5V Voltage / VF Point 11 Offset Prefix,5,+5V,5,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,fan,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,control,5,Chassis Fan 5 Speed,,Chassis Fan #5,,same
+ROG STRIX Z890-H GAMING WIFI,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,,Chipset Temperature,,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,,DIMM Thermistor Temperature,,,,on the embedded controller
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,,DIMM A Temperature,,,,in the DIMM
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,temperature,,DIMM B Temperature,,,,in the DIMM
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,fan,2,VRM Heatsink Fan Speed,,VRM Heatsink Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,fan,3,Extra Flow Fan Speed,,Extra Flow Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,fan,5,Chipset Fan Speed,,Chipset Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,control,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,control,2,VRM Heatsink Fan Speed,,VRM Heatsink Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,control,3,Extra Flow Fan Speed,,Extra Flow Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,control,5,Chipset Fan Speed,,Chipset Fan,,same
+ROG STRIX Z890-I GAMING WIFI,3503,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+TUF GAMING B860-PLUS WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B860M-PLUS,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B860M-PLUS,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B860M-PLUS,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+TUF GAMING B860M-PLUS,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+TUF GAMING B860M-PLUS,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+TUF GAMING B860M-PLUS,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+TUF GAMING B860M-PLUS,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+TUF GAMING B860M-PLUS,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B860M-PLUS,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B860M-PLUS WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+TUF GAMING Z890-PLUS WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,,T_Sensor Temperature,,,,on the embedded controller
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+TUF GAMING Z890-PRO WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+TX GAMING B860M WIFI,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+TX GAMING B860M WIFI,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+TX GAMING B860M WIFI,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+TX GAMING B860M WIFI,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TX GAMING B860M WIFI,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+TX GAMING B860M WIFI,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+TX GAMING B860M WIFI,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+TX GAMING B860M WIFI,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+TX GAMING B860M WIFI,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TX GAMING B860M WIFI,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+TX GAMING B860M WIFI,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+TX GAMING B860M WIFI,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+TX GAMING B860M WIFI,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+TX GAMING B860M WIFI,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+TX GAMING B860M WIFI,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+TX GAMING B860M WIFI,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+TX GAMING B860M WIFI,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TX GAMING B860M WIFI,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+TX GAMING B860M WIFI,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TX GAMING B860M WIFI,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TX GAMING B860M WIFI,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TX GAMING B860M WIFI,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+TX GAMING B860M WIFI,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TX GAMING B860M WIFI,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+TX GAMING B860M WIFI,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TX GAMING B860M WIFI,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TX GAMING B860M WIFI,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Z890 AYW GAMING WIFI W,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 AYW GAMING WIFI W,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 AYW GAMING WIFI W,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Z890 AYW GAMING WIFI W,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+Z890 AYW GAMING WIFI W,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Z890 AYW GAMING WIFI W,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,voltage,0,VRM Core Input Voltage,1.11,VRM Core Input,1.11,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,voltage,1,5V Voltage,5,+5V,5,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,voltage,2,,,AVSB,2,supply inside the chip
+Z890 MAX GAMING WIFI7,3410,NCT6701D,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,voltage,4,12V Voltage,12,+12V,12,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,voltage,7,,,+3V Standby,2,supply inside the chip
+Z890 MAX GAMING WIFI7,3410,NCT6701D,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z890 MAX GAMING WIFI7,3410,NCT6701D,voltage,10,Memory Controller Voltage,2.22,CPU Memory Controller,2.22,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,21,CPU Temperature,,CPU,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,22,,,CPU,,"not in the BIOS: the same as 21, for older BIOS versions"
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,24,VRM Thermistor Temperature,,VRM,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,26,CPU Package Temperature,,CPU Package,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,,DIMM A1 Temperature,,,,in the DIMM
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,,DIMM A2 Temperature,,,,in the DIMM
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,,DIMM B1 Temperature,,,,in the DIMM
+Z890 MAX GAMING WIFI7,3410,NCT6701D,temperature,,DIMM B2 Temperature,,,,in the DIMM
+Z890 MAX GAMING WIFI7,3410,NCT6701D,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,fan,1,CPU Fan Speed,,CPU Fan,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,fan,5,CPU Optional Fan Speed,,CPU Optional Fan,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,fan,6,AIO Pump Speed,,AIO Pump,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,control,1,CPU Fan Speed,,CPU Fan,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+Z890 MAX GAMING WIFI7,3410,NCT6701D,control,6,AIO Pump Speed,,AIO Pump,,same

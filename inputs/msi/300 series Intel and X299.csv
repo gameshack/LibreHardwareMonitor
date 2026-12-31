@@ -1,0 +1,1858 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,voltage,13,DRAM A,2,DIMM,2,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,temperature,0,CPU,,CPU,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,temperature,2,System,,System,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,fan,2,System 1,,System Fan #1,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,fan,3,System 2,,System Fan #2,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,fan,4,System 3,,System Fan #3,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,fan,5,System 4,,System Fan #4,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,fan,6,System 5,,System Fan #5,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,control,2,System 1,,System Fan #1,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,control,3,System 2,,System Fan #2,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,control,4,System 3,,System Fan #3,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,control,5,System 4,,System Fan #4,,same
+B360 GAMING ARCTIC (MS-7B22),2D1,NCT679x,control,6,System 5,,System Fan #5,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,voltage,13,DRAM A,2,DIMM,2,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,temperature,0,CPU,,CPU,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,temperature,2,System,,System,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,fan,2,System 1,,System Fan #1,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,fan,3,System 2,,System Fan #2,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,fan,4,System 3,,System Fan #3,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,fan,5,System 4,,System Fan #4,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,fan,6,System 5,,System Fan #5,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,control,2,System 1,,System Fan #1,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,control,3,System 2,,System Fan #2,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,control,4,System 3,,System Fan #3,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,control,5,System 4,,System Fan #4,,same
+B360 GAMING PLUS (MS-7B22),2D1,NCT679x,control,6,System 5,,System Fan #5,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B360-A PRO (MS-7B22),2D1,NCT679x,voltage,13,DRAM A,2,DIMM,2,same
+B360-A PRO (MS-7B22),2D1,NCT679x,temperature,0,CPU,,CPU,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,temperature,2,System,,System,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,fan,2,System 1,,System Fan #1,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,fan,3,System 2,,System Fan #2,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,fan,4,System 3,,System Fan #3,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,fan,5,System 4,,System Fan #4,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,fan,6,System 5,,System Fan #5,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,control,2,System 1,,System Fan #1,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,control,3,System 2,,System Fan #2,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,control,4,System 3,,System Fan #3,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,control,5,System 4,,System Fan #4,,same
+B360-A PRO (MS-7B22),2D1,NCT679x,control,6,System 5,,System Fan #5,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,12,PCH,1,PCH,1,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,,CPU I/O,,,,on another chip
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,voltage,,CPU SA,,,,on another chip
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,temperature,0,CPU,,CPU,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,temperature,1,MOS,,VRM MOS,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,temperature,2,System,,System,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,temperature,3,M.2 1,,M.2 #1,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,temperature,4,PCIE 1,,PCIe Slot #1,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,temperature,pch,PCH,,PCH,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,fan,2,System 1,,System Fan #1,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,fan,3,System 4,,System Fan #4,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,fan,4,System 3,,System Fan #3,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,fan,5,System 2,,System Fan #2,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,fan,6,System 5,,System Fan #5,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,control,2,System 1,,System Fan #1,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,control,3,System 4,,System Fan #4,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,control,4,System 3,,System Fan #3,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,control,5,System 2,,System Fan #2,,same
+B360 GAMING PRO CARBON (MS-7B16),2E,NCT679x,control,6,System 5,,System Fan #5,,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,12,PCH,1,PCH,1,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,temperature,0,CPU,,CPU,,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,temperature,2,System,,System,,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,fan,2,System 1,,System Fan #1,,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,fan,3,System 2,,System Fan #2,,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,control,2,System 1,,System Fan #1,,same
+B360M BAZOOKA (MS-7B24),2C,NCT679x,control,3,System 2,,System Fan #2,,same
+B360M FIRE (MS-7B53),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M FIRE (MS-7B53),1C,NCT679x,voltage,1,System/12V,12,+12V,12,same
+B360M FIRE (MS-7B53),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M FIRE (MS-7B53),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M FIRE (MS-7B53),1C,NCT679x,voltage,4,System/5V,5,+5V,5,same
+B360M FIRE (MS-7B53),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M FIRE (MS-7B53),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M FIRE (MS-7B53),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M FIRE (MS-7B53),1C,NCT679x,temperature,0,CPU,,CPU,,same
+B360M FIRE (MS-7B53),1C,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+B360M FIRE (MS-7B53),1C,NCT679x,fan,0,System 1,,System Fan #1,,same
+B360M FIRE (MS-7B53),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M FIRE (MS-7B53),1C,NCT679x,control,0,System 1,,System Fan #1,,same
+B360M FIRE (MS-7B53),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M ICAFE (MS-7B53),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M ICAFE (MS-7B53),1C,NCT679x,voltage,1,System/12V,12,+12V,12,same
+B360M ICAFE (MS-7B53),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M ICAFE (MS-7B53),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M ICAFE (MS-7B53),1C,NCT679x,voltage,4,System/5V,5,+5V,5,same
+B360M ICAFE (MS-7B53),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M ICAFE (MS-7B53),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M ICAFE (MS-7B53),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M ICAFE (MS-7B53),1C,NCT679x,temperature,0,CPU,,CPU,,same
+B360M ICAFE (MS-7B53),1C,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+B360M ICAFE (MS-7B53),1C,NCT679x,fan,0,System 1,,System Fan #1,,same
+B360M ICAFE (MS-7B53),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M ICAFE (MS-7B53),1C,NCT679x,control,0,System 1,,System Fan #1,,same
+B360M ICAFE (MS-7B53),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M PRO-VD (MS-7B53),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M PRO-VD (MS-7B53),1C,NCT679x,voltage,1,System/12V,12,+12V,12,same
+B360M PRO-VD (MS-7B53),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M PRO-VD (MS-7B53),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M PRO-VD (MS-7B53),1C,NCT679x,voltage,4,System/5V,5,+5V,5,same
+B360M PRO-VD (MS-7B53),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M PRO-VD (MS-7B53),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M PRO-VD (MS-7B53),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M PRO-VD (MS-7B53),1C,NCT679x,temperature,0,CPU,,CPU,,same
+B360M PRO-VD (MS-7B53),1C,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+B360M PRO-VD (MS-7B53),1C,NCT679x,fan,0,System 1,,System Fan #1,,same
+B360M PRO-VD (MS-7B53),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M PRO-VD (MS-7B53),1C,NCT679x,control,0,System 1,,System Fan #1,,same
+B360M PRO-VD (MS-7B53),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M PRO-VH (MS-7B53),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M PRO-VH (MS-7B53),1C,NCT679x,voltage,1,System/12V,12,+12V,12,same
+B360M PRO-VH (MS-7B53),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M PRO-VH (MS-7B53),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M PRO-VH (MS-7B53),1C,NCT679x,voltage,4,System/5V,5,+5V,5,same
+B360M PRO-VH (MS-7B53),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M PRO-VH (MS-7B53),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M PRO-VH (MS-7B53),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M PRO-VH (MS-7B53),1C,NCT679x,temperature,0,CPU,,CPU,,same
+B360M PRO-VH (MS-7B53),1C,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+B360M PRO-VH (MS-7B53),1C,NCT679x,fan,0,System 1,,System Fan #1,,same
+B360M PRO-VH (MS-7B53),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M PRO-VH (MS-7B53),1C,NCT679x,control,0,System 1,,System Fan #1,,same
+B360M PRO-VH (MS-7B53),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M WIND (MS-7B53),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M WIND (MS-7B53),1C,NCT679x,voltage,1,System/12V,12,+12V,12,same
+B360M WIND (MS-7B53),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M WIND (MS-7B53),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M WIND (MS-7B53),1C,NCT679x,voltage,4,System/5V,5,+5V,5,same
+B360M WIND (MS-7B53),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M WIND (MS-7B53),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M WIND (MS-7B53),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M WIND (MS-7B53),1C,NCT679x,temperature,0,CPU,,CPU,,same
+B360M WIND (MS-7B53),1C,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+B360M WIND (MS-7B53),1C,NCT679x,fan,0,System 1,,System Fan #1,,same
+B360M WIND (MS-7B53),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M WIND (MS-7B53),1C,NCT679x,control,0,System 1,,System Fan #1,,same
+B360M WIND (MS-7B53),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,voltage,12,PCH,1,PCH,1,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,temperature,0,CPU,,CPU,,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,temperature,2,System,,System,,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,fan,2,System 1,,System Fan #1,,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,fan,3,System 2,,System Fan #2,,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,control,2,System 1,,System Fan #1,,same
+B360M GAMING PLUS (MS-7B19),1B,NCT679x,control,3,System 2,,System Fan #2,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,12,PCH,1,PCH,1,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,temperature,0,CPU,,CPU,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,temperature,2,System,,System,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,fan,2,System 1,,System Fan #1,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,fan,3,System 2,,System Fan #2,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,fan,4,System 3,,System Fan #3,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,control,2,System 1,,System Fan #1,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,control,3,System 2,,System Fan #2,,same
+B360M MORTAR (MS-7B23),1C2,NCT679x,control,4,System 3,,System Fan #3,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,11,Internal GPU,1,CPU Graphics,1,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,12,PCH,1,PCH,1,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,temperature,0,CPU,,CPU,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,temperature,2,System,,System,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,fan,2,System 1,,System Fan #1,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,fan,3,System 2,,System Fan #2,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,fan,4,System 3,,System Fan #3,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,control,2,System 1,,System Fan #1,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,control,3,System 2,,System Fan #2,,same
+B360M MORTAR ILYA MUROMETS (MS-7B23),20,NCT679x,control,4,System 3,,System Fan #3,,same
+B365M FIRE (MS-7C31),15,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B365M FIRE (MS-7C31),15,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B365M FIRE (MS-7C31),15,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B365M FIRE (MS-7C31),15,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B365M FIRE (MS-7C31),15,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B365M FIRE (MS-7C31),15,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M FIRE (MS-7C31),15,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M FIRE (MS-7C31),15,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B365M FIRE (MS-7C31),15,NCT679x,temperature,0,CPU,,CPU,,same
+B365M FIRE (MS-7C31),15,NCT679x,temperature,3,System,,System,,same
+B365M FIRE (MS-7C31),15,NCT679x,fan,0,System 1,,System Fan #1,,same
+B365M FIRE (MS-7C31),15,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B365M FIRE (MS-7C31),15,NCT679x,control,0,System 1,,System Fan #1,,same
+B365M FIRE (MS-7C31),15,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B365M PLUS (MS-7C31),15,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B365M PLUS (MS-7C31),15,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B365M PLUS (MS-7C31),15,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B365M PLUS (MS-7C31),15,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B365M PLUS (MS-7C31),15,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B365M PLUS (MS-7C31),15,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M PLUS (MS-7C31),15,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M PLUS (MS-7C31),15,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B365M PLUS (MS-7C31),15,NCT679x,temperature,0,CPU,,CPU,,same
+B365M PLUS (MS-7C31),15,NCT679x,temperature,3,System,,System,,same
+B365M PLUS (MS-7C31),15,NCT679x,fan,0,System 1,,System Fan #1,,same
+B365M PLUS (MS-7C31),15,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B365M PLUS (MS-7C31),15,NCT679x,control,0,System 1,,System Fan #1,,same
+B365M PLUS (MS-7C31),15,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B365M PRO-VD (MS-7C31),15,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B365M PRO-VD (MS-7C31),15,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B365M PRO-VD (MS-7C31),15,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B365M PRO-VD (MS-7C31),15,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B365M PRO-VD (MS-7C31),15,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B365M PRO-VD (MS-7C31),15,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M PRO-VD (MS-7C31),15,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M PRO-VD (MS-7C31),15,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B365M PRO-VD (MS-7C31),15,NCT679x,temperature,0,CPU,,CPU,,same
+B365M PRO-VD (MS-7C31),15,NCT679x,temperature,3,System,,System,,same
+B365M PRO-VD (MS-7C31),15,NCT679x,fan,0,System 1,,System Fan #1,,same
+B365M PRO-VD (MS-7C31),15,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B365M PRO-VD (MS-7C31),15,NCT679x,control,0,System 1,,System Fan #1,,same
+B365M PRO-VD (MS-7C31),15,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B365M PRO-VH (MS-7C31),15,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B365M PRO-VH (MS-7C31),15,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B365M PRO-VH (MS-7C31),15,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B365M PRO-VH (MS-7C31),15,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B365M PRO-VH (MS-7C31),15,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B365M PRO-VH (MS-7C31),15,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M PRO-VH (MS-7C31),15,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M PRO-VH (MS-7C31),15,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B365M PRO-VH (MS-7C31),15,NCT679x,temperature,0,CPU,,CPU,,same
+B365M PRO-VH (MS-7C31),15,NCT679x,temperature,3,System,,System,,same
+B365M PRO-VH (MS-7C31),15,NCT679x,fan,0,System 1,,System Fan #1,,same
+B365M PRO-VH (MS-7C31),15,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B365M PRO-VH (MS-7C31),15,NCT679x,control,0,System 1,,System Fan #1,,same
+B365M PRO-VH (MS-7C31),15,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B365M WIND (MS-7C31),15,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B365M WIND (MS-7C31),15,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B365M WIND (MS-7C31),15,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B365M WIND (MS-7C31),15,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B365M WIND (MS-7C31),15,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B365M WIND (MS-7C31),15,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M WIND (MS-7C31),15,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M WIND (MS-7C31),15,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B365M WIND (MS-7C31),15,NCT679x,temperature,0,CPU,,CPU,,same
+B365M WIND (MS-7C31),15,NCT679x,temperature,3,System,,System,,same
+B365M WIND (MS-7C31),15,NCT679x,fan,0,System 1,,System Fan #1,,same
+B365M WIND (MS-7C31),15,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B365M WIND (MS-7C31),15,NCT679x,control,0,System 1,,System Fan #1,,same
+B365M WIND (MS-7C31),15,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,temperature,0,CPU,,CPU,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,temperature,1,MOS,,VRM MOS,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,temperature,2,System,,System,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,fan,2,System 1,,System Fan #1,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,fan,3,System 2,,System Fan #2,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,control,2,System 1,,System Fan #1,,same
+B365M PRO-VDH (MS-7C39),142,NCT679x,control,3,System 2,,System Fan #2,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,1,System/5V,5,+5V,5,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,4,System/12V,12,+12V,12,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,temperature,0,CPU,,CPU,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,temperature,1,MOS,,VRM MOS,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,temperature,2,System,,System,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,fan,2,System 1,,System Fan #1,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,fan,3,System 2,,System Fan #2,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,control,1,CPU 1,,CPU Fan,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,control,2,System 1,,System Fan #1,,same
+B365M PRO-VDH(MS-7C39),142,NCT679x,control,3,System 2,,System Fan #2,,same
+Creator X299 (MS-7B96),13,NCT679x,voltage,0,System/3.3V,2,VCCIN,2,two names for one input
+Creator X299 (MS-7B96),13,NCT679x,voltage,0,VCCIN,2,VCCIN,2,same
+Creator X299 (MS-7B96),13,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Creator X299 (MS-7B96),13,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Creator X299 (MS-7B96),13,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Creator X299 (MS-7B96),13,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Creator X299 (MS-7B96),13,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Creator X299 (MS-7B96),13,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Creator X299 (MS-7B96),13,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Creator X299 (MS-7B96),13,NCT679x,voltage,12,DRAM C/D,2,DIMM C/D,2,same
+Creator X299 (MS-7B96),13,NCT679x,voltage,13,UNCORE,1,CPU Uncore,1,same
+Creator X299 (MS-7B96),13,NCT679x,voltage,,RING,,,,on another chip
+Creator X299 (MS-7B96),13,NCT679x,temperature,0,CPU,,CPU,,same
+Creator X299 (MS-7B96),13,NCT679x,temperature,1,MOS,,VRM MOS,,same
+Creator X299 (MS-7B96),13,NCT679x,temperature,2,System,,System,,same
+Creator X299 (MS-7B96),13,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+Creator X299 (MS-7B96),13,NCT679x,temperature,4,PCIE 3,,PCIe Slot #3,,same
+Creator X299 (MS-7B96),13,NCT679x,temperature,5,T_SEN 1,,Thermistor Sensor #1,,same
+Creator X299 (MS-7B96),13,NCT679x,temperature,pch,PCH,,PCH,,same
+Creator X299 (MS-7B96),13,NCT679x,temperature,,M.2 1,,,,on another chip or not linked to an input
+Creator X299 (MS-7B96),13,NCT679x,temperature,,M.2 2,,,,on another chip or not linked to an input
+Creator X299 (MS-7B96),13,NCT679x,temperature,,M.2 3,,,,on another chip or not linked to an input
+Creator X299 (MS-7B96),13,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Creator X299 (MS-7B96),13,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Creator X299 (MS-7B96),13,NCT679x,fan,2,System 1,,System Fan #1,,same
+Creator X299 (MS-7B96),13,NCT679x,fan,3,System 2,,System Fan #2,,same
+Creator X299 (MS-7B96),13,NCT679x,fan,4,System 3,,System Fan #3,,same
+Creator X299 (MS-7B96),13,NCT679x,fan,5,System 4,,System Fan #4,,same
+Creator X299 (MS-7B96),13,NCT679x,fan,,EXS_FAN1,,,,on another chip
+Creator X299 (MS-7B96),13,NCT679x,fan,,EXS_FAN2,,,,on another chip
+Creator X299 (MS-7B96),13,NCT679x,fan,,W Flow 1,,,,on another chip
+Creator X299 (MS-7B96),13,NCT679x,fan,,CPU Core,,,,on another chip
+Creator X299 (MS-7B96),13,NCT679x,fan,,CPU I/O,,,,on another chip
+Creator X299 (MS-7B96),13,NCT679x,fan,,CPU SA,,,,on another chip
+Creator X299 (MS-7B96),13,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Creator X299 (MS-7B96),13,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Creator X299 (MS-7B96),13,NCT679x,control,2,System 1,,System Fan #1,,same
+Creator X299 (MS-7B96),13,NCT679x,control,3,System 2,,System Fan #2,,same
+Creator X299 (MS-7B96),13,NCT679x,control,4,System 3,,System Fan #3,,same
+Creator X299 (MS-7B96),13,NCT679x,control,5,System 4,,System Fan #4,,same
+H310-F PRO (MS-7B25),2C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310-F PRO (MS-7B25),2C,NCT679x,voltage,1,System/12V,12,+12V,12,same
+H310-F PRO (MS-7B25),2C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310-F PRO (MS-7B25),2C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310-F PRO (MS-7B25),2C,NCT679x,voltage,4,System/5V,5,+5V,5,same
+H310-F PRO (MS-7B25),2C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310-F PRO (MS-7B25),2C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310-F PRO (MS-7B25),2C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310-F PRO (MS-7B25),2C,NCT679x,temperature,0,CPU,,CPU,,same
+H310-F PRO (MS-7B25),2C,NCT679x,temperature,3,System,,System,,same
+H310-F PRO (MS-7B25),2C,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310-F PRO (MS-7B25),2C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310-F PRO (MS-7B25),2C,NCT679x,control,0,System 1,,System Fan #1,,same
+H310-F PRO (MS-7B25),2C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M FIRE PLUS (MS-7C13),181,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M FIRE PLUS (MS-7C13),181,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M FIRE PLUS (MS-7C13),181,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M FIRE PLUS (MS-7C13),181,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M FIRE PLUS (MS-7C13),181,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M FIRE PLUS (MS-7C13),181,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M FIRE PLUS (MS-7C13),181,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M FIRE PLUS (MS-7C13),181,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M FIRE PLUS (MS-7C13),181,NCT679x,temperature,0,CPU,,CPU,,same
+H310M FIRE PLUS (MS-7C13),181,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M FIRE PLUS (MS-7C13),181,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M FIRE PLUS (MS-7C13),181,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M FIRE PLUS (MS-7C13),181,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M FIRE PLUS (MS-7C13),181,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-VD PLUS (MS-7C13),181,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-VH PLUS (MS-7C13),181,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-VH V2 (MS-7C13),181,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M WATER PLUS (MS-7C13),181,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M WATER PLUS (MS-7C13),181,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M WATER PLUS (MS-7C13),181,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M WATER PLUS (MS-7C13),181,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M WATER PLUS (MS-7C13),181,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M WATER PLUS (MS-7C13),181,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M WATER PLUS (MS-7C13),181,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M WATER PLUS (MS-7C13),181,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M WATER PLUS (MS-7C13),181,NCT679x,temperature,0,CPU,,CPU,,same
+H310M WATER PLUS (MS-7C13),181,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M WATER PLUS (MS-7C13),181,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M WATER PLUS (MS-7C13),181,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M WATER PLUS (MS-7C13),181,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M WATER PLUS (MS-7C13),181,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-D (MS-7B33),1D1,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-D (MS-7B33),1D1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-D (MS-7B33),1D1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-D (MS-7B33),1D1,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-D (MS-7B33),1D1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-D (MS-7B33),1D1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-D (MS-7B33),1D1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-D (MS-7B33),1D1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-D (MS-7B33),1D1,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-D (MS-7B33),1D1,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-D (MS-7B33),1D1,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-D (MS-7B33),1D1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-D (MS-7B33),1D1,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-D (MS-7B33),1D1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-VD (MS-7B33),1D1,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-VD (MS-7B33),1D1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-VD (MS-7B33),1D1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-VD (MS-7B33),1D1,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-VD (MS-7B33),1D1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-VD (MS-7B33),1D1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-VD (MS-7B33),1D1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-VD (MS-7B33),1D1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-VD (MS-7B33),1D1,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-VD (MS-7B33),1D1,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-VD (MS-7B33),1D1,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-VD (MS-7B33),1D1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-VD (MS-7B33),1D1,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-VD (MS-7B33),1D1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-VH (MS-7B33),1D1,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-VH (MS-7B33),1D1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-VH (MS-7B33),1D1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-VH (MS-7B33),1D1,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-VH (MS-7B33),1D1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-VH (MS-7B33),1D1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-VH (MS-7B33),1D1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-VH (MS-7B33),1D1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-VH (MS-7B33),1D1,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-VH (MS-7B33),1D1,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-VH (MS-7B33),1D1,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-VH (MS-7B33),1D1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-VH (MS-7B33),1D1,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-VH (MS-7B33),1D1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-M2 (MS-7B28),A8,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-M2 (MS-7B28),A8,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-M2 (MS-7B28),A8,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-M2 (MS-7B28),A8,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-M2 (MS-7B28),A8,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,temperature,3,System,,System,,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-M2 (MS-7B28),A8,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-M2 PLUS (MS-7C08),16,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-VDH (MS-7B29),1D,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-VDH (MS-7B29),1D,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-VDH (MS-7B29),1D,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-VDH (MS-7B29),1D,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-VDH (MS-7B29),1D,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-VDH (MS-7B29),1D,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-VDH (MS-7B29),1D,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-VDH (MS-7B29),1D,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-VDH (MS-7B29),1D,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-VDH (MS-7B29),1D,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-VDH (MS-7B29),1D,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-VDH (MS-7B29),1D,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-VDH (MS-7B29),1D,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-VDH (MS-7B29),1D,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,temperature,0,CPU,,CPU,,same
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,temperature,,System,,,,on another chip or not linked to an input
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,fan,0,System 1,,System Fan #1,,same
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,control,0,System 1,,System Fan #1,,same
+H310M PRO-VDH PLUS (MS-7C09),18,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,voltage,13,DRAM A,2,DIMM,2,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,temperature,0,CPU,,CPU,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,temperature,2,System,,System,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,fan,2,System 1,,System Fan #1,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,fan,3,System 2,,System Fan #2,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,fan,4,System 3,,System Fan #3,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,fan,5,System 4,,System Fan #4,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,fan,6,System 5,,System Fan #5,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,control,2,System 1,,System Fan #1,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,control,3,System 2,,System Fan #2,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,control,4,System 3,,System Fan #3,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,control,5,System 4,,System Fan #4,,same
+H370 GAMING ARCTIC (MS-7B22),1C,NCT679x,control,6,System 5,,System Fan #5,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,voltage,13,DRAM A,2,DIMM,2,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,temperature,0,CPU,,CPU,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,temperature,2,System,,System,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,fan,2,System 1,,System Fan #1,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,fan,3,System 2,,System Fan #2,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,fan,4,System 3,,System Fan #3,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,fan,5,System 4,,System Fan #4,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,fan,6,System 5,,System Fan #5,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,control,2,System 1,,System Fan #1,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,control,3,System 2,,System Fan #2,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,control,4,System 3,,System Fan #3,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,control,5,System 4,,System Fan #4,,same
+H370 GAMING PLUS (MS-7B22),1C,NCT679x,control,6,System 5,,System Fan #5,,same
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,1,System/5V,5,+5V,5,same
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+H370-A PRO (MS-7B22),1C,NCT679x,voltage,13,DRAM A,2,DIMM,2,same
+H370-A PRO (MS-7B22),1C,NCT679x,temperature,0,CPU,,CPU,,same
+H370-A PRO (MS-7B22),1C,NCT679x,temperature,2,System,,System,,same
+H370-A PRO (MS-7B22),1C,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+H370-A PRO (MS-7B22),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H370-A PRO (MS-7B22),1C,NCT679x,fan,2,System 1,,System Fan #1,,same
+H370-A PRO (MS-7B22),1C,NCT679x,fan,3,System 2,,System Fan #2,,same
+H370-A PRO (MS-7B22),1C,NCT679x,fan,4,System 3,,System Fan #3,,same
+H370-A PRO (MS-7B22),1C,NCT679x,fan,5,System 4,,System Fan #4,,same
+H370-A PRO (MS-7B22),1C,NCT679x,fan,6,System 5,,System Fan #5,,same
+H370-A PRO (MS-7B22),1C,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+H370-A PRO (MS-7B22),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H370-A PRO (MS-7B22),1C,NCT679x,control,2,System 1,,System Fan #1,,same
+H370-A PRO (MS-7B22),1C,NCT679x,control,3,System 2,,System Fan #2,,same
+H370-A PRO (MS-7B22),1C,NCT679x,control,4,System 3,,System Fan #3,,same
+H370-A PRO (MS-7B22),1C,NCT679x,control,5,System 4,,System Fan #4,,same
+H370-A PRO (MS-7B22),1C,NCT679x,control,6,System 5,,System Fan #5,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,12,PCH,1,PCH,1,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,,CPU I/O,,,,on another chip
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,voltage,,CPU SA,,,,on another chip
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,temperature,0,CPU,,CPU,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,temperature,1,MOS,,VRM MOS,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,temperature,2,System,,System,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,temperature,3,M.2 1,,M.2 #1,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,temperature,4,PCIE 1,,PCIe Slot #1,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,temperature,pch,PCH,,PCH,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,fan,2,System 1,,System Fan #1,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,fan,3,System 4,,System Fan #4,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,fan,4,System 3,,System Fan #3,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,fan,5,System 2,,System Fan #2,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,fan,6,System 5,,System Fan #5,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,control,2,System 1,,System Fan #1,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,control,3,System 4,,System Fan #4,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,control,4,System 3,,System Fan #3,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,control,5,System 2,,System Fan #2,,same
+H370 GAMING PRO CARBON (MS-7B16),1D1,NCT679x,control,6,System 5,,System Fan #5,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,1,System 5V,5,+5V,5,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,3,System 3.3V,2,+3.3V,2,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,4,System 12V,12,+12V,12,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,temperature,0,CPU Core,,CPU Core,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,temperature,1,MOS,,VRM MOS,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,temperature,2,System,,System,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,temperature,5,CPU Socket,,CPU Socket,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,temperature,pch,PCH,,PCH,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,fan,2,System 1,,System Fan #1,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,fan,3,System 2,,System Fan #2,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,control,1,CPU 1,,CPU Fan,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,control,2,System 1,,System Fan #1,,same
+H510M PLUS V3 (MS-7E05),A2,NCT679x,control,3,System 2,,System Fan #2,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,1,System 5V,5,+5V,5,same
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,3,System 3.3V,2,+3.3V,2,same
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,4,System 12V,12,+12V,12,same
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+PRO H510M-B (MS-7E05),A2,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+PRO H510M-B (MS-7E05),A2,NCT679x,temperature,0,CPU Core,,CPU Core,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,temperature,1,MOS,,VRM MOS,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,temperature,2,System,,System,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,temperature,5,CPU Socket,,CPU Socket,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,temperature,pch,PCH,,PCH,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,fan,2,System 1,,System Fan #1,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,fan,3,System 2,,System Fan #2,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,control,1,CPU 1,,CPU Fan,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,control,2,System 1,,System Fan #1,,same
+PRO H510M-B (MS-7E05),A2,NCT679x,control,3,System 2,,System Fan #2,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,temperature,0,CPU,,CPU,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,temperature,1,MOS,,VRM MOS,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,temperature,2,System,,System,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,fan,2,System 1,,System Fan #1,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,fan,3,System 2,,System Fan #2,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,control,2,System 1,,System Fan #1,,same
+MAG B365M MORTAR (MS-7C67),12,NCT679x,control,3,System 2,,System Fan #2,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,temperature,0,CPU,,CPU,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,temperature,1,MOS,,VRM MOS,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,temperature,2,System,,System,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,fan,2,System 1,,System Fan #1,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,fan,3,System 2,,System Fan #2,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,control,2,System 1,,System Fan #1,,same
+MAG B365M MORTAR(MS-7C67),12,NCT679x,control,3,System 2,,System Fan #2,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,12,PCH,1,PCH,1,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,temperature,0,CPU,,CPU,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,temperature,1,MOS,,VRM MOS,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,temperature,2,System,,System,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,temperature,pch,PCH,,PCH,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,fan,2,System 2,,System Fan #2,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,fan,3,System 4,,System Fan #4,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,fan,4,System 3,,System Fan #3,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,fan,5,System 1,,System Fan #1,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,fan,6,System 5,,System Fan #5,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,control,2,System 2,,System Fan #2,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,control,3,System 4,,System Fan #4,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,control,4,System 3,,System Fan #3,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,control,5,System 1,,System Fan #1,,same
+MAG Z390 TOMAHAWK (MS-7B18),1D,NCT679x,control,6,System 5,,System Fan #5,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,12,PCH,1,PCH,1,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,temperature,0,CPU,,CPU,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,temperature,2,System,,System,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,fan,2,System 1,,System Fan #1,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,fan,3,PUMP 1,,Pump Fan,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,fan,4,System 2,,System Fan #2,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,control,2,System 1,,System Fan #1,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,control,3,PUMP 1,,Pump Fan,,same
+MAG Z390M MORTAR (MS-7C00),1A,NCT679x,control,4,System 2,,System Fan #2,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,12,DRAM,2,DIMM,2,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,13,UNCORE,1,CPU Uncore,1,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,,CPU I/O,,,,on another chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,,CPU SA,,,,on another chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,voltage,,RING,,,,on another chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,0,CPU,,CPU,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,1,MOS,,VRM MOS,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,2,System,,System,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,4,PCIE 3,,PCIe Slot #3,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,5,T_SEN 1,,Thermistor Sensor #1,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,pch,PCH,,PCH,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,,M.2 1,,,,on another chip or not linked to an input
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,,M.2 2,,,,on another chip or not linked to an input
+MEG X299 CREATION (MS-7C06),17,NCT679x,temperature,,M.2 3,,,,on another chip or not linked to an input
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,2,System 1,,System Fan #1,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,3,System 2,,System Fan #2,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,4,System 3,,System Fan #3,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,5,System 4,,System Fan #4,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,,EXS_FAN1,,,,on another chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,,EXS_FAN2,,,,on another chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,fan,,W Flow 1,,,,on another chip
+MEG X299 CREATION (MS-7C06),17,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,control,2,System 1,,System Fan #1,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,control,3,System 2,,System Fan #2,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,control,4,System 3,,System Fan #3,,same
+MEG X299 CREATION (MS-7C06),17,NCT679x,control,5,System 4,,System Fan #4,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,0,CPU Core,12,Vcore,1,"on purpose: the BIOS multiplies the Vcore by 12, which can't be right for a voltage of about 1 V"
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,12,PCH,1,PCH,1,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,,CPU I/O,,,,on another chip
+MEG Z390 ACE (MS-7B12),1C,NCT679x,voltage,,CPU SA,,,,on another chip
+MEG Z390 ACE (MS-7B12),1C,NCT679x,temperature,0,CPU,,CPU,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,temperature,2,System,,System,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,fan,2,System 1,,System Fan #1,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,fan,3,System 2,,System Fan #2,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,fan,4,System 3,,System Fan #3,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,fan,5,System 4,,System Fan #4,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,fan,6,System 5,,System Fan #5,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,control,2,System 1,,System Fan #1,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,control,3,System 2,,System Fan #2,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,control,4,System 3,,System Fan #3,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,control,5,System 4,,System Fan #4,,same
+MEG Z390 ACE (MS-7B12),1C,NCT679x,control,6,System 5,,System Fan #5,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,0,CPU Core,1.125,Vcore,1.125,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,12,PCH,1,PCH,1,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,,CPU I/O,,,,on another chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,voltage,,CPU SA,,,,on another chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,0,CPU,,CPU,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,1,MOS,,VRM MOS,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,2,System,,System,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,3,T_SEN 1,,Thermistor Sensor #1,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,4,T_SEN 2,,Thermistor Sensor #2,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,pch,PCH,,PCH,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,,PCIE 1,,,,on another chip or not linked to an input
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,,PCIE 4,,,,on another chip or not linked to an input
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,temperature,,M.2 1,,,,on another chip or not linked to an input
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,2,System 1,,System Fan #1,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,3,System 2,,System Fan #2,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,4,System 3,,System Fan #3,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,5,System 4,,System Fan #4,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,6,System 5,,System Fan #5,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,,System 6,,,,on another chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,,System 7,,,,on another chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,,System 8,,,,on another chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,fan,,W Flow 1,,,,on another chip
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,control,2,System 1,,System Fan #1,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,control,3,System 2,,System Fan #2,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,control,4,System 3,,System Fan #3,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,control,5,System 4,,System Fan #4,,same
+MEG Z390 GODLIKE (MS-7B10),1D2,NCT679x,control,6,System 5,,System Fan #5,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,12,PCH,1,PCH,1,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,temperature,0,CPU,,CPU,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,temperature,2,System,,System,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,fan,2,System 1,,System Fan #1,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,fan,3,System 2,,System Fan #2,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,fan,4,System 3,,System Fan #3,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,fan,5,System 4,,System Fan #4,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,fan,6,System 5,,System Fan #5,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,control,2,System 1,,System Fan #1,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,control,3,System 2,,System Fan #2,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,control,4,System 3,,System Fan #3,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,control,5,System 4,,System Fan #4,,same
+MPG Z390 GAMING PLUS (MS-7B51),1E,NCT679x,control,6,System 5,,System Fan #5,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,12,PCH,1,PCH,1,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,,CPU I/O,,,,on another chip
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,voltage,,CPU SA,,,,on another chip
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,temperature,0,CPU,,CPU,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,temperature,2,System,,System,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,fan,2,System 2,,System Fan #2,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,fan,3,System 4,,System Fan #4,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,fan,4,System 3,,System Fan #3,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,fan,5,System 1,,System Fan #1,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,fan,6,System 5,,System Fan #5,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,control,2,System 2,,System Fan #2,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,control,3,System 4,,System Fan #4,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,control,4,System 3,,System Fan #3,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,control,5,System 1,,System Fan #1,,same
+MPG Z390 GAMING PRO CARBON (MS-7B17),1C,NCT679x,control,6,System 5,,System Fan #5,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,12,PCH,1,PCH,1,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,,CPU I/O,,,,on another chip
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,voltage,,CPU SA,,,,on another chip
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,temperature,0,CPU,,CPU,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,temperature,2,System,,System,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,fan,2,System 2,,System Fan #2,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,fan,3,System 4,,System Fan #4,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,fan,4,System 3,,System Fan #3,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,fan,5,System 1,,System Fan #1,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,fan,6,System 5,,System Fan #5,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,control,2,System 2,,System Fan #2,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,control,3,System 4,,System Fan #4,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,control,4,System 3,,System Fan #3,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,control,5,System 1,,System Fan #1,,same
+MPG Z390 GAMING PRO CARBON AC (MS-7B17),1C,NCT679x,control,6,System 5,,System Fan #5,,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,12,PCH,1,PCH,1,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,temperature,0,CPU,,CPU,,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,temperature,2,System,,System,,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,fan,2,System 1,,System Fan #1,,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MPG Z390I GAMING EDGE AC (MS-7C04),1B1,NCT679x,control,2,System 1,,System Fan #1,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,1,System/5V,5,+5V,5,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,4,System/12V,12,+12V,12,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,12,PCH,1,PCH,1,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,temperature,0,CPU,,CPU,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,temperature,2,System,,System,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,fan,2,System 1,,System Fan #1,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,fan,3,System 2,,System Fan #2,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,fan,4,System 3,,System Fan #3,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,control,1,CPU 1,,CPU Fan,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,control,2,System 1,,System Fan #1,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,control,3,System 2,,System Fan #2,,same
+MPG Z390M GAMING EDGE AC (MS-7B50),1B,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,voltage,,RING,,,,on another chip
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,temperature,0,CPU,,CPU,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,temperature,2,System,,System,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 GAMING M7 ACK (MS-7A90),1E,NCT679x,control,5,System 4,,System Fan #4,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,voltage,,RING,,,,on another chip
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,temperature,0,CPU,,CPU,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,temperature,2,System,,System,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,temperature,3,M.2 2,,M.2 #2,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,temperature,5,PCIE 1,,PCIe Slot #1,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 GAMING PRO CARBON (MS-7A95),1H1,NCT679x,control,5,System 4,,System Fan #4,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,voltage,,RING,,,,on another chip
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,temperature,0,CPU,,CPU,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,temperature,2,System,,System,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,temperature,3,M.2 2,,M.2 #2,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,temperature,5,PCIE 1,,PCIe Slot #1,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 GAMING PRO CARBON AC (MS-7A95),1H1,NCT679x,control,5,System 4,,System Fan #4,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,0,VCCIN,2,Vcore,2,two names for one input
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,12,DRAM,2,DIMM,2,same
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,13,UNCORE,1,CPU Uncore,1,same
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 PRO 10G (MS-7B94),13,NCT679x,voltage,,RING,,,,on another chip
+X299 PRO 10G (MS-7B94),13,NCT679x,temperature,0,CPU,,CPU,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,temperature,2,System,,System,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 PRO 10G (MS-7B94),13,NCT679x,control,5,System 4,,System Fan #4,,same
+X299 PRO (MS-7B94),13,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 PRO (MS-7B94),13,NCT679x,voltage,0,VCCIN,2,Vcore,2,two names for one input
+X299 PRO (MS-7B94),13,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 PRO (MS-7B94),13,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 PRO (MS-7B94),13,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 PRO (MS-7B94),13,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 PRO (MS-7B94),13,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 PRO (MS-7B94),13,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 PRO (MS-7B94),13,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 PRO (MS-7B94),13,NCT679x,voltage,12,DRAM,2,DIMM,2,same
+X299 PRO (MS-7B94),13,NCT679x,voltage,13,UNCORE,1,CPU Uncore,1,same
+X299 PRO (MS-7B94),13,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 PRO (MS-7B94),13,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 PRO (MS-7B94),13,NCT679x,voltage,,RING,,,,on another chip
+X299 PRO (MS-7B94),13,NCT679x,temperature,0,CPU,,CPU,,same
+X299 PRO (MS-7B94),13,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 PRO (MS-7B94),13,NCT679x,temperature,2,System,,System,,same
+X299 PRO (MS-7B94),13,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299 PRO (MS-7B94),13,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 PRO (MS-7B94),13,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299 PRO (MS-7B94),13,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 PRO (MS-7B94),13,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 PRO (MS-7B94),13,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 PRO (MS-7B94),13,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 PRO (MS-7B94),13,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 PRO (MS-7B94),13,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 PRO (MS-7B94),13,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 PRO (MS-7B94),13,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 PRO (MS-7B94),13,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 PRO (MS-7B94),13,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 PRO (MS-7B94),13,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 PRO (MS-7B94),13,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 PRO (MS-7B94),13,NCT679x,control,5,System 4,,System Fan #4,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 RAIDER (MS-7A94),1A,NCT679x,voltage,,RING,,,,on another chip
+X299 RAIDER (MS-7A94),1A,NCT679x,temperature,0,CPU,,CPU,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,temperature,2,System,,System,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 RAIDER (MS-7A94),1A,NCT679x,control,5,System 4,,System Fan #4,,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299-S01 (MS-7A94),1A,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299-S01 (MS-7A94),1A,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299-S01 (MS-7A94),1A,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299-S01 (MS-7A94),1A,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299-S01 (MS-7A94),1A,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299-S01 (MS-7A94),1A,NCT679x,voltage,,CPU SA,,,,on another chip
+X299-S01 (MS-7A94),1A,NCT679x,voltage,,RING,,,,on another chip
+X299-S01 (MS-7A94),1A,NCT679x,temperature,0,CPU,,CPU,,same
+X299-S01 (MS-7A94),1A,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299-S01 (MS-7A94),1A,NCT679x,temperature,2,System,,System,,same
+X299-S01 (MS-7A94),1A,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299-S01 (MS-7A94),1A,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299-S01 (MS-7A94),1A,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299-S01 (MS-7A94),1A,NCT679x,temperature,pch,PCH,,PCH,,same
+X299-S01 (MS-7A94),1A,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299-S01 (MS-7A94),1A,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299-S01 (MS-7A94),1A,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299-S01 (MS-7A94),1A,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299-S01 (MS-7A94),1A,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299-S01 (MS-7A94),1A,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299-S01 (MS-7A94),1A,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299-S01 (MS-7A94),1A,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299-S01 (MS-7A94),1A,NCT679x,control,2,System 1,,System Fan #1,,same
+X299-S01 (MS-7A94),1A,NCT679x,control,3,System 2,,System Fan #2,,same
+X299-S01 (MS-7A94),1A,NCT679x,control,4,System 3,,System Fan #3,,same
+X299-S01 (MS-7A94),1A,NCT679x,control,5,System 4,,System Fan #4,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 SLI PLUS (MS-7A93),1I,NCT679x,voltage,,RING,,,,on another chip
+X299 SLI PLUS (MS-7A93),1I,NCT679x,temperature,0,CPU,,CPU,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,temperature,2,System,,System,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,fan,3,System 4,,System Fan #4,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,fan,5,System 2,,System Fan #2,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,control,3,System 4,,System Fan #4,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 SLI PLUS (MS-7A93),1I,NCT679x,control,5,System 2,,System Fan #2,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,voltage,,RING,,,,on another chip
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,temperature,0,CPU,,CPU,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,temperature,2,System,,System,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 TOMAHAWK (MS-7B05),1G,NCT679x,control,5,System 4,,System Fan #4,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,voltage,,RING,,,,on another chip
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,temperature,0,CPU,,CPU,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,temperature,2,System,,System,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 TOMAHAWK AC (MS-7B05),1G,NCT679x,control,5,System 4,,System Fan #4,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,12,DRAM C,2,DIMM C/D,2,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,12,DRAM D,2,DIMM C/D,2,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,13,DRAM A,2,DIMM A/B,2,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,13,DRAM B,2,DIMM A/B,2,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,,CPU SA,,,,on another chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,voltage,,RING,,,,on another chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,0,CPU,,CPU,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,2,System,,System,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,4,PCIE 3,,PCIe Slot #3,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,5,T_SEN 1,,Thermistor Sensor #1,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,pch,PCH,,PCH,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,,M.2 1,,,,on another chip or not linked to an input
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,,M.2 2,,,,on another chip or not linked to an input
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,temperature,,M.2 3,,,,on another chip or not linked to an input
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,5,System 4,,System Fan #4,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,,EXS 1,,,,on another chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,,EXS 2,,,,on another chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,,EXS 3,,,,on another chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,fan,,EXS 4,,,,on another chip
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,control,2,System 1,,System Fan #1,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,control,3,System 2,,System Fan #2,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,control,4,System 3,,System Fan #3,,same
+X299 XPOWER GAMING AC (MS-7A91),1F,NCT679x,control,5,System 4,,System Fan #4,,same
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,0,CPU Core,2,Vcore,2,same
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,1,System/5V,5,+5V,5,same
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,4,System/12V,12,+12V,12,same
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,12,DRAM A,2,DIMM,2,same
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,12,DRAM B,2,DIMM,2,same
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,,CPU I/O,,,,on another chip
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,,CPU SA,,,,on another chip
+X299M-A PRO (MS-7B40),10,NCT679x,voltage,,RING,,,,on another chip
+X299M-A PRO (MS-7B40),10,NCT679x,temperature,0,CPU,,CPU,,same
+X299M-A PRO (MS-7B40),10,NCT679x,temperature,1,MOS,,VRM MOS,,same
+X299M-A PRO (MS-7B40),10,NCT679x,temperature,2,System,,System,,same
+X299M-A PRO (MS-7B40),10,NCT679x,temperature,3,PCIE 1,,PCIe Slot #1,,same
+X299M-A PRO (MS-7B40),10,NCT679x,temperature,4,M.2 1,,M.2 #1,,same
+X299M-A PRO (MS-7B40),10,NCT679x,temperature,5,M.2 2,,M.2 #2,,same
+X299M-A PRO (MS-7B40),10,NCT679x,temperature,pch,PCH,,PCH,,same
+X299M-A PRO (MS-7B40),10,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+X299M-A PRO (MS-7B40),10,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+X299M-A PRO (MS-7B40),10,NCT679x,fan,2,System 1,,System Fan #1,,same
+X299M-A PRO (MS-7B40),10,NCT679x,fan,3,System 2,,System Fan #2,,same
+X299M-A PRO (MS-7B40),10,NCT679x,fan,4,System 3,,System Fan #3,,same
+X299M-A PRO (MS-7B40),10,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+X299M-A PRO (MS-7B40),10,NCT679x,control,1,CPU 1,,CPU Fan,,same
+X299M-A PRO (MS-7B40),10,NCT679x,control,2,System 1,,System Fan #1,,same
+X299M-A PRO (MS-7B40),10,NCT679x,control,3,System 2,,System Fan #2,,same
+X299M-A PRO (MS-7B40),10,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,9,CPU VTT,1,CPU Termination,1,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,voltage,13,DRAM A,2,DIMM,2,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,temperature,1,MOS,,VRM MOS,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,temperature,2,System,,System,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 GAMING M5 (MS-7B58),1B4,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,temperature,2,System,,System,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 GAMING PLUS (MS-7B61),1B2,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,11,Internal GPU,1,CPU Graphics,1,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,12,PCH,1,PCH,1,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,temperature,2,System,,System,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 GAMING PRO CARBON (MS-7B45),AC2,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,11,Internal GPU,1,CPU Graphics,1,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,12,PCH,1,PCH,1,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,temperature,2,System,,System,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 GAMING PRO CARBON AC (MS-7B45),AC2,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,11,Internal GPU,1,CPU Graphics,1,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,temperature,2,System,,System,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 KRAIT GAMING (MS-7B46),1C3,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,11,Internal GPU,1,CPU Graphics,1,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,temperature,2,System,,System,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 OC GAMING (MS-7B73),1B2,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,11,Internal GPU,1,CPU Graphics,1,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,13,DRAM A,2,DIMM,2,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,voltage,13,DRAM B,2,DIMM,2,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,temperature,1,MOS,,VRM MOS,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,temperature,2,System,,System,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,fan,2,System 3,,System Fan #3,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,fan,4,System 4,,System Fan #4,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,fan,5,System 1,,System Fan #1,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,control,2,System 3,,System Fan #3,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,control,4,System 4,,System Fan #4,,same
+Z370 PC PRO (MS-7B49),1B3,NCT679x,control,5,System 1,,System Fan #1,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,11,Internal GPU,1,CPU Graphics,1,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,temperature,2,System,,System,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 SLI PLUS (MS-7B46),AA,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,9,CPU VTT,1,CPU Termination,1,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,temperature,0,CPU,,CPU,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,temperature,1,MOS,,VRM MOS,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,temperature,2,System,,System,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370 TOMAHAWK (MS-7B47),1A,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,11,Internal GPU,1,CPU Graphics,1,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,temperature,0,CPU,,CPU,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,temperature,2,System,,System,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370-A PRO (MS-7B48),2D3,NCT679x,control,5,System 4,,System Fan #4,,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,voltage,12,DRAM,2,DIMM,2,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,temperature,0,CPU,,CPU,,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,temperature,3,System,,System,,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,fan,0,System 1,,System Fan #1,,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,control,0,System 1,,System Fan #1,,same
+Z370I GAMING PRO CARBON AC (MS-7B43),19,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,temperature,0,CPU,,CPU,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,temperature,1,MOS,,VRM MOS,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,temperature,2,System,,System,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,control,2,System 1,,System Fan #1,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370M GAMING PRO AC (MS-7B44),15,NCT679x,control,4,System 3,,System Fan #3,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,3,3VCC,2,+3.3V,2,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,9,CPU VTT,1,CPU Termination,1,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,11,CPU GT Voltage,1,CPU Graphics,1,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,12,PCH Voltage,1,PCH,1,same
+Z370M MORTAR (MS-7B54),19,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z370M MORTAR (MS-7B54),19,NCT679x,temperature,0,CPU,,CPU,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,temperature,2,System,,System,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,fan,2,PUMP 1,,Pump Fan,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,fan,4,System 1,,System Fan #1,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,control,2,PUMP 1,,Pump Fan,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,control,3,System 2,,System Fan #2,,same
+Z370M MORTAR (MS-7B54),19,NCT679x,control,4,System 1,,System Fan #1,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,0,CPU Core,1,Vcore,1,same
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,1,System/5V,5,+5V,5,same
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,2,,,AVCC,2,supply inside the chip
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,4,System/12V,12,+12V,12,same
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,6,CPU I/O,1,CPU I/O,1,same
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,9,,,CPU Termination,1,supply inside the chip
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,10,CPU SA,1,CPU System Agent,1,same
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,12,PCH,1,PCH,1,same
+Z390-A PRO (MS-7B98),1F,NCT679x,voltage,13,DRAM,2,DIMM,2,same
+Z390-A PRO (MS-7B98),1F,NCT679x,temperature,0,CPU,,CPU,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,temperature,1,MOS,,VRM MOS,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,temperature,2,System,,System,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,fan,0,PUMP 1,,Pump Fan,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,fan,1,CPU 1,,CPU Fan,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,fan,2,System 1,,System Fan #1,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,fan,3,System 2,,System Fan #2,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,fan,4,System 3,,System Fan #3,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,fan,5,System 4,,System Fan #4,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,fan,6,System 5,,System Fan #5,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,control,0,PUMP 1,,Pump Fan,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,control,1,CPU 1,,CPU Fan,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,control,2,System 1,,System Fan #1,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,control,3,System 2,,System Fan #2,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,control,4,System 3,,System Fan #3,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,control,5,System 4,,System Fan #4,,same
+Z390-A PRO (MS-7B98),1F,NCT679x,control,6,System 5,,System Fan #5,,same

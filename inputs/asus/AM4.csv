@@ -1,0 +1,1497 @@
+Board,BIOS,Chip,Kind,Input,Name in the BIOS,Factor,Name in LHM,Factor in LHM,Result
+A320M-C,1001,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+A320M-C,1001,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+A320M-C,1001,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+A320M-C,1001,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+A320M-C,1001,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+A320M-C,1001,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+A320M-C,1001,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+A320M-C,1001,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+A320M-C,1001,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+A320M-C,1001,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+A320M-C,1001,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+B350M-DRAGON,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+B350M-DRAGON,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+B350M-DRAGON,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+B350M-DRAGON,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+B350M-DRAGON,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+B350M-DRAGON,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+B350M-DRAGON,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+B350M-DRAGON,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+B350M-DRAGON,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+B350M-DRAGON,6232,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+B450M-DRAGON,4655,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+B450M-DRAGON,4655,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+B450M-DRAGON,4655,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+B450M-DRAGON,4655,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+B450M-DRAGON,4655,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+B450M-DRAGON,4655,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+B450M-DRAGON,4655,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+B450M-DRAGON,4655,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+B450M-DRAGON,4655,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+B450M-DRAGON,4655,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+CSM PRO-A3,6241,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+CSM PRO-A3,6241,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+CSM PRO-A3,6241,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+CSM PRO-A3,6241,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+CSM PRO-A3,6241,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+CSM PRO-A3,6241,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+CSM PRO-A3,6241,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+CSM PRO-A3,6241,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+CSM PRO-A3,6241,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+CSM PRO-A3,6241,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+CSM PRO-A3,6241,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+EX-A320M-GAMING,6265,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+EX-A320M-GAMING,6265,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+EX-A320M-GAMING,6265,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+EX-A320M-GAMING,6265,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+EX-A320M-GAMING,6265,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+EX-A320M-GAMING,6265,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+EX-A320M-GAMING,6265,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+EX-A320M-GAMING,6265,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+EX-A320M-GAMING,6265,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+EX-A320M-GAMING,6265,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+EX-A320M-GAMING,6265,IT8665E,fan,2,AIO PUMP Speed,,AIO Pump,,same
+PRIME A320I-K,6265,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME A320I-K,6265,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME A320I-K,6265,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME A320I-K,6265,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A320I-K,6265,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A320I-K,6265,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME A320I-K,6265,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME A320I-K,6265,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME A320I-K,6265,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME A320I-K,6265,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME A320I-K,6265,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME A320I-K,6265,IT8665E,fan,3,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME A320M-A,6265,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME A320M-A,6265,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME A320M-A,6265,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME A320M-A,6265,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A320M-A,6265,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A320M-A,6265,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME A320M-A,6265,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME A320M-A,6265,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME A320M-A,6265,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME A320M-A,6265,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A320M-C R2.0,6254,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME A320M-C R2.0,6254,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME A320M-C R2.0,6254,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME A320M-C R2.0,6254,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A320M-C R2.0,6254,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A320M-C R2.0,6254,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME A320M-C R2.0,6254,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME A320M-C R2.0,6254,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME A320M-C R2.0,6254,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME A320M-C R2.0,6254,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME A320M-C R2.0,6254,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME A320M-E,6254,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME A320M-E,6254,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME A320M-E,6254,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME A320M-E,6254,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A320M-E,6254,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A320M-E,6254,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME A320M-E,6254,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME A320M-E,6254,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME A320M-E,6254,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME A320M-E,6254,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A320M-F,6265,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME A320M-F,6265,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME A320M-F,6265,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME A320M-F,6265,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A320M-F,6265,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A320M-F,6265,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME A320M-F,6265,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME A320M-F,6265,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME A320M-F,6265,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME A320M-F,6265,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A320M-K,6270,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME A320M-K,6270,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME A320M-K,6270,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME A320M-K,6270,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A320M-K,6270,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A320M-K,6270,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME A320M-K,6270,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME A320M-K,6270,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME A320M-K,6270,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME A320M-K,6270,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A320M-K/BR,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME A320M-K/BR,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME A320M-K/BR,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME A320M-K/BR,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A320M-K/BR,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A320M-K/BR,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME A320M-K/BR,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME A320M-K/BR,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME A320M-K/BR,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME A320M-K/BR,6232,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A320M-R,6265,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME A320M-R,6265,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME A320M-R,6265,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME A320M-R,6265,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A320M-R,6265,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A320M-R,6265,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME A320M-R,6265,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME A320M-R,6265,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME A320M-R,6265,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME A320M-R,6265,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M2 FPT,0401,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME A520M2 FPT,0401,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME A520M2 FPT,0401,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME A520M2 FPT,0401,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME A520M2 FPT,0401,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME A520M2 FPT,0401,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A520M2 FPT,0401,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A520M2 FPT,0401,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME A520M2 FPT,0401,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME A520M2 FPT,0401,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME A520M2 FPT,0401,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M2 FPT,0401,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M2 FPT,0401,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M2 FPT,0401,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-A,3607,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME A520M-A,3607,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME A520M-A,3607,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME A520M-A,3607,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME A520M-A,3607,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME A520M-A,3607,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A520M-A,3607,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A520M-A,3607,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME A520M-A,3607,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME A520M-A,3607,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME A520M-A,3607,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME A520M-A,3607,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-A,3607,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME A520M-A,3607,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME A520M-A,3607,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-A,3607,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME A520M-A II,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME A520M-A II,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME A520M-A II,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME A520M-A II,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME A520M-A II,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME A520M-A II,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A520M-A II,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A520M-A II,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME A520M-A II,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME A520M-A II,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME A520M-A II,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME A520M-A II,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-A II,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME A520M-A II,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME A520M-A II,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-A II,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME A520M-E,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME A520M-E,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME A520M-E,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME A520M-E,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME A520M-E,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME A520M-E,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A520M-E,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A520M-E,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME A520M-E,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME A520M-E,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME A520M-E,3645,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M-E,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-E,3645,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M-E,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-K,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME A520M-K,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME A520M-K,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME A520M-K,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME A520M-K,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME A520M-K,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A520M-K,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A520M-K,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME A520M-K,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME A520M-K,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME A520M-K,3645,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M-K,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-K,3645,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M-K,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-K ARGB,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME A520M-K ARGB,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME A520M-K ARGB,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME A520M-K ARGB,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME A520M-K ARGB,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME A520M-K ARGB,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A520M-K ARGB,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A520M-K ARGB,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME A520M-K ARGB,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME A520M-K ARGB,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME A520M-K ARGB,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME A520M-K ARGB,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-K ARGB,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME A520M-K ARGB,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME A520M-K ARGB,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-K ARGB,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME A520M-R,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME A520M-R,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME A520M-R,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME A520M-R,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME A520M-R,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME A520M-R,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME A520M-R,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME A520M-R,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME A520M-R,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME A520M-R,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME A520M-R,3645,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M-R,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME A520M-R,3645,NCT679x,control,0,Chassis Fan Speed,,Chassis Fan,,same
+PRIME A520M-R,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B350-PLUS,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B350-PLUS,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B350-PLUS,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B350-PLUS,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B350-PLUS,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B350-PLUS,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B350-PLUS,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B350-PLUS,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B350-PLUS,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B350-PLUS,6232,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B350-PLUS,6232,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B350M-A,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B350M-A,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B350M-A,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B350M-A,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B350M-A,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B350M-A,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B350M-A,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B350M-A,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B350M-A,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B350M-A,6232,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B350M-E,6203,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B350M-E,6203,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B350M-E,6203,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B350M-E,6203,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B350M-E,6203,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B350M-E,6203,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B350M-E,6203,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B350M-E,6203,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B350M-E,6203,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B350M-E,6203,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B350M-K,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B350M-K,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B350M-K,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B350M-K,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B350M-K,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B350M-K,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B350M-K,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B350M-K,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B350M-K,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B350M-K,6232,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B450-PLUS,4655,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B450-PLUS,4655,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B450-PLUS,4655,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B450-PLUS,4655,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B450-PLUS,4655,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B450-PLUS,4655,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B450-PLUS,4655,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B450-PLUS,4655,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B450-PLUS,4655,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B450-PLUS,4655,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B450-PLUS,4655,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B450-PLUS,4655,IT8665E,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B450-PLUS,4655,IT8665E,fan,5,AIO_PUMP Speed,,AIO Pump,,same
+PRIME B450M-A,4645,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B450M-A,4645,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B450M-A,4645,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B450M-A,4645,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B450M-A,4645,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B450M-A,4645,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B450M-A,4645,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B450M-A,4645,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B450M-A,4645,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B450M-A,4645,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B450M-A,4645,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B450M-A II,4655,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B450M-A II,4655,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B450M-A II,4655,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B450M-A II,4655,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B450M-A II,4655,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B450M-A II,4655,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B450M-A II,4655,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B450M-A II,4655,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B450M-A II,4655,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B450M-A II,4655,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B450M-A II,4655,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B450M-GAMING II,4645,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B450M-GAMING II,4645,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B450M-GAMING II,4645,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B450M-GAMING II,4645,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B450M-GAMING II,4645,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B450M-GAMING II,4645,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B450M-GAMING II,4645,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B450M-GAMING II,4645,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B450M-GAMING II,4645,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B450M-GAMING II,4645,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B450M-GAMING II,4645,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B450M-GAMING/BR,4631,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B450M-GAMING/BR,4631,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B450M-GAMING/BR,4631,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B450M-GAMING/BR,4631,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B450M-GAMING/BR,4631,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B450M-GAMING/BR,4631,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B450M-GAMING/BR,4631,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B450M-GAMING/BR,4631,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B450M-GAMING/BR,4631,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B450M-GAMING/BR,4631,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B450M-GAMING/BR,4631,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B450M-K,4622,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B450M-K,4622,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B450M-K,4622,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B450M-K,4622,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B450M-K,4622,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B450M-K,4622,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B450M-K,4622,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B450M-K,4622,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B450M-K,4622,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B450M-K,4622,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B450M-K II,4655,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME B450M-K II,4655,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME B450M-K II,4655,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME B450M-K II,4655,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B450M-K II,4655,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B450M-K II,4655,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME B450M-K II,4655,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME B450M-K II,4655,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME B450M-K II,4655,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME B450M-K II,4655,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRIME B550-PLUS,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550-PLUS,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550-PLUS,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550-PLUS,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550-PLUS,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550-PLUS,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550-PLUS,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550-PLUS,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550-PLUS,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550-PLUS,3645,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+PRIME B550-PLUS,3645,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+PRIME B550-PLUS,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550-PLUS,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550-PLUS,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550-PLUS,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550-PLUS,3645,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME B550-PLUS,3645,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+PRIME B550-PLUS,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B550-PLUS,3645,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550-PLUS,3645,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550-PLUS,3645,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550-PLUS,3645,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550-PLUS,3645,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550-PLUS AC-HES,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550-PLUS AC-HES,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550-PLUS AC-HES,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550-PLUS AC-HES,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+PRIME B550-PLUS AC-HES,3645,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550-PLUS AC-HES,3645,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550-PLUS AC-HES,3645,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550-PLUS AC-HES,3645,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME B550M-A,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550M-A,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550M-A,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550M-A,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550M-A,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550M-A,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550M-A,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550M-A,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550M-A,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550M-A,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550M-A,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-A,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-A,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-A,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B550M-A,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-A,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-A,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550M-A (WI-FI),3636,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550M-A (WI-FI),3636,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550M-A (WI-FI),3636,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550M-A (WI-FI),3636,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550M-A (WI-FI),3636,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550M-A (WI-FI),3636,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550M-A (WI-FI),3636,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-A (WI-FI),3636,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-A AC,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550M-A AC,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550M-A AC,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550M-A AC,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550M-A AC,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550M-A AC,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550M-A AC,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550M-A AC,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550M-A AC,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550M-A AC,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550M-A AC,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-A AC,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-A AC,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-A AC,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B550M-A AC,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-A AC,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-A AC,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-A WIFI II,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550M-A WIFI II,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550M-A WIFI II,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550M-A WIFI II,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550M-A WIFI II,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550M-A WIFI II,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550M-A WIFI II,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550M-A WIFI II,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550M-A WIFI II,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550M-A WIFI II,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550M-A WIFI II,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-A WIFI II,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-A WIFI II,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-A WIFI II,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+PRIME B550M-A WIFI II,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-A WIFI II,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-A WIFI II,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-K,4304,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550M-K,4304,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550M-K,4304,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550M-K,4304,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550M-K,4304,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550M-K,4304,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550M-K,4304,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550M-K,4304,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550M-K,4304,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550M-K,4304,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550M-K,4304,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-K,4304,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-K,4304,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-K,4304,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-K,4304,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-K,4304,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-K ARGB,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550M-K ARGB,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550M-K ARGB,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550M-K ARGB,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550M-K ARGB,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550M-K ARGB,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550M-K ARGB,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550M-K ARGB,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550M-K ARGB,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550M-K ARGB,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550M-K ARGB,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-K ARGB,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-K ARGB,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-K ARGB,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-K ARGB,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-K ARGB,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-K WIFI,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRIME B550M-K WIFI,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME B550M-K WIFI,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME B550M-K WIFI,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME B550M-K WIFI,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME B550M-K WIFI,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME B550M-K WIFI,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME B550M-K WIFI,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME B550M-K WIFI,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME B550M-K WIFI,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME B550M-K WIFI,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-K WIFI,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-K WIFI,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME B550M-K WIFI,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME B550M-K WIFI,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRIME B550M-K WIFI,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME X370-A,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME X370-A,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME X370-A,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME X370-A,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME X370-A,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME X370-A,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME X370-A,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME X370-A,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME X370-A,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME X370-A,6232,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME X370-A,6232,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME X470-PRO,6251,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRIME X470-PRO,6251,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRIME X470-PRO,6251,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRIME X470-PRO,6251,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME X470-PRO,6251,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME X470-PRO,6251,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRIME X470-PRO,6251,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRIME X470-PRO,6251,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRIME X470-PRO,6251,IT8665E,temperature,,PCH Temperature,,,,on the embedded controller
+PRIME X470-PRO,6251,IT8665E,temperature,,T_Sensor Temperature,,,,on the embedded controller
+PRIME X470-PRO,6251,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRIME X470-PRO,6251,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME X470-PRO,6251,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME X470-PRO,6251,IT8665E,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME X470-PRO,6251,IT8665E,fan,4,AIO_PUMP Speed,,AIO Pump,,same
+PRIME X470-PRO,6251,IT8665E,fan,5,W_PUMP+ Speed,,Water Pump,,same
+PRIME X470-PRO,6251,IT8665E,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+PRIME X570-P,5044,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+PRIME X570-P,5044,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME X570-P,5044,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME X570-P,5044,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME X570-P,5044,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME X570-P,5044,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME X570-P,5044,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME X570-P,5044,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME X570-P,5044,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME X570-P,5044,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+PRIME X570-P,5044,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME X570-P,5044,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME X570-P,5044,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME X570-P,5044,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME X570-P,5044,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME X570-P,5044,NCT679x,fan,4,PCH Fan Speed,,PCH Fan,,same
+PRIME X570-P,5044,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+PRIME X570-P,5044,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-P,5044,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-P,5044,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-P,5044,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-P,5044,NCT679x,control,4,,,PCH Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-P,5044,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-PRO,5044,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+PRIME X570-PRO,5044,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRIME X570-PRO,5044,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRIME X570-PRO,5044,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRIME X570-PRO,5044,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRIME X570-PRO,5044,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRIME X570-PRO,5044,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRIME X570-PRO,5044,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRIME X570-PRO,5044,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRIME X570-PRO,5044,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+PRIME X570-PRO,5044,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRIME X570-PRO,5044,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+PRIME X570-PRO,5044,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRIME X570-PRO,5044,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRIME X570-PRO,5044,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRIME X570-PRO,5044,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+PRIME X570-PRO,5044,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+PRIME X570-PRO,5044,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+PRIME X570-PRO,5044,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+PRIME X570-PRO,5044,NCT679x,fan,,PCH Fan Speed,,,,on the embedded controller
+PRIME X570-PRO,5044,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-PRO,5044,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-PRO,5044,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-PRO,5044,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-PRO,5044,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRIME X570-PRO,5044,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+PRO A320M-R WI-FI,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+PRO A320M-R WI-FI,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+PRO A320M-R WI-FI,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+PRO A320M-R WI-FI,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+PRO A320M-R WI-FI,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRO A320M-R WI-FI,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+PRO A320M-R WI-FI,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+PRO A320M-R WI-FI,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+PRO A320M-R WI-FI,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+PRO A320M-R WI-FI,6232,IT8665E,fan,1,Chassis Fan Speed,,Chassis Fan,,same
+PRO A520M-C,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+PRO A520M-C,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+PRO A520M-C,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+PRO A520M-C,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+PRO A520M-C,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+PRO A520M-C,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+PRO A520M-C,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+PRO A520M-C,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+PRO A520M-C,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+PRO A520M-C,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+PRO A520M-C,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRO A520M-C,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+PRO A520M-C,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+PRO A520M-C,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+PRO A520M-C,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+PRO A520M-C,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro A520M-C II,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+Pro A520M-C II,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+Pro A520M-C II,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro A520M-C II,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro A520M-C II,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+Pro A520M-C II,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro A520M-C II,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro A520M-C II,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+Pro A520M-C II,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro A520M-C II,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro A520M-C II,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro A520M-C II,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro A520M-C II,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro A520M-C II,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro A520M-C II,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro A520M-C II,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro B550M-C,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+Pro B550M-C,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+Pro B550M-C,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro B550M-C,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro B550M-C,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+Pro B550M-C,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro B550M-C,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro B550M-C,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+Pro B550M-C,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro B550M-C,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro B550M-C,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro B550M-C,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro B550M-C,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro B550M-C,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro B550M-C,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+Pro B550M-C,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS X570-ACE,5601,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+Pro WS X570-ACE,5601,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+Pro WS X570-ACE,5601,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+Pro WS X570-ACE,5601,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+Pro WS X570-ACE,5601,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+Pro WS X570-ACE,5601,NCT679x,voltage,6,PCH Core Voltage,1,PCH Core,1,same
+Pro WS X570-ACE,5601,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+Pro WS X570-ACE,5601,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+Pro WS X570-ACE,5601,NCT679x,voltage,13,DRAM Voltage,1,DIMM,1,same
+Pro WS X570-ACE,5601,NCT679x,voltage,14,Core PLL Voltage,2,Core PLL,2,same
+Pro WS X570-ACE,5601,NCT679x,voltage,,CPU Standby Voltage,2,,,on the embedded controller
+Pro WS X570-ACE,5601,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+Pro WS X570-ACE,5601,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+Pro WS X570-ACE,5601,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+Pro WS X570-ACE,5601,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+Pro WS X570-ACE,5601,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+Pro WS X570-ACE,5601,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+Pro WS X570-ACE,5601,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+Pro WS X570-ACE,5601,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+Pro WS X570-ACE,5601,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+Pro WS X570-ACE,5601,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+Pro WS X570-ACE,5601,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+Pro WS X570-ACE,5601,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+Pro WS X570-ACE,5601,NCT679x,fan,,PCH Fan Speed,,,,on the embedded controller
+Pro WS X570-ACE,5601,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS X570-ACE,5601,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS X570-ACE,5601,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS X570-ACE,5601,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+Pro WS X570-ACE,5601,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ProArt B550-CREATOR,4304,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ProArt B550-CREATOR,4304,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ProArt B550-CREATOR,4304,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ProArt B550-CREATOR,4304,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ProArt B550-CREATOR,4304,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ProArt B550-CREATOR,4304,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ProArt B550-CREATOR,4304,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ProArt B550-CREATOR,4304,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ProArt B550-CREATOR,4304,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ProArt B550-CREATOR,4304,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ProArt B550-CREATOR,4304,NCT679x,temperature,,Chipset Temperature,,,,on the embedded controller
+ProArt B550-CREATOR,4304,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ProArt B550-CREATOR,4304,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ProArt B550-CREATOR,4304,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ProArt B550-CREATOR,4304,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ProArt B550-CREATOR,4304,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ProArt B550-CREATOR,4304,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ProArt B550-CREATOR,4304,NCT679x,fan,6,AIO PUMP Speed,,AIO Pump,,same
+ProArt B550-CREATOR,4304,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ProArt B550-CREATOR,4304,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ProArt B550-CREATOR,4304,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ProArt B550-CREATOR,4304,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ProArt B550-CREATOR,4304,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+ProArt B550-CREATOR,4304,NCT679x,control,4,,,Chassis Fan #4,,not in the BIOS: the BIOS doesn't say which output this is
+ProArt B550-CREATOR,4304,NCT679x,control,6,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ProArt X570-CREATOR WIFI,2301,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ProArt X570-CREATOR WIFI,2301,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ProArt X570-CREATOR WIFI,2301,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ProArt X570-CREATOR WIFI,2301,NCT679x,voltage,13,DRAM Voltage,1,DIMM,1,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,temperature,10,Chipset Temperature,,Chipset,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ProArt X570-CREATOR WIFI,2301,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ProArt X570-CREATOR WIFI,2301,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,fan,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,fan,5,Water Pump+ Speed,,Water Pump,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,fan,6,AIO Pump Speed,,AIO Pump,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ProArt X570-CREATOR WIFI,2301,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,control,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,control,4,Chassis Fan 4 Speed,,Chassis Fan #4,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,control,5,Water Pump+ Speed,,Water Pump,,same
+ProArt X570-CREATOR WIFI,2301,NCT679x,control,6,AIO Pump Speed,,AIO Pump,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,1,5V Voltage,5,+5V,5,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,4,12V Voltage,7,+12V,7,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,13,DRAM Voltage,1,DIMM,1,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,voltage,,EC ADC04 Voltage,2,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,10,Chipset Temperature,,Chipset,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,,Water In T Sensor Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,,Water Out T Sensor Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,,WB In T Sensor Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,temperature,,WB Out T Sensor Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,3,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,4,Radiator Fan 2 Speed,,Radiator Fan #2,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,5,Water Pump+ 1 Speed,,Water Pump #1,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,6,Water Pump+ 2 Speed,,Water Pump #2,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,,Chassis Fan 1P1 Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,,Chassis Fan 1P2 Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,,Chassis Fan 1P3 Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,,Chassis Fan 2P1 Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,,Chassis Fan 2P2 Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,fan,,Chassis Fan 2P3 Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,control,3,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,control,4,Radiator Fan 2 Speed,,Radiator Fan #2,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,control,5,Water Pump+ 1 Speed,,Water Pump #1,,same
+ROG CROSSHAIR VIII EXTREME,2301,NCT679x,control,6,Water Pump+ 2 Speed,,Water Pump #2,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,voltage,0,,,Vcore,1,supply inside the chip
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,voltage,3,,,+3.3V,2,supply inside the chip
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,temperature,,Water In T Sensor Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,temperature,,Water Out T Sensor Temperature,,,,on the embedded controller
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,fan,0,Chassis Fan Speed,,Chassis Fan,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,fan,2,Radiator Fan 1 Speed,,Radiator Fan #1,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,fan,,Heatsink Fan Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,fan,,Chipset Fan Speed,,,,on the embedded controller
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,control,0,,,Chassis Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,control,2,,,Radiator Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG CROSSHAIR VIII IMPACT,5601,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B350-F GAMING,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+ROG STRIX B350-F GAMING,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+ROG STRIX B350-F GAMING,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+ROG STRIX B350-F GAMING,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B350-F GAMING,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B350-F GAMING,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B350-F GAMING,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+ROG STRIX B350-F GAMING,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B350-F GAMING,6232,IT8665E,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX B350-F GAMING,6232,IT8665E,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX B350-F GAMING,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B350-F GAMING,6232,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B350-F GAMING,6232,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B350-F GAMING,6232,IT8665E,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B350-F GAMING,6232,IT8665E,fan,5,AIO_PUMP Speed,,AIO Pump,,same
+ROG STRIX B350-F GAMING,6232,IT8665E,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX B350-I GAMING,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+ROG STRIX B350-I GAMING,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+ROG STRIX B350-I GAMING,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+ROG STRIX B350-I GAMING,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B350-I GAMING,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B350-I GAMING,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX B350-I GAMING,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+ROG STRIX B350-I GAMING,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B350-I GAMING,6232,IT8665E,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX B350-I GAMING,6232,IT8665E,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX B350-I GAMING,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B350-I GAMING,6232,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B350-I GAMING,6232,IT8665E,fan,5,AIO_PUMP Speed,,AIO Pump,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B550-A GAMING,3646,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ROG STRIX B550-A GAMING,3646,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B550-A GAMING,3646,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B550-A GAMING,3646,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX B550-A GAMING,3646,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B550-A GAMING,3646,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B550-A GAMING,3646,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B550-A GAMING,3646,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-A GAMING,3646,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-A GAMING,3646,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-A GAMING,3646,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-A GAMING,3646,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-E GAMING,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B550-E GAMING,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ROG STRIX B550-E GAMING,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B550-E GAMING,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B550-E GAMING,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX B550-E GAMING,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B550-E GAMING,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B550-E GAMING,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B550-E GAMING,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B550-E GAMING,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B550-E GAMING,3645,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX B550-E GAMING,3645,NCT679x,temperature,,Chipset Temperature,,,,on the embedded controller
+ROG STRIX B550-E GAMING,3645,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX B550-E GAMING,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B550-E GAMING,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B550-E GAMING,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B550-E GAMING,3645,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B550-E GAMING,3645,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B550-E GAMING,3645,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX B550-E GAMING,3645,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-E GAMING,3645,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-E GAMING,3645,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-E GAMING,3645,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-E GAMING,3645,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING,3646,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B550-F GAMING,3646,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ROG STRIX B550-F GAMING,3646,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B550-F GAMING,3646,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B550-F GAMING,3646,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX B550-F GAMING,3646,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B550-F GAMING,3646,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B550-F GAMING,3646,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B550-F GAMING,3646,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING,3646,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING,3646,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING,3646,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING,3646,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-F GAMING WIFI II,3645,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,temperature,,VRM Temperature,,,,on the embedded controller
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,temperature,,Chipset Temperature,,,,on the embedded controller
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,fan,,VRM HS Fan Speed,,,,on the embedded controller
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX B550-XE GAMING WIFI,3645,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X370-F GAMING,6203,IT8665E,voltage,0,VDDCR CPU Voltage,1.954,Vcore,1.954,same
+ROG STRIX X370-F GAMING,6203,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+ROG STRIX X370-F GAMING,6203,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+ROG STRIX X370-F GAMING,6203,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX X370-F GAMING,6203,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX X370-F GAMING,6203,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX X370-F GAMING,6203,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+ROG STRIX X370-F GAMING,6203,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX X370-F GAMING,6203,IT8665E,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX X370-F GAMING,6203,IT8665E,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX X370-F GAMING,6203,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX X370-F GAMING,6203,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX X370-F GAMING,6203,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX X370-F GAMING,6203,IT8665E,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX X370-F GAMING,6203,IT8665E,fan,4,AIO_PUMP Speed,,AIO Pump,,same
+ROG STRIX X370-F GAMING,6203,IT8665E,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX X370-F GAMING,6203,IT8665E,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX X370-I GAMING,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+ROG STRIX X370-I GAMING,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+ROG STRIX X370-I GAMING,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+ROG STRIX X370-I GAMING,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX X370-I GAMING,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX X370-I GAMING,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX X370-I GAMING,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+ROG STRIX X370-I GAMING,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX X370-I GAMING,6232,IT8665E,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX X370-I GAMING,6232,IT8665E,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX X370-I GAMING,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX X370-I GAMING,6232,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX X370-I GAMING,6232,IT8665E,fan,5,AIO_PUMP Speed,,AIO Pump,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+ROG STRIX X470-F GAMING,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+ROG STRIX X470-F GAMING,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+ROG STRIX X470-F GAMING,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX X470-F GAMING,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX X470-F GAMING,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+ROG STRIX X470-F GAMING,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,temperature,,PCH Temperature,,,,on the embedded controller
+ROG STRIX X470-F GAMING,6232,IT8665E,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX X470-F GAMING,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,fan,4,AIO_PUMP Speed,,AIO Pump,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX X470-F GAMING,6232,IT8665E,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX X570-E GAMING,5055,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+ROG STRIX X570-E GAMING,5055,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ROG STRIX X570-E GAMING,5055,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX X570-E GAMING,5055,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX X570-E GAMING,5055,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX X570-E GAMING,5055,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX X570-E GAMING,5055,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX X570-E GAMING,5055,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX X570-E GAMING,5055,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX X570-E GAMING,5055,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX X570-E GAMING,5055,NCT679x,fan,,PCH Fan Speed,,,,on the embedded controller
+ROG STRIX X570-E GAMING,5055,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING,5055,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING,5055,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING,5055,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING,5055,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING,5055,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-E GAMING WIFI II,5044,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-F GAMING,5044,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+ROG STRIX X570-F GAMING,5044,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+ROG STRIX X570-F GAMING,5044,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+ROG STRIX X570-F GAMING,5044,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+ROG STRIX X570-F GAMING,5044,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+ROG STRIX X570-F GAMING,5044,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+ROG STRIX X570-F GAMING,5044,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+ROG STRIX X570-F GAMING,5044,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,temperature,,T_Sensor Temperature,,,,on the embedded controller
+ROG STRIX X570-F GAMING,5044,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,fan,3,M.2 Fan Speed,,M.2 Fan,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,fan,4,AIO PUMP Speed,,AIO Pump,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,fan,5,W_PUMP+ Speed,,Water Pump,,same
+ROG STRIX X570-F GAMING,5044,NCT679x,fan,,CPU Optional Fan Speed,,,,on the embedded controller
+ROG STRIX X570-F GAMING,5044,NCT679x,fan,,PCH Fan Speed,,,,on the embedded controller
+ROG STRIX X570-F GAMING,5044,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-F GAMING,5044,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-F GAMING,5044,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-F GAMING,5044,NCT679x,control,3,,,M.2 Fan,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-F GAMING,5044,NCT679x,control,4,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+ROG STRIX X570-F GAMING,5044,NCT679x,control,5,,,Water Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF B350M-PLUS GAMING,6232,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+TUF B350M-PLUS GAMING,6232,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+TUF B350M-PLUS GAMING,6232,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+TUF B350M-PLUS GAMING,6232,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B350M-PLUS GAMING,6232,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B350M-PLUS GAMING,6232,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+TUF B350M-PLUS GAMING,6232,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+TUF B350M-PLUS GAMING,6232,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+TUF B350M-PLUS GAMING,6232,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+TUF B350M-PLUS GAMING,6232,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B350M-PLUS GAMING,6232,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B450-PLUS GAMING,4604,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+TUF B450-PLUS GAMING,4604,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+TUF B450-PLUS GAMING,4604,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+TUF B450-PLUS GAMING,4604,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B450-PLUS GAMING,4604,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B450-PLUS GAMING,4604,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+TUF B450-PLUS GAMING,4604,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+TUF B450-PLUS GAMING,4604,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+TUF B450-PLUS GAMING,4604,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+TUF B450-PLUS GAMING,4604,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B450-PLUS GAMING,4604,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B450-PLUS GAMING,4604,IT8665E,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF B450-PLUS GAMING,4604,IT8665E,fan,5,AIO_PUMP Speed,,AIO Pump,,same
+TUF B450-PRO GAMING,4622,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+TUF B450-PRO GAMING,4622,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+TUF B450-PRO GAMING,4622,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+TUF B450-PRO GAMING,4622,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B450-PRO GAMING,4622,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B450-PRO GAMING,4622,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+TUF B450-PRO GAMING,4622,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+TUF B450-PRO GAMING,4622,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+TUF B450-PRO GAMING,4622,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+TUF B450-PRO GAMING,4622,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B450-PRO GAMING,4622,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B450-PRO GAMING,4622,IT8665E,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF B450-PRO GAMING,4622,IT8665E,fan,5,AIO_PUMP Speed,,AIO Pump,,same
+TUF B450M-PLUS GAMING,4622,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+TUF B450M-PLUS GAMING,4622,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+TUF B450M-PLUS GAMING,4622,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+TUF B450M-PLUS GAMING,4622,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B450M-PLUS GAMING,4622,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B450M-PLUS GAMING,4622,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+TUF B450M-PLUS GAMING,4622,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+TUF B450M-PLUS GAMING,4622,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+TUF B450M-PLUS GAMING,4622,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+TUF B450M-PLUS GAMING,4622,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B450M-PLUS GAMING,4622,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF B450M-PRO GAMING,4655,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+TUF B450M-PRO GAMING,4655,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+TUF B450M-PRO GAMING,4655,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+TUF B450M-PRO GAMING,4655,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF B450M-PRO GAMING,4655,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF B450M-PRO GAMING,4655,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+TUF B450M-PRO GAMING,4655,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+TUF B450M-PRO GAMING,4655,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+TUF B450M-PRO GAMING,4655,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+TUF B450M-PRO GAMING,4655,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF B450M-PRO GAMING,4655,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING A520M-PLUS,3644,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING A520M-PLUS,3644,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING A520M-PLUS,3644,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING A520M-PLUS,3644,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING A520M-PLUS,3644,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING A520M-PLUS,3644,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING A520M-PLUS,3644,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING A520M-PLUS,3644,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING A520M-PLUS II,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING A520M-PLUS II,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING A520M-PLUS II,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING A520M-PLUS II,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING A520M-PLUS WIFI,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B450M-PLUS II,4655,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+TUF GAMING B450M-PLUS II,4655,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+TUF GAMING B450M-PLUS II,4655,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+TUF GAMING B450M-PLUS II,4655,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B450M-PLUS II,4655,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B450M-PLUS II,4655,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+TUF GAMING B450M-PLUS II,4655,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+TUF GAMING B450M-PLUS II,4655,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B450M-PLUS II,4655,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B450M-PLUS II,4655,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B450M-PLUS II,4655,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B450M-PRO II,4655,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+TUF GAMING B450M-PRO II,4655,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+TUF GAMING B450M-PRO II,4655,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+TUF GAMING B450M-PRO II,4655,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B450M-PRO II,4655,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B450M-PRO II,4655,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+TUF GAMING B450M-PRO II,4655,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+TUF GAMING B450M-PRO II,4655,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B450M-PRO II,4655,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B450M-PRO II,4655,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B450M-PRO II,4655,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B450M-PRO S,4655,IT8665E,voltage,0,VDDCR CPU Voltage,1,Vcore,1,same
+TUF GAMING B450M-PRO S,4655,IT8665E,voltage,2,12V Voltage,6,+12V,6,same
+TUF GAMING B450M-PRO S,4655,IT8665E,voltage,3,5V Voltage,2.5,+5V,2.5,same
+TUF GAMING B450M-PRO S,4655,IT8665E,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B450M-PRO S,4655,IT8665E,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B450M-PRO S,4655,IT8665E,voltage,,3.3V Voltage,2,,,LibreHardwareMonitor doesn't read this input
+TUF GAMING B450M-PRO S,4655,IT8665E,temperature,0,CPU Temperature,,CPU,,same
+TUF GAMING B450M-PRO S,4655,IT8665E,temperature,1,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B450M-PRO S,4655,IT8665E,fan,0,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B450M-PRO S,4655,IT8665E,fan,1,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B450M-PRO S,4655,IT8665E,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B450M-PRO S,4655,IT8665E,fan,3,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550-PLUS,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550-PLUS,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550-PLUS,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550-PLUS,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550-PLUS,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550-PLUS,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550-PLUS,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550-PLUS,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550-PLUS,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550-PLUS,3645,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+TUF GAMING B550-PLUS,3645,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+TUF GAMING B550-PLUS,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550-PLUS,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550-PLUS,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550-PLUS,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550-PLUS,3645,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B550-PLUS,3645,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF GAMING B550-PLUS,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550-PLUS,3645,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS,3645,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS,3645,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS,3645,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS,3645,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS (WI-FI),3636,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PLUS WIFI II,3645,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PRO,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550-PRO,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550-PRO,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550-PRO,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550-PRO,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550-PRO,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550-PRO,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550-PRO,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550-PRO,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550-PRO,3645,NCT679x,temperature,4,Chipset Temperature,,Chipset,,same
+TUF GAMING B550-PRO,3645,NCT679x,temperature,5,T_Sensor Temperature,,T_Sensor,,same
+TUF GAMING B550-PRO,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550-PRO,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550-PRO,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550-PRO,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550-PRO,3645,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING B550-PRO,3645,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF GAMING B550-PRO,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550-PRO,3645,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PRO,3645,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PRO,3645,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PRO,3645,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550-PRO,3645,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING B550M-E,4304,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550M-E,4304,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550M-E,4304,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550M-E,4304,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550M-E,4304,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550M-E,4304,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550M-E,4304,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550M-E,4304,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550M-E,4304,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550M-E,4304,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550M-E,4304,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-E,4304,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-E,4304,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-E,4304,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550M-E,4304,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-E,4304,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-E,4304,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550M-E WIFI,4304,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550M-E WIFI,4304,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550M-E WIFI,4304,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-E WIFI,4304,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-KIMETSU NO YAIBA,3621,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550M-PLUS,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550M-PLUS,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550M-PLUS,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550M-PLUS,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550M-PLUS,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550M-PLUS,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550M-PLUS,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-PLUS,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-PLUS WIFI II,3645,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,voltage,0,CPU Core Voltage,2,Vcore,2,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,control,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,control,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING B550M-ZAKU (WI-FI),3611,NCT679x,control,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING X570-PLUS,5031,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+TUF GAMING X570-PLUS,5031,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING X570-PLUS,5031,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING X570-PLUS,5031,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING X570-PLUS,5031,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING X570-PLUS,5031,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING X570-PLUS,5031,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING X570-PLUS,5031,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING X570-PLUS,5031,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING X570-PLUS,5031,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+TUF GAMING X570-PLUS,5031,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING X570-PLUS,5031,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING X570-PLUS,5031,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING X570-PLUS,5031,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING X570-PLUS,5031,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING X570-PLUS,5031,NCT679x,fan,4,PCH Fan Speed,,PCH Fan,,same
+TUF GAMING X570-PLUS,5031,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF GAMING X570-PLUS,5031,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING X570-PLUS,5031,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS,5031,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS,5031,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS,5031,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS,5031,NCT679x,control,4,,,PCH Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS,5031,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS_BR,5031,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING X570-PLUS_BR,5031,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING X570-PLUS_BR,5031,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING X570-PLUS_BR,5031,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,fan,4,PCH Fan Speed,,PCH Fan,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING X570-PLUS_BR,5031,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS_BR,5031,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS_BR,5031,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS_BR,5031,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS_BR,5031,NCT679x,control,4,,,PCH Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PLUS_BR,5031,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,temperature,10,PCH Temperature,,PCH,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,fan,4,PCH Fan Speed,,PCH Fan,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,control,4,,,PCH Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO (WI-FI),5044,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,voltage,0,CPU Core Voltage,1,Vcore,1,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,voltage,1,5V Voltage,5.02,+5V,5.02,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,voltage,2,,,AVSB,2,supply inside the chip
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,voltage,3,3.3V Voltage,2,+3.3V,2,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,voltage,4,12V Voltage,11.98,+12V,11.98,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,voltage,7,,,+3V Standby,2,supply inside the chip
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,voltage,8,,,CMOS Battery,2,supply inside the chip
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,temperature,0,CPU Package Temperature,,CPU Package,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,temperature,2,MotherBoard Temperature,,Motherboard,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,temperature,peci,CPU Temperature,,CPU,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,fan,0,Chassis Fan 1 Speed,,Chassis Fan #1,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,fan,1,CPU Fan Speed,,CPU Fan,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,fan,2,Chassis Fan 2 Speed,,Chassis Fan #2,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,fan,3,Chassis Fan 3 Speed,,Chassis Fan #3,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,fan,5,AIO PUMP Speed,,AIO Pump,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,fan,6,CPU Optional Fan Speed,,CPU Optional Fan,,same
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,control,0,,,Chassis Fan #1,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,control,1,,,CPU Fan,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,control,2,,,Chassis Fan #2,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,control,3,,,Chassis Fan #3,,not in the BIOS: the BIOS doesn't say which output this is
+TUF GAMING X570-PRO WIFI II,5044,NCT679x,control,5,,,AIO Pump,,not in the BIOS: the BIOS doesn't say which output this is
