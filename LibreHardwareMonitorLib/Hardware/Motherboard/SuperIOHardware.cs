@@ -6660,6 +6660,106 @@ internal sealed class SuperIOHardware : Hardware
                 }
 
                 break;
+            case Manufacturer.Maxsun when model is // IT8613E
+                Model.MS_B550M_GAMING_WIFI or
+                Model.MS_CHALLENGER_A520M_K_WIFI_ARGB:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("DIMM", 1));
+                v.Add(new Voltage("+12V", 2, 5, 1));
+                v.Add(new Voltage("+5V", 4, 3, 2));
+                v.Add(new Voltage("CPU SoC", 5));
+                v.Add(new Voltage("+3V Standby", 7, 10, 10));
+                v.Add(new Voltage("CMOS Battery", 8, 10, 10));
+                v.Add(new Voltage("+3.3V", 9, 10, 10));
+                t.Add(new Temperature("CPU", 0));
+                t.Add(new Temperature("Temperature #2", 1));
+                t.Add(new Temperature("Temperature #3", 2));
+                t.Add(new Temperature("Temperature #4", 3));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("System Fan #1", 2));
+                f.Add(new Fan("System Fan #2", 3));
+                f.Add(new Fan("Fan #5", 4));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("System Fan #1", 2));
+                c.Add(new Control("System Fan #2", 3));
+
+                break;
+
+            case Manufacturer.Maxsun when model is // IT8613E
+                Model.MS_B850M_I_CAFE or
+                Model.MS_CHALLENGER_B650M_WIFI_ICE:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("DIMM", 1));
+                v.Add(new Voltage("+12V", 2, 5, 1));
+                v.Add(new Voltage("+5V", 4, 3, 2));
+                v.Add(new Voltage("CPU SoC", 5));
+                v.Add(new Voltage("+3V Standby", 7, 10, 10));
+                v.Add(new Voltage("CMOS Battery", 8, 10, 10));
+                v.Add(new Voltage("+3.3V", 9, 10, 10));
+                t.Add(new Temperature("CPU", 0));
+                t.Add(new Temperature("System", 1));
+                t.Add(new Temperature("Temperature #3", 2));
+                t.Add(new Temperature("Temperature #4", 3));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("System Fan #1", 2));
+                f.Add(new Fan("System Fan #2", 3));
+                f.Add(new Fan("Fan #5", 4));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("System Fan #1", 2));
+                c.Add(new Control("System Fan #2", 3));
+
+                break;
+
+            case Manufacturer.Maxsun when model is // IT8613E
+                Model.MS_ESPORT_B650ITX or
+                Model.MS_ESPORT_B850ITX:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("DIMM", 1));
+                v.Add(new Voltage("+12V", 2, 5, 1));
+                v.Add(new Voltage("+5V", 4, 3, 2));
+                v.Add(new Voltage("CPU SoC", 5));
+                v.Add(new Voltage("+3V Standby", 7, 10, 10));
+                v.Add(new Voltage("CMOS Battery", 8, 10, 10));
+                v.Add(new Voltage("+3.3V", 9, 10, 10));
+                t.Add(new Temperature("CPU", 0));
+                t.Add(new Temperature("System", 1));
+                t.Add(new Temperature("Temperature #3", 2));
+                t.Add(new Temperature("Temperature #4", 3));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("System Fan #1", 2));
+                f.Add(new Fan("Fan #4", 3));
+                f.Add(new Fan("Fan #5", 4));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("System Fan #1", 2));
+                c.Add(new Control("Fan #4", 3));
+
+                break;
+
+            case Manufacturer.Maxsun when model is // IT8613E
+                Model.MS_B760M_GAMING_WIFI_ACE_D4 or
+                Model.MS_CHALLENGER_B760M_D4:
+                v.Add(new Voltage("Vcore", 0));
+                v.Add(new Voltage("DIMM", 1));
+                v.Add(new Voltage("+12V", 2, 5, 1));
+                v.Add(new Voltage("+5V", 4, 3, 2));
+                v.Add(new Voltage("CPU VCCIO", 5));
+                v.Add(new Voltage("+3V Standby", 7, 10, 10));
+                v.Add(new Voltage("CMOS Battery", 8, 10, 10));
+                v.Add(new Voltage("+3.3V", 9, 10, 10));
+                t.Add(new Temperature("CPU", 0));
+                t.Add(new Temperature("System", 1));
+                t.Add(new Temperature("Temperature #3", 2));
+                t.Add(new Temperature("Temperature #4", 3));
+                f.Add(new Fan("CPU Fan", 1));
+                f.Add(new Fan("System Fan #1", 2));
+                f.Add(new Fan("System Fan #2", 3));
+                f.Add(new Fan("Fan #5", 4));
+                c.Add(new Control("CPU Fan", 1));
+                c.Add(new Control("System Fan #1", 2));
+                c.Add(new Control("System Fan #2", 3));
+
+                break;
+
             case Manufacturer.Shuttle:
                 switch (model)
                 {
