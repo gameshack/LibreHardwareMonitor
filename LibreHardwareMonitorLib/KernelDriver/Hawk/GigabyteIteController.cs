@@ -4,12 +4,15 @@
 // Partial copyright (C) LibreHardwareMonitor and Contributors.
 // All Rights Reserved.
 
+using System;
 using BlackSharp.Driver.Devices;
 
 namespace LibreHardwareMonitor.KernelDriver.Hawk;
 
 internal sealed class GigabyteIteController : IGigabyteIteController
 {
+    private const int MaximumReadLength = 64;
+
     private readonly DeviceHost _deviceHost;
     private bool _acquired;
 
@@ -52,6 +55,35 @@ internal sealed class GigabyteIteController : IGigabyteIteController
 
         _acquired = false;
         return true;
+    }
+
+    public bool TryRead(ushort address, byte[] buffer)
+    {
+        if (!_deviceHost.TryGet(out DriverDevice driver))
+        {
+            return false;
+        }
+
+        for (int offset = 0; offset < buffer.Length; offset += MaximumReadLength)
+        {
+            byte[] part = new byte[Math.Min(MaximumReadLength, buffer.Length - offset)];
+
+            if (!driver.TryReadGigabyteIteMemory((ushort)(address + offset), part, out _))
+            {
+                return false;
+            }
+
+            part.CopyTo(buffer, offset);
+        }
+
+        return true;
+    }
+
+    public bool TryWrite(ushort address, byte value)
+    {
+        return _acquired &&
+               _deviceHost.TryGet(out DriverDevice driver) &&
+               driver.TryWriteGigabyteIteMemory(address, value, out _);
     }
 
     public void Close()

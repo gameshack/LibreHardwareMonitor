@@ -3,6 +3,7 @@
 // Copyright (C) LibreHardwareMonitor and Contributors.
 // All Rights Reserved.
 
+using System;
 using System.Threading;
 using LibreHardwareMonitor.KernelDriver;
 
@@ -10,6 +11,8 @@ namespace LibreHardwareMonitor.Hardware.Motherboard.Lpc;
 
 internal sealed class GigabyteController : IGigabyteController
 {
+    private const int MutexTimeout = 100; // ms
+
     private readonly IGigabyteIteController _access;
     private readonly bool _restoreEnabled;
     private bool _acquired;
@@ -28,9 +31,16 @@ internal sealed class GigabyteController : IGigabyteController
     {
         controller = null;
 
-        if (access == null || !access.TryAcquire(out bool enabled))
+        if (access == null)
         {
-            access?.Close();
+            return false;
+        }
+
+        bool enabled = false;
+
+        if (!WithEc(() => access.TryAcquire(out enabled)))
+        {
+            access.Close();
             return false;
         }
 
@@ -47,7 +57,7 @@ internal sealed class GigabyteController : IGigabyteController
 
         if (!_acquired)
         {
-            if (!_access.TryAcquire(out _enabled))
+            if (!WithEc(() => _access.TryAcquire(out _enabled)))
             {
                 return false;
             }
@@ -60,7 +70,7 @@ internal sealed class GigabyteController : IGigabyteController
             return true;
         }
 
-        if (!_access.TrySetEnabled(enabled))
+        if (!WithEc(() => _access.TrySetEnabled(enabled)))
         {
             return false;
         }
@@ -71,23 +81,19 @@ internal sealed class GigabyteController : IGigabyteController
         return true;
     }
 
-    /// <summary>
-    /// The driver only gives access to the enable register.
-    /// </summary>
     public bool Read(ushort offset, byte[] buffer)
     {
-        return false;
+        return !_disposed && WithEc(() => _access.TryRead(offset, buffer));
     }
 
-    /// <inheritdoc cref="Read" />
     public bool Write(ushort offset, byte value)
     {
-        return false;
+        return !_disposed && _acquired && WithEc(() => _access.TryWrite(offset, value));
     }
 
     public void Restore()
     {
-        if (!_acquired || !_access.TryRelease())
+        if (!_acquired || !WithEc(_access.TryRelease))
         {
             return;
         }
@@ -106,5 +112,26 @@ internal sealed class GigabyteController : IGigabyteController
         Restore();
         _access.Close();
         _disposed = true;
+    }
+
+    /// <summary>
+    /// The driver can reach the EC through the same ports as <see cref="IT879xEcioPort" />, so it must not come between two steps of a
+    /// program that uses them itself.
+    /// </summary>
+    private static bool WithEc(Func<bool> access)
+    {
+        if (!Mutexes.WaitGigabyteEcio(MutexTimeout))
+        {
+            return false;
+        }
+
+        try
+        {
+            return access();
+        }
+        finally
+        {
+            Mutexes.ReleaseGigabyteEcio();
+        }
     }
 }
